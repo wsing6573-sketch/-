@@ -7,7 +7,7 @@
 
 schema_version: "2.1"
 workspace_root: "/Users/xing/Projects/行业与个股研究"
-pilot_note: "v2.1 全库横比版（覆盖 7 大板块 35 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）"
+pilot_note: "v2.1 全库横比版（覆盖 8 大板块 38 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）"
 
 macro_anchors:
   as_of: "2026-12-18"
@@ -70,6 +70,11 @@ sectors:
     cycle_stage: "现金牛低估 · 概念溢价已出清"
     cycle_tone: "positive"
     summary: "潍柴动力（AIDC大缸径柴发+4.8%高息）与思维列控（轨交维保底盘+高分红）均紧贴 12% 全回报击球带。"
+  - id: "shipping"
+    name: "交通运输与航运"
+    cycle_stage: "干散货景气偏高 · 等周期回落"
+    cycle_tone: "caution"
+    summary: "海通发展现价含 47.8% 高景气溢价（2031E 含息 IRR 仅 +0.2%），严守 ¥5.72 下方重仓击球线。"
 
 stocks:
   # ==============================================================================
@@ -85,7 +90,7 @@ stocks:
       - { market: "A", code: "300395.SZ", currency: "CNY", price: 58.89, ma20: 64.96, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: "01_半导体与电子/半导体设备与材料/models/feilihua_valuation_results.json"
     canonical_report: "01_半导体与电子/半导体设备与材料/final/300395_菲利华_深度研究与客观定价_2027.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "完全稀释股本 5.3013 亿股；2031E 营收 85 亿/净利 21.25 亿 × 25x PE"
     valuation_anchor:
@@ -131,7 +136,7 @@ stocks:
       - { market: "A", code: "300054.SZ", currency: "CNY", price: 56.35, ma20: 62.83, price_date: "2026-12-25", price_source: "Wind缓存实测" }
     model_json: "01_半导体与电子/半导体设备与材料/models/dinglong_sotp_v2_results.json"
     canonical_report: "01_半导体与电子/半导体设备与材料/final/300054_鼎龙股份_深度研究与客观定价_2027.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-22"
     key_assumptions: "完全稀释股本 9.8693 亿股；CMP抛光垫 10年DCF + 光刻胶 rNPV；2031E 净利 29.60 亿 × 26x PE"
     valuation_anchor:
@@ -177,7 +182,7 @@ stocks:
       - { market: "A", code: "688019.SH", currency: "CNY", price: 212.60, ma20: 236.08, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: "01_半导体与电子/半导体设备与材料/models/anji_valuation_results.json"
     canonical_report: "01_半导体与电子/半导体设备与材料/final/688019_安集科技_深度研究与客观定价_2027.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "总股本 2.2836 亿股；2031E 营收 82 亿 / 净利 24.6 亿 × 26x PE"
     valuation_anchor:
@@ -222,7 +227,7 @@ stocks:
       - { market: "A", code: "300666.SZ", currency: "CNY", price: 199.19, ma20: null, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: "01_半导体与电子/半导体设备与材料/models/four_peers_valuation_results.json"
     canonical_report: "01_半导体与电子/半导体设备与材料/final/300666_江丰电子_深度研究与客观定价_2027.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "总股本 2.7597 亿股；2031E 营收 160 亿 / 净利 23.2 亿 × 26x PE"
     valuation_anchor:
@@ -267,7 +272,7 @@ stocks:
       - { market: "A", code: "603650.SH", currency: "CNY", price: 48.80, ma20: null, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: "01_半导体与电子/半导体设备与材料/models/four_peers_valuation_results.json"
     canonical_report: "01_半导体与电子/半导体设备与材料/final/603650_彤程新材_深度研究与客观定价_2027.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "总股本 6.6058 亿股；2031E 营收 82 亿 / 净利 15.58 亿 × 24x PE"
     valuation_anchor:
@@ -312,7 +317,7 @@ stocks:
       - { market: "A", code: "688545.SH", currency: "CNY", price: 54.15, ma20: null, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: "01_半导体与电子/半导体设备与材料/models/four_peers_valuation_results.json"
     canonical_report: "01_半导体与电子/半导体设备与材料/final/688545_兴福电子_深度研究与客观定价_2027.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "总股本 3.6000 亿股；2031E 营收 58 亿 / 净利 10.15 亿 × 22x PE"
     valuation_anchor:
@@ -360,7 +365,7 @@ stocks:
       - { market: "A", code: "688018.SH", currency: "CNY", price: 156.30, ma20: 161.89, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "01_半导体与电子/端侧AIoT/final/688018_乐鑫科技_企业称重与战略深度报告_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "四态幂律概率加权（期望市值 788.4 亿 / ¥336.37）；estpe_FY2 39.11x（近3年72.75%分位）"
     valuation_anchor:
@@ -406,7 +411,7 @@ stocks:
       - { market: "A", code: "603893.SH", currency: "CNY", price: 213.21, ma20: 227.10, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "01_半导体与电子/端侧AIoT/final/603893_瑞芯微_企业称重与战略深度报告_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "estpe_FY2 39.81x（近3年 12.72% 低分位）；净利率 29.9% 六强第1"
     valuation_anchor:
@@ -451,7 +456,7 @@ stocks:
       - { market: "A", code: "688049.SH", currency: "CNY", price: 44.10, ma20: 44.15, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "01_半导体与电子/端侧AIoT/final/688049_炬芯科技_企业称重与战略深度报告_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "广义净现金 15.49 亿（占市值 20%）、扣现金 2027E PE 16.4x、CIM 营收占比 >25%；幂律期望 ¥149.34"
     valuation_anchor:
@@ -497,7 +502,7 @@ stocks:
       - { market: "A", code: "688099.SH", currency: "CNY", price: 83.33, ma20: 87.18, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "01_半导体与电子/端侧AIoT/final/688099_晶晨股份_企业称重与战略深度报告_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "四态幂律概率加权期望 ¥163.71（+14.46% IRR｜赔率比 7.85x）"
     valuation_anchor:
@@ -542,7 +547,7 @@ stocks:
       - { market: "A", code: "688220.SH", currency: "CNY", price: 69.09, ma20: 76.70, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "01_半导体与电子/端侧AIoT/final/688220_翱捷科技_企业称重与战略深度报告_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "2031E 中性 145 亿营收 / 18 亿净利 × 28x = ¥120.49（+11.76% IRR）；幂律期望 ¥166.96（+19.30%）"
     valuation_anchor:
@@ -587,7 +592,7 @@ stocks:
       - { market: "A", code: "301536.SZ", currency: "CNY", price: 76.82, ma20: 88.21, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "01_半导体与电子/端侧AIoT/final/301536_星宸科技_企业称重与战略深度报告_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "2031E 中性 105 亿营收 / 21 亿净利 × 24x = ¥119.32（+9.21%）；幂律期望 ¥165.72（+16.62%）"
     valuation_anchor:
@@ -632,7 +637,7 @@ stocks:
       - { market: "A", code: "603236.SH", currency: "CNY", price: 73.73, ma20: 84.11, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "01_半导体与电子/端侧AIoT/final/603236_移远通信_企业称重与战略深度报告_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "2027E PE 12.77x；线性 12%/15% IRR 买价 ¥65.35/¥57.26；幂律期望 ¥143.88；但现金短债比 0.37x、OCF -18.63亿"
     valuation_anchor:
@@ -677,7 +682,7 @@ stocks:
       - { market: "A", code: "688608.SH", currency: "CNY", price: 123.00, ma20: null, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "01_半导体与电子/端侧AIoT/final/688608_恒玄科技_企业称重与战略深度报告_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "54.4亿广义现金（占市值18.6%）+6nm BES6100流片；但9M26营收-26.8%、前五大客户集中度78.4%"
     valuation_anchor:
@@ -725,7 +730,7 @@ stocks:
       - { market: "A", code: "300661.SZ", currency: "CNY", price: 66.13, ma20: 68.00, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "01_半导体与电子/模拟IC设计/final/300661_圣邦股份_企业称重与战略深度报告_20261225.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "三部 SOTP 中性 ¥63.45（保守 ¥56.50）；现价 66.13 隐含 5 年 ~15% 复合增长"
     valuation_anchor:
@@ -770,7 +775,7 @@ stocks:
       - { market: "A", code: "688536.SH", currency: "CNY", price: 189.00, ma20: 220.31, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "01_半导体与电子/模拟IC设计/final/688536_思瑞浦_企业称重与战略深度报告_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "中性 12% IRR 买价上限 ¥195.21、15% IRR 上限 ¥171.04；但未穿透官方 PDF 附注，去周期深坑锚 ¥148–158"
     valuation_anchor:
@@ -816,7 +821,7 @@ stocks:
       - { market: "A", code: "688052.SH", currency: "CNY", price: 141.29, ma20: 151.05, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "01_半导体与电子/模拟IC设计/final/688052_纳芯微_企业称重与战略深度报告_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "9M26 毛利率二次恶化至 31.42%、连亏 3.75 年、OCF -8.15 亿、2027E PE 45.67x、商誉 5.45 亿"
     valuation_anchor:
@@ -864,7 +869,7 @@ stocks:
       - { market: "A", code: "000807.SZ", currency: "CNY", price: 19.39, ma20: 20.35, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "03_有色与资源/铝/final/000807_云铝股份_深度研究报告_2027.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "广义净现金 211.8 亿；扣现金经营资产仅 4.85x 稳态 PE；6.5%+ 股息垫；2031E 中性 ¥26.02（含息 IRR ~12%）"
     valuation_anchor:
@@ -918,7 +923,7 @@ stocks:
       - { market: "H", code: "02899.HK", currency: "HKD", price: 25.04, ma20: 24.71, price_date: "2026-12-18", price_source: "Wind快照" }
     model_json: "03_有色与资源/铜/verification/latest_refresh_snapshot.json"
     canonical_report: "03_有色与资源/铜/final/2027_全球铜产业_买方实战投资备忘录.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-18"
     key_assumptions: "LME铜 $12,000/t、金 $3,750/oz；铜线 2027E 归母净利 750 亿；巨龙增储备案落地"
     valuation_anchor:
@@ -969,7 +974,7 @@ stocks:
       - { market: "A", code: "603979.SH", currency: "CNY", price: 45.97, ma20: 47.13, price_date: "2026-12-27", price_source: "Wind实测(v2.0)" }
     model_json: null
     canonical_report: "03_有色与资源/铜/final/603979_金诚信_深度研究报告_2027.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-27"
     key_assumptions: "转债转股后总股本 6.6831 亿股；全口径净现金 +13.5 亿；2031E 中性纯价 IRR +14.93%（15% 买价 ¥45.83）"
     valuation_anchor:
@@ -1023,7 +1028,7 @@ stocks:
       - { market: "H", code: "03993.HK", currency: "HKD", price: 11.11, ma20: 10.81, price_date: "2026-12-18", price_source: "Wind快照(历史MA20 GAP)" }
     model_json: "03_有色与资源/铜/verification/latest_refresh_snapshot.json"
     canonical_report: "03_有色与资源/铜/final/603993_洛阳钼业_深度研究报告_2027.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-27"
     key_assumptions: "v2.0 穿透：2031E 铜 $11,000/t、铜100万吨+金20吨 → 净利 420亿×10.5x = ¥20.29（A纯价IRR +10.5%/含息~13.8%）"
     valuation_anchor:
@@ -1076,7 +1081,7 @@ stocks:
       - { market: "A", code: "601168.SH", currency: "CNY", price: 25.91, ma20: 25.73, price_date: "2026-12-25", price_source: "Wind实测(v2.0)" }
     model_json: null
     canonical_report: "03_有色与资源/铜/final/601168_西部矿业_深度研究报告_2027.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-27"
     key_assumptions: "2031E 中性 95 亿净利 × 9.5x = ¥37.87（纯价 IRR +7.89%）；12%/15% 买价 ¥21.49/¥18.83；幂律期望 ¥48.21"
     valuation_anchor:
@@ -1129,7 +1134,7 @@ stocks:
       - { market: "A", code: "600988.SH", currency: "CNY", price: 34.36, ma20: 37.95, price_date: "2026-12-23", price_source: "Wind快照" }
     model_json: null
     canonical_report: "03_有色与资源/黄金/final/2027_贵金属金银_买方实战投资备忘录.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-23"
     key_assumptions: "现货金 $3,628/oz；黄金四锚仅 2/4 未共振；2026 产量指引下调至 12.5–13.0t（较15t失约）"
     valuation_anchor:
@@ -1173,45 +1178,153 @@ stocks:
     paradigm: "cyclical"
     preferred_market: "A"
     listings:
-      - { market: "A", code: "600111.SH", currency: "CNY", price: 35.09, ma20: null, price_date: "2026-12-23", price_source: "Wind实测" }
+      - { market: "A", code: "600111.SH", currency: "CNY", price: 36.01, ma20: 34.17, price_date: "2026-12-25", price_source: "Wind实测(新单票)" }
     model_json: null
-    canonical_report: "03_有色与资源/小金属与稀土/final/稀土行业与北方稀土深度专题_20261224.md"
-    report_synced_date: "2026-12-27"
-    assumptions_as_of: "2026-12-23"
-    key_assumptions: "2026E/2027E 一致预期净利 48.6/59.4 亿（PE 26.1x/21.4x）；氧化镨钕纯价弹性 0.95亿/(万元/吨)"
+    canonical_report: "03_有色与资源/小金属与稀土/final/600111_北方稀土_深度研究报告_2027.md"
+    report_synced_date: "2026-12-28"
+    assumptions_as_of: "2026-12-28"
+    key_assumptions: "纯轻稀土稳态底盘 ¥21.51（概念溢价 40.3%）；2031E 中性 PrNd 85万 → 78亿×20x = ¥43.15（IRR +3.69%，12%/15%买价 ¥24.49/¥21.45）"
     valuation_anchor:
-      floor_price: null
-      floor_note: "UNVERIFIABLE（待补绝对底价模型）"
-      buy_price_primary: null
-      buy_price_secondary: null
-      buy_label: "事件驱动观察（紧盯 2027-01-10 稀土出口管制暂停期窗口与镨钕价格）"
+      floor_price: 21.51
+      floor_note: "纯轻稀土稳态底盘"
+      buy_price_primary: 24.49
+      buy_price_secondary: 21.45
+      buy_label: "长线价值区 ¥21.50–24.50（12%–15% IRR）；右侧事件博弈 ≤4% 守 MA20 ¥34.17"
       valuation_met: false
-      valuation_note: "PE_TTM 29.12x（3年 14.1% 低分位），但 PB 4.56x 处 54.9% 中位，取决于 1/10 政策与镨钕价"
-      target_horizon: "2027E"
+      valuation_note: "信念分 65.5：已放量站稳 MA20（+5.4%）博弈 1/10 反制窗口，但现价含 40.3% 概念溢价、长线 IRR 仅 +3.69%"
+      t5_target_date: "2031-12-31"
+      target_horizon: "2031E"
+      scenarios:
+        bear: { target_price: 19.92, label: "PrNd 65万+机器人不及预期（IRR -11.2%）" }
+        base: { target_price: 43.15, label: "PrNd 85万+500万台机器人（IRR +3.69%）" }
+        bull: { target_price: 62.00, label: "强反制+机器人放量超预期" }
       cyclical_metrics:
         spot_metal_anchor: "氧化镨钕均价弹性 0.95亿/(万元/吨)"
-        implied_metal_price: "2027E PE 21.36x（PB 3Y 54.9%）"
-        fcf_breakeven: "全球轻稀土配额绝对垄断"
-        pb_now: "A: 4.56x"
+        implied_metal_price: "PE_TTM 29.88x（含 40.3% 概念溢价）"
+        fcf_breakeven: "包钢集团 6–12 亿增持托底"
+        pb_now: "A: 4.56x | 股息率 0.36%"
         pb_5y_pct: 54.9
         cycle_temp: 50.0
-        ah_routing: "纯 A 股"
-        upside_summary: "人形机器人远期增量 + 1/10 出口管制事件催化"
+        ah_routing: "纯 A 股（仅 ≤4% 右侧机动仓）"
+        upside_summary: "2031E 中性 ¥43.15（纯价 IRR +3.69%）；1/10 政策窗口驱动"
     gate:
       macro_gate_open: true
-      macro_gate_note: "临近 2027-01-10 稀土出口管制暂停期节点，事件驱动博弈为主"
-      event_warning: "2027-01-10 出口管制政策窗口"
-    portfolio_role: "T2 稀土/战略资源观察"
-    portfolio_conflict: null
+      macro_gate_note: "放量站上 MA20（¥34.17）可做 ≤4% 机动博弈，但长线买点远未到（距 ¥24.49 偏贵 +47.0%）"
+      event_warning: "2027-01-10 中方对美稀土管制暂停期到期"
+    portfolio_role: "T2 右侧事件博弈（≤4%）"
+    portfolio_conflict: "与铜铝主仓合并遵守资源大类 ≤33.3% 总仓红线"
     is_t4_blacklist: false
     research_stage: "L2_初版深度定价"
     research_version: "v1.0"
     next_review_date: "2027-01-10（政策窗口）"
-    thesis: "轻稀土配额绝对龙头，氧化镨钕每涨 1 万元/吨增厚净利 ~0.95 亿元，兼具人形机器人磁材远期期权。"
-    risk_redline: "稀土配额大幅超预期放量或氧化镨钕价格跌破成本支撑。"
+    thesis: "氧化镨钕涨价 + 包钢增持 + 1/10 反制窗口驱动右侧突破 MA20，但长线概念溢价达 40.3%，仅配轻仓快攻。"
+    risk_redline: "有效跌破 MA20（¥34.17）或 1/10 政策延期落空。"
     watchpoints:
-      - "2027-01-10 核验出口管制政策走向"
-      - "高频跟踪氧化镨钕现货均价趋势"
+      - "2027-01-10 核验管制暂停期结果，落空即兑现离场"
+      - "跟踪 2027Q1 第一批稀土总量控制指标增速"
+
+  - id: "china_rare_earth"
+    name: "中国稀土"
+    sector_id: "resources"
+    sub_sector: "中重稀土央企唯一平台"
+    paradigm: "cyclical"
+    preferred_market: "A"
+    listings:
+      - { market: "A", code: "000831.SZ", currency: "CNY", price: 42.72, ma20: 42.98, price_date: "2026-12-25", price_source: "Wind实测" }
+    model_json: null
+    canonical_report: "03_有色与资源/小金属与稀土/final/000831_中国稀土_深度研究报告_2027.md"
+    report_synced_date: "2026-12-28"
+    assumptions_as_of: "2026-12-28"
+    key_assumptions: "含收购凉山预估稀释 11.80 亿股；PE_TTM 116.68x、概念溢价 73.6%；2031E 中性 ¥29.83（IRR -6.93%）"
+    valuation_anchor:
+      floor_price: 10.68
+      floor_note: "2031E保守终局"
+      buy_price_primary: 16.93
+      buy_price_secondary: 14.83
+      buy_label: "长线价值禁买区（12%–15% IRR 买价仅 ¥14.83–16.93）"
+      valuation_met: false
+      valuation_note: "信念分 53.5：全场最贵估值泡沫（116.7x PE / 73.6% 概念溢价），中性 IRR -6.93%、期望 IRR -1.73%"
+      t5_target_date: "2031-12-31"
+      target_horizon: "2031E"
+      scenarios:
+        bear: { target_price: 10.68, label: "保守终局（IRR -24.22%）" }
+        base: { target_price: 29.83, label: "中性终局（IRR -6.93%）" }
+        bull: { target_price: 39.15, label: "四态期望（IRR -1.73%，负期望）" }
+      cyclical_metrics:
+        spot_metal_anchor: "氧化镝/铽现货价格"
+        implied_metal_price: "116.7x PE（含 73.6% 注入/反制溢价）"
+        fcf_breakeven: "负债率 9.8% 极净，但几乎零分红（0.07%）"
+        pb_now: "A: 8.72x"
+        pb_5y_pct: 90.0
+        cycle_temp: 80.0
+        ah_routing: "长线禁买（远观）"
+        upside_summary: "2031E 中性 IRR -6.93%（负期望，盈亏比 0.76x）"
+    gate:
+      macro_gate_open: false
+      macro_gate_note: "现价仍压制于 MA20（¥42.98，-0.6%）下方且估值泡沫极大，长线禁买"
+      event_warning: "2027-01-10 反制窗口；中稀凉山收购摊薄风险"
+    portfolio_role: "T3 估值泡沫禁买（长线远观）"
+    portfolio_conflict: null
+    is_t4_blacklist: false
+    research_stage: "L2_初版深度定价"
+    research_version: "v1.0"
+    next_review_date: "2027-01-10（反制窗口）"
+    thesis: "资产负债表极净的中重稀土央企平台，但 116.7x PE 与 73.6% 概念溢价透支未来 5 年预期（负期望 IRR）。"
+    risk_redline: "1/10 反制延期落空、镝/铽现货阴跌或资产注入高价摊薄。"
+    watchpoints:
+      - "严守不追高纪律，仅作 1/10 政策情绪风向标观察"
+
+  - id: "jlmag"
+    name: "金力永磁"
+    sector_id: "resources"
+    sub_sector: "高性能稀土永磁/机器人转子"
+    paradigm: "cyclical"
+    preferred_market: "A"
+    listings:
+      - { market: "A", code: "300748.SZ", currency: "CNY", price: 26.20, ma20: 24.41, price_date: "2026-12-25", price_source: "Wind实测" }
+    model_json: null
+    canonical_report: "03_有色与资源/小金属与稀土/final/300748_金力永磁_深度研究报告_2027.md"
+    report_synced_date: "2026-12-28"
+    assumptions_as_of: "2026-12-28"
+    key_assumptions: "A+H 折算 13.82 亿股；传统底盘 170 亿（概念溢价 53.1%）；2031E 中性 ¥27.86（纯价 IRR +1.23%）"
+    valuation_anchor:
+      floor_price: 11.00
+      floor_note: "2031E保守终局"
+      buy_price_primary: 15.81
+      buy_price_secondary: 13.85
+      buy_label: "长线价值区 ¥14.00–16.00（12%–15% IRR）；右侧趋势 ≤4% 守 MA20 ¥24.41"
+      valuation_met: false
+      valuation_note: "信念分 62.0：机器人收入翻倍且站稳 MA20（+7.3%），但含 53.1% 机器人溢价、中性 IRR 仅 +1.23%"
+      t5_target_date: "2031-12-31"
+      target_horizon: "2031E"
+      scenarios:
+        bear: { target_price: 11.00, label: "磁材内卷+机器人低于预期（IRR -15.9%）" }
+        base: { target_price: 27.86, label: "6万吨满产+机器人15-20%（IRR +1.23%）" }
+        bull: { target_price: 40.54, label: "四态期望（IRR +9.12%，赔率比 4.65x）" }
+      power_law_irr_pct: 9.12
+      cyclical_metrics:
+        spot_metal_anchor: "机器人收入翻倍至 4.28 亿"
+        implied_metal_price: "PE_TTM 37.88x（含 53.1% 机器人溢价）"
+        fcf_breakeven: "股息率 1.79%，负债率升至 53.5%"
+        pb_now: "A: 4.84x"
+        pb_5y_pct: 62.3
+        cycle_temp: 60.0
+        ah_routing: "A 股（仅 ≤4% 右侧机动仓）"
+        upside_summary: "2031E 中性 ¥27.86（IRR +1.23%）；四态期望 +9.12%"
+    gate:
+      macro_gate_open: true
+      macro_gate_note: "站稳 MA20（¥24.41，+7.3%）可轻仓跟随趋势，但长线估值偏贵 +65.7%"
+      event_warning: "出口敞口受中美磁材管制双向夹击"
+    portfolio_role: "T2 机器人趋势机动仓（≤4%）"
+    portfolio_conflict: null
+    is_t4_blacklist: false
+    research_stage: "L2_初版深度定价"
+    research_version: "v1.0"
+    next_review_date: "2027-04（2026年报机器人订单兑现）"
+    thesis: "全球第一高性能磁材龙头、机器人收入已真兑现，但 37.9x PE 含 53.1% 溢价，仅配轻仓守 MA20 做右侧趋势。"
+    risk_redline: "有效跌破 MA20（¥24.41）无条件止损；或磁材成品全面出口管制。"
+    watchpoints:
+      - "跟踪人形机器人转子模组量产进度与毛利率是否守住 ≥18%"
 
   - id: "tongling"
     name: "铜陵有色"
@@ -1223,7 +1336,7 @@ stocks:
       - { market: "A", code: "000630.SZ", currency: "CNY", price: null, ma20: null, price_date: "2026-12-18", price_source: "UNVERIFIABLE(T4黑名单)" }
     model_json: null
     canonical_report: "03_有色与资源/铜/final/2027_全球铜产业_买方实战投资备忘录.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-18"
     key_assumptions: "9M26 OCF -41.43 亿；现金短债比 0.23x；现货 TC -$190.23/t"
     valuation_anchor:
@@ -1272,7 +1385,7 @@ stocks:
       - { market: "A", code: "000776.SZ", currency: "CNY", price: 19.05, ma20: 19.01, price_date: "2026-12-18", price_source: "Wind快照" }
     model_json: "04_非银金融/verification/latest_refresh_snapshot.json"
     canonical_report: "04_非银金融/final/2027_非银金融_买方实战投资备忘录.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-18"
     key_assumptions: "10Y 国债 1.5058%；FY27E 盈利压测 -15%；H 股 0.73x PB + 税后股息 4.53%"
     valuation_anchor:
@@ -1320,7 +1433,7 @@ stocks:
       - { market: "H", code: "02328.HK", currency: "HKD", price: 16.69, ma20: 16.87, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "04_非银金融/final/02328_中国财险_深度研究与客观定价_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-27"
     key_assumptions: "2031E 中性 COR 96.3%/ROE 12.5% × 1.15x PB = HK$25.66 + 累计股息 HK$4.14；税后 12% IRR 安全上限 HK$17.49"
     valuation_anchor:
@@ -1372,7 +1485,7 @@ stocks:
       - { market: "H", code: "02318.HK", currency: "HKD", price: 49.62, ma20: 51.17, price_date: "2026-12-18", price_source: "Wind快照" }
     model_json: "04_非银金融/verification/latest_refresh_snapshot.json"
     canonical_report: "04_非银金融/final/2027_非银金融_买方实战投资备忘录.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-18"
     key_assumptions: "10Y 国债 1.5058%；集团 P/EV 0.57x；压测底线息 5.03%"
     valuation_anchor:
@@ -1420,7 +1533,7 @@ stocks:
       - { market: "A", code: "601688.SH", currency: "CNY", price: 16.68, ma20: 17.07, price_date: "2026-12-24", price_source: "Wind实测" }
     model_json: null
     canonical_report: "04_非银金融/final/601688_华泰证券_深度研究与客观定价_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-27"
     key_assumptions: "剔永续债真实 PB 1.01x；2031E 中性 ¥25.50 + 累息 ¥2.90（含息 IRR +11.77%，12%上限 ¥16.52 / 15%底 ¥14.58）"
     valuation_anchor:
@@ -1471,7 +1584,7 @@ stocks:
       - { market: "H", code: "02611.HK", currency: "HKD", price: 11.26, ma20: 11.74, price_date: "2026-12-18", price_source: "Wind快照" }
     model_json: "04_非银金融/verification/latest_refresh_snapshot.json"
     canonical_report: "04_非银金融/final/601211_国泰海通_深度研究与客观定价_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-27"
     key_assumptions: "A 真实 PB 0.946x（负溢价 -5% 低于保守底盘 ¥15.78）；2031E A股 ¥22.85 + 累息 ¥2.54（IRR +11.66%）；H 股 0.52x PB + 税后息 5.30%"
     valuation_anchor:
@@ -1521,7 +1634,7 @@ stocks:
       - { market: "A", code: "300059.SZ", currency: "CNY", price: 18.02, ma20: 18.22, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: null
     canonical_report: "04_非银金融/final/300059_东方财富_深度研究与客观定价_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-27"
     key_assumptions: "2031E 中性 195 亿净利 × 24x = ¥29.58 + 累息 ¥0.62（IRR +10.95%，12% 上限 ¥17.22 / 52周低 ¥17.18）"
     valuation_anchor:
@@ -1574,7 +1687,7 @@ stocks:
       - { market: "A", code: "603456.SH", currency: "CNY", price: 15.84, ma20: null, price_date: "2026-12-22", price_source: "Wind实测" }
     model_json: null
     canonical_report: "02_医药生物/final/九洲药业_深度研究与客观定价_202612.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-22"
     key_assumptions: "净现金 28.74 亿（超额现金 18.7 亿）；2027E SOTP 基准 ¥19.34（+22.1%）；悲观 DCF ¥16.13 亦高于现价"
     valuation_anchor:
@@ -1618,7 +1731,7 @@ stocks:
       - { market: "A", code: "688266.SH", currency: "CNY", price: 82.62, ma20: null, price_date: "2026-12-22", price_source: "Wind实测" }
     model_json: null
     canonical_report: "02_医药生物/final/泽璟制药_鼎龙股份_深度研究与客观定价_202612.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-22"
     key_assumptions: "全专利周期 rNPV 基准 ¥76.65（-7.2%）；已上市4药+净现金+ZG006大中华区构筑 ¥42/股硬底"
     valuation_anchor:
@@ -1666,7 +1779,7 @@ stocks:
       - { market: "H", code: "02338.HK", currency: "HKD", price: 21.20, ma20: null, price_date: "2026-12-24", price_source: "Wind实测" }
     model_json: "05_高端装备与机械/models/weichai_valuation_results.json"
     canonical_report: "05_高端装备与机械/final/000338_潍柴动力_深度研究与客观定价_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "去概念化纯传统底盘中枢 ¥15.28（隐含 AIDC+SOFC 溢价仅 17.5%）；2031E 中性 ¥28.59 + 累息 ¥5.25（含息 IRR A +12.67% / H +13.28%）"
     valuation_anchor:
@@ -1713,7 +1826,7 @@ stocks:
       - { market: "A", code: "603508.SH", currency: "CNY", price: 21.63, ma20: 20.27, price_date: "2026-12-25", price_source: "Wind实测" }
     model_json: "05_高端装备与机械/models/siwei_valuation_results.json"
     canonical_report: "05_高端装备与机械/final/603508_思维列控_深度研究与客观定价_20261227.md"
-    report_synced_date: "2026-12-27"
+    report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
     key_assumptions: "去概念化纯存量维保底盘 ¥18.21（隐含成长溢价仅 15.8%）；2031E 中性 ¥31.28 + 累息 ¥5.84（含息 IRR +11.40%）"
     valuation_anchor:
@@ -1749,3 +1862,58 @@ stocks:
     watchpoints:
       - "补齐 2025 年报及 2026 三季报 PDF，穿透审计蓝信科技商誉减值测试"
       - "跟踪国铁集团 LKJ-15S 与 5G-R 换代招标兑现"
+
+  # ==============================================================================
+  # 8. 交通运输与航运（1 家）
+  # ==============================================================================
+  - id: "haitong_dev"
+    name: "海通发展"
+    sector_id: "shipping"
+    sub_sector: "干散货航运（百船+重吊）"
+    paradigm: "cyclical"
+    preferred_market: "A"
+    listings:
+      - { market: "A", code: "603162.SH", currency: "CNY", price: 9.98, ma20: 10.27, price_date: "2026-12-25", price_source: "Wind实测" }
+    model_json: "06_交通运输与航运/models/haitong_valuation_results.json"
+    canonical_report: "06_交通运输与航运/final/603162_海通发展_深度研究与客观定价_20261228.md"
+    report_synced_date: "2026-12-28"
+    assumptions_as_of: "2026-12-25"
+    key_assumptions: "计入 20 亿定增完全稀释 16.18 亿股；去周期底盘 ¥5.21（含 47.8% 高景气溢价）；2031E 中性 ¥9.27 + 累息 ¥0.81（含息 IRR +0.20%）"
+    valuation_anchor:
+      floor_price: 5.21
+      floor_note: "去周期稳态底盘"
+      buy_price_primary: 5.72
+      buy_price_secondary: 5.01
+      buy_label: "重仓击球区 ≤¥5.72（12%全回报上限，PB≤1.26x）；观察试探 ¥6.0–7.5"
+      valuation_met: false
+      valuation_note: "周期高点支付 2.66x PB，透支未来 5 年红利（中性含息 IRR 仅 +0.20%，乐观也仅 +9.32%）"
+      t5_target_date: "2031-12-31"
+      target_horizon: "2031E"
+      scenarios:
+        bear: { target_price: 4.42, label: "BDI 1400 下行（含息 IRR -13.05%）" }
+        base: { target_price: 9.27, label: "BDI 2000 中枢（含息 IRR +0.20%）" }
+        bull: { target_price: 14.46, label: "超级周期延续（含息 IRR +9.32%）" }
+      irr_override_pct: 0.20
+      cyclical_metrics:
+        spot_metal_anchor: "BDI 中枢锚 1,500–2,000 点"
+        implied_metal_price: "去周期稳态底盘 ¥5.21（47.8% 高景气溢价）"
+        fcf_breakeven: "20 亿定增拟摊薄股本 +17.0%"
+        pb_now: "A: 备考 2.17x（表观 2.66x）"
+        pb_5y_pct: 85.0
+        cycle_temp: 75.0
+        ah_routing: "纯 A 股（重资产航运）"
+        upside_summary: "2031E 含息 IRR 仅 +0.20%（乐观也仅 +9.32%）"
+    gate:
+      macro_gate_open: false
+      macro_gate_note: "压制于全部均线下方（MA20 ¥10.27，-2.8%），且现价显著偏贵 +74.5%"
+      event_warning: "2026-09 公告拟定增 20 亿（摊薄 +17%），待定增落地与 BDI 回归"
+    portfolio_role: "T3 周期高位观望（0%）"
+    portfolio_conflict: null
+    is_t4_blacklist: false
+    research_stage: "L2_初版深度定价"
+    research_version: "v1.0"
+    next_review_date: "2027-04（定增落地与 BDI 节奏）"
+    thesis: "商品干散货航运龙头在景气高点支付 2.66x PB，即使乐观情景 5 年含息 IRR 也仅 +9.32%，耐心等回落至 ¥5.72 下方。"
+    risk_redline: "BDI 跌回 1,400 点下方或行业过热扩产导致运价承压。"
+    watchpoints:
+      - "跟踪 20 亿定增落地价格与 BDI 运价指数回调节奏"

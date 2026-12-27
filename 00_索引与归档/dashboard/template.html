@@ -418,8 +418,11 @@ function renderTop() {
     : "运行模式：静态离线模式（双击秒开；如需一键刷价与直读 .md 请双击 launch_dashboard.command）";
 
   const m = DATA.macro_anchors || {};
+  const st = DATA.stats || {};
   document.getElementById("macroBar").innerHTML = `
-    <span class="macro-item">宏观基准日 <b>${esc(m.as_of || "—")}</b></span>
+    <span class="macro-item">全库价格基准日 <b>${esc(st.price_date_span || m.as_of || "—")}</b>${st.price_lag_count ? ` <span style="color:var(--amber-fg);font-weight:700;">(${st.price_lag_count}家滞后&gt;3天)</span>` : ""}</span>
+    <span class="macro-sep">|</span>
+    <span class="macro-item">宏观锚 <b>${esc(m.as_of || "—")}</b></span>
     <span class="macro-sep">|</span>
     <span class="macro-item">LME铜 <b>$${m.lme_copper_usd_t ?? "—"}</b>（基差 ${m.lme_ann_basis_pct ?? "—"}%）</span>
     <span class="macro-sep">|</span>
@@ -439,7 +442,6 @@ function renderTop() {
     ab.style.display = "none";
   }
 
-  const st = DATA.stats || {};
   const nearEvents = (DATA.upcoming_events || []).filter(e => e.days_left !== null && e.days_left >= 0 && e.days_left <= 35);
   const nextEvText = nearEvents.length
     ? `${nearEvents[0].date.slice(5)} ${nearEvents[0].label.slice(0, 18)}...`
@@ -578,8 +580,9 @@ function renderPriceMa20Cell(s) {
   const c = s.computed;
   const dev = c.ma20_dev_pct;
   const devCls = dev === null ? "" : (dev >= -1.5 && dev <= 12 ? "pos-good" : (dev < -1.5 ? "pos-warn" : "pos-bad"));
+  const lagMark = (c.price_date_lag_days > 3 && !s.is_t4_blacklist) ? ` <span style="color:var(--amber-fg);font-weight:700;" title="滞后全库最新交易日 ${c.price_date_lag_days} 天">⏳</span>` : "";
   return `
-    <div class="cell-main num">${fmtPx(c.current_price, c.currency_symbol)}</div>
+    <div class="cell-main num">${fmtPx(c.current_price, c.currency_symbol)}${lagMark}</div>
     <div class="cell-sub num">MA20 ${fmtPx(c.ma20, c.currency_symbol)} (<span class="${devCls}">${fmtPct(dev)}</span>)</div>
     <div class="cell-sub" style="font-size:10.5px;">${esc(c.price_date)} · ${esc(c.price_source)}</div>
   `;

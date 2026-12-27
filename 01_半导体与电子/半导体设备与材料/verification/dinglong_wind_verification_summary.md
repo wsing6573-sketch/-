@@ -3,8 +3,8 @@
 - **基准截止日**：A 股 `2026-12-25` / 海外 `2026-12-24`
 - **数据来源**：Wind Alice 万得金融数据服务（全量实测，缺失字段留空标注 `UNVERIFIABLE` 或 `—`，绝不填 0 或编造）
 - **日频覆盖**：`2017-01-03` 至 `2026-12-25`，共 **`2424`** 个交易日
-- **配套明细 Excel**：[dinglong_valuation_master.xlsx](file:///Users/xing/Projects/行业与个股研究/01_半导体与电子/半导体设备与材料/verification/dinglong_valuation_master.xlsx)
-- **原始断点缓存**：[wind_dinglong_full_cache.json](file:///Users/xing/Projects/行业与个股研究/01_半导体与电子/半导体设备与材料/verification/wind_dinglong_full_cache.json)
+- **配套明细 Excel**：[dinglong_valuation_master.xlsx](dinglong_valuation_master.xlsx)
+- **原始断点缓存**：[wind_dinglong_full_cache.json](wind_dinglong_full_cache.json)
 
 ---
 

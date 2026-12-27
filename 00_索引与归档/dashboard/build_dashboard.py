@@ -207,17 +207,22 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
 
     sorted_stocks = sorted(stocks, key=sort_key)
 
-    # Top 5 quick leaderboards (excluding T4)
+    # Top 6 quick leaderboards (excluding T4)
     active = [s for s in stocks if not s.get("is_t4_blacklist")]
     top_buy = sorted([s for s in active if s["computed"]["buy_gap_pct"] is not None], key=lambda x: x["computed"]["buy_gap_pct"])[:6]
     top_floor = sorted([s for s in active if s["computed"]["downside_to_floor_pct"] is not None], key=lambda x: abs(x["computed"]["downside_to_floor_pct"]))[:6]
     top_rr = sorted([s for s in active if s["computed"]["reward_risk_ratio"] is not None], key=lambda x: x["computed"]["reward_risk_ratio"], reverse=True)[:6]
 
+    span = snapshot.get("stats", {}).get("price_date_span", "—")
+    lag_cnt = snapshot.get("stats", {}).get("price_lag_count", 0)
+    lag_note = f"（其中 **`{lag_cnt}` 家** 价格基准日滞后最新交易日 >3 天，已标 `⏳`）" if lag_cnt else "（全部对齐）"
+
     lines: List[str] = []
     lines.append("# 全库个股「离底部 · 建仓价 · 空间」横向对比总表")
     lines.append("")
     lines.append(f"> **自动编译时间**：`{snapshot['built_at']}` ｜ **覆盖标的**：`{len(stocks)} 家`（含 `{snapshot['stats']['t4_count']} 家` T4 排雷隔离样本）")
-    lines.append("> **同源入口**：[网页版作战看板 index.html](file:///Users/xing/Projects/行业与个股研究/00_索引与归档/dashboard/index.html) ｜ [Excel/Numbers 版 CSV](file:///Users/xing/Projects/行业与个股研究/00_索引与归档/全库个股横比总表.csv) ｜ [全库总索引 README.md](file:///Users/xing/Projects/行业与个股研究/README.md)")
+    lines.append(f"> **价格基准日跨度**：`{span}` {lag_note}")
+    lines.append("> **同源入口**：[网页版作战看板 index.html](00_索引与归档/dashboard/index.html) ｜ [Excel/Numbers 版 CSV](00_索引与归档/全库个股横比总表.csv) ｜ [全库总索引 README.md](README.md)")
     lines.append("> **口径说明**：① **离底部** = `(底部锚 / 现价 - 1)`，负数越小说明安全垫越厚；② **距建仓价** = `(现价 / 主建仓价 - 1)`，`≤ 0%` 表示已落入或低于建仓价；③ **未来空间** = `(中性目标价 / 现价 - 1)`，旁注期限（`2031E` 5年终局 / `12M` 1年目标 / `2027E`）；④ **盈亏比** = `未来空间 ÷ |离底部|`；缺失项标 `UNVERIFIABLE`。")
     lines.append("")
 
@@ -279,8 +284,9 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
         c = s["computed"]
         va = s["valuation_anchor"]
         sym = c["currency_symbol"]
-        rep_url = f"file://{s.get('canonical_report_abs', '')}"
-        px_str = f"`{fmt_num(c['current_price'], sym, digits=2)}` ({c['price_date'][5:]})" if c["current_price"] is not None else "`UNVERIFIABLE`"
+        rep_rel = s.get("canonical_report", "").replace(" ", "%20")
+        lag_flag = " ⏳" if c.get("price_date_lag_days", 0) > 3 and not s.get("is_t4_blacklist") else ""
+        px_str = f"`{fmt_num(c['current_price'], sym, digits=2)}` ({c['price_date'][5:]}{lag_flag})" if c["current_price"] is not None else "`UNVERIFIABLE`"
         fl_str = f"`{fmt_num(va.get('floor_price'), sym, digits=2)}` ({va.get('floor_note', '')})" if va.get("floor_price") is not None else f"`{va.get('floor_note', 'UNVERIFIABLE')}`"
         down_str = f"**`{fmt_num(c['downside_to_floor_pct'], suffix='%', signed=True)}`**" if c["downside_to_floor_pct"] is not None else "—"
         buy_str = f"`{fmt_num(va.get('buy_price_primary'), sym, digits=2)}`" if va.get("buy_price_primary") is not None else "—"
@@ -290,7 +296,7 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
         tp_str = f"`{fmt_num(base_tp, sym, digits=2)}` ({hz})" if base_tp is not None else "—"
         up_str = f"**`{fmt_num(c['base_upside_pct'], suffix='%', signed=True)}`**" if c["base_upside_pct"] is not None else "—"
         lines.append(
-            f"| [{s['name']}]({rep_url}) `{c['primary_code']}` | {sec_name_map.get(s['sector_id'], '')} | "
+            f"| [{s['name']}]({rep_rel}) `{c['primary_code']}` | {sec_name_map.get(s['sector_id'], '')} | "
             f"{px_str} | {fl_str} | {down_str} | {buy_str} | {gap_str} | {tp_str} | {up_str} | "
             f"{c['upside_brief']} | {light_emoji(c['light']['code'])} {c['light']['label']} |"
         )
@@ -531,6 +537,36 @@ def build(check_only: bool = False) -> int:
         }
         enriched_stocks.append(stock)
 
+    # Detect cross-portfolio price date spread (anti date-tear)
+    all_px_dates = []
+    for x in enriched_stocks:
+        if x.get("is_t4_blacklist") or x["computed"]["current_price"] is None:
+            continue
+        pd = x["computed"].get("price_date", "")
+        if len(pd) >= 10:
+            all_px_dates.append(pd[:10])
+    latest_px_date = max(all_px_dates) if all_px_dates else today.isoformat()
+    oldest_px_date = min(all_px_dates) if all_px_dates else latest_px_date
+    price_date_span = f"{oldest_px_date} ~ {latest_px_date}" if oldest_px_date != latest_px_date else latest_px_date
+    price_lag_count = 0
+    for x in enriched_stocks:
+        pd = x["computed"].get("price_date", "")
+        lag_days = 0
+        if len(pd) >= 10:
+            try:
+                lag_days = max(0, (dt.date.fromisoformat(latest_px_date) - dt.date.fromisoformat(pd[:10])).days)
+            except Exception:
+                lag_days = 0
+        x["computed"]["price_date_lag_days"] = lag_days
+        if lag_days > 3 and not x.get("is_t4_blacklist"):
+            price_lag_count += 1
+    if price_lag_count > 0:
+        alerts.append({
+            "type": "price_date_tear",
+            "stock": "全库基准日",
+            "msg": f"价格基准日跨度 {price_date_span}，共 {price_lag_count} 家标的滞后最新日 >3 天（建议在本地运行 refresh_prices.py 对齐）",
+        })
+
     unregistered = detect_unregistered_reports(WORKSPACE_ROOT, registered_reports)
 
     sectors_out = []
@@ -567,6 +603,9 @@ def build(check_only: bool = False) -> int:
             "amber_count": sum(1 for x in enriched_stocks if x["computed"]["light"]["code"] == "AMBER"),
             "t4_count": sum(1 for x in enriched_stocks if x["computed"]["light"]["code"] == "BLACK"),
             "alert_count": len(alerts),
+            "price_date_span": price_date_span,
+            "latest_price_date": latest_px_date,
+            "price_lag_count": price_lag_count,
             "missing_pdf_issuers": sum(1 for x in enriched_stocks if not x.get("is_t4_blacklist") and x["computed"]["filings"]["present_count"] < 3),
         },
     }

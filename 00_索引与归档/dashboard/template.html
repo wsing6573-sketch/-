@@ -300,6 +300,7 @@
         <button class="tab-btn" data-view="nonbank">非银金融（真实PB/息差）</button>
       </div>
       <div class="filters">
+        <button class="chip" id="core8Chip" title="只看安全垫与赔率双优的核心 8 席实战名单">⭐ 核心 8 席</button>
         <button class="chip active" data-light="ALL">全部状态</button>
         <button class="chip" data-light="GREEN">仅可建仓</button>
         <button class="chip" data-light="AMBER">待确认/接近</button>
@@ -355,6 +356,7 @@ const state = {
   sector: null,
   view: "overview",
   light: "ALL",
+  core8Only: false,
   hideT4: false,
   search: "",
   sort: "buy_gap",
@@ -508,6 +510,7 @@ function getFilteredStocks() {
   if (state.sector) list = list.filter(s => s.sector_id === state.sector);
   if (state.view !== "overview") list = list.filter(s => s.paradigm === state.view);
   if (state.light !== "ALL") list = list.filter(s => s.computed.light.code === state.light);
+  if (state.core8Only) list = list.filter(s => !!s.core_8);
   if (state.hideT4) list = list.filter(s => !s.is_t4_blacklist);
   if (state.search.trim()) {
     const q = state.search.trim().toLowerCase();
@@ -556,8 +559,9 @@ function renderStockNameCell(s) {
   const posMark = USER_STATE.positions?.[s.id];
   return `
     <div class="stock-name">
-      <span>${esc(s.name)}</span>
+      <span>${s.core_8 ? '⭐ ' : ''}${esc(s.name)}</span>
       <span class="mkt-tag ${mktCls}">首选${esc(c.primary_market)}</span>
+      ${s.core_8 && s.core_budget_pct ? `<span class="mini-tag mt-amber">目标${s.core_budget_pct}%</span>` : ""}
       ${posMark ? `<span class="mini-tag mt-green">${esc(posMark)}</span>` : ""}
       <span class="work-badge ${stCls}">${esc(stageShort)} ${esc(s.research_version)}</span>
       ${pdfMiss ? `<span class="work-badge wb-pdf-miss">PDF ${c.filings.present_count}/3</span>` : ""}
@@ -942,6 +946,12 @@ document.querySelectorAll(".filters .chip[data-light]").forEach(btn => {
     document.querySelectorAll(".filters .chip[data-light]").forEach(b => b.classList.toggle("active", b === btn));
     renderTable();
   });
+});
+
+document.getElementById("core8Chip").addEventListener("click", e => {
+  state.core8Only = !state.core8Only;
+  e.currentTarget.classList.toggle("active", state.core8Only);
+  renderTable();
 });
 
 document.getElementById("hideT4Chip").addEventListener("click", e => {

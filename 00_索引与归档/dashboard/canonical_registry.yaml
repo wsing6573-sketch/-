@@ -448,6 +448,9 @@ stocks:
 
   - id: "actions"
     name: "炬芯科技"
+    core_8: true
+    core_tier: "第二梯队 · 科技矛头"
+    core_budget_pct: 6
     sector_id: "aiot"
     sub_sector: "端侧AI音频 / 存内计算CIM"
     paradigm: "growth"
@@ -861,6 +864,9 @@ stocks:
   # ==============================================================================
   - id: "yunlv"
     name: "云铝股份"
+    core_8: true
+    core_tier: "第二梯队 · 门边高赔率"
+    core_budget_pct: 10
     sector_id: "resources"
     sub_sector: "水电绿铝高股息龙头"
     paradigm: "cyclical"
@@ -914,6 +920,9 @@ stocks:
 
   - id: "zijin"
     name: "紫金矿业"
+    core_8: true
+    core_tier: "第一梯队 · 右侧底仓"
+    core_budget_pct: 12
     sector_id: "resources"
     sub_sector: "铜+金全球矿业龙头"
     paradigm: "cyclical"
@@ -966,6 +975,9 @@ stocks:
 
   - id: "jchx"
     name: "金诚信"
+    core_8: true
+    core_tier: "第二梯队 · 门边高赔率"
+    core_budget_pct: 10
     sector_id: "resources"
     sub_sector: "矿服+自有铜矿成长"
     paradigm: "cyclical"
@@ -1376,6 +1388,9 @@ stocks:
   # ==============================================================================
   - id: "gfsec"
     name: "广发证券"
+    core_8: true
+    core_tier: "第一梯队 · 右侧底仓"
+    core_budget_pct: 12
     sector_id: "nonbank"
     sub_sector: "头部券商（资管+高息）"
     paradigm: "nonbank"
@@ -1425,6 +1440,9 @@ stocks:
 
   - id: "picc_pc"
     name: "中国财险"
+    core_8: true
+    core_tier: "第一梯队 · 右侧底仓"
+    core_budget_pct: 12
     sector_id: "nonbank"
     sub_sector: "财险绝对龙头（独立承保周期）"
     paradigm: "nonbank"
@@ -1770,6 +1788,9 @@ stocks:
   # ==============================================================================
   - id: "weichai"
     name: "潍柴动力"
+    core_8: true
+    core_tier: "第二梯队 · 门边高赔率"
+    core_budget_pct: 10
     sector_id: "machinery"
     sub_sector: "重卡动力/AIDC大缸径柴发"
     paradigm: "growth"
@@ -1818,6 +1839,9 @@ stocks:
 
   - id: "siwei"
     name: "思维列控"
+    core_8: true
+    core_tier: "第一梯队 · 右侧底仓"
+    core_budget_pct: 8
     sector_id: "machinery"
     sub_sector: "轨交列控系统（LKJ龙头）"
     paradigm: "growth"
@@ -1828,7 +1852,7 @@ stocks:
     canonical_report: "05_高端装备与机械/final/603508_思维列控_深度研究与客观定价_20261227.md"
     report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
-    key_assumptions: "去概念化纯存量维保底盘 ¥18.21（隐含成长溢价仅 15.8%）；2031E 中性 ¥31.28 + 累息 ¥5.84（含息 IRR +11.40%）"
+    key_assumptions: "v2.0 PDF穿透完成（零有息负债净现金12.22亿/研发资本化0/蓝信商誉缓冲+2.08亿/2025分红率35.96%）；纯存量底盘 ¥18.21；2031E 中性 ¥31.28 + 累息 ¥5.84（按65%分红含息 +11.40%）"
     valuation_anchor:
       floor_price: 18.21
       floor_note: "纯存量维保底盘"
@@ -1836,7 +1860,7 @@ stocks:
       buy_price_secondary: 18.45
       buy_label: "观察底仓 ¥19.5–21.5（12%全回报上限 ¥21.06）；重仓区 ¥17.5–19.0（15%上限 ¥18.45）"
       valuation_met: true
-      valuation_note: "站稳 MA20（¥20.27，+6.7%），现价 ¥21.63 紧贴 12% 全回报上限（¥21.06），待补 PDF 穿透商誉"
+      valuation_note: "v2.0附注验真过关：站稳MA20（+6.7%），紧贴12%全回报上限；留意2025常规分红率35.96%低于65%假设"
       t5_target_date: "2031-12-31"
       target_horizon: "2031E"
       scenarios:
@@ -1846,21 +1870,22 @@ stocks:
       irr_override_pct: 11.40
       power_law_irr_pct: null
       odds_ratio: null
-      chip_floor: "纯存量维保底盘 ¥18.21（严口径净现金 13.74 亿，实控人持股 45.72% 质押仅 2.62%）"
+      chip_floor: "纯存量维保底盘 ¥18.21（严口径净现金 12.22 亿，实控人 45.72% 零质押）"
     gate:
       macro_gate_open: true
-      macro_gate_note: "已站稳 MA20 甜蜜带（+6.71%）且估值紧贴 12% 全回报线，可建第一批观察底仓（重仓前需补 PDF 穿透商誉）"
-      event_warning: "尚缺本地 PDF 穿透商誉减值风险"
-    portfolio_role: "T2 轨交高息现金牛（待补商誉PDF）"
+      macro_gate_note: "v2.0附注穿透通过 + 站稳MA20甜蜜带（+6.71%），可执行第一批观察底仓（3%–4%），重仓盯26年报分红率与蓝信商誉"
+      event_warning: "蓝信商誉缓冲 +2.08 亿（+10.4%），2025 常规分红率回落至 35.96%（需盯 26 年报是否回到 50%+）"
+    portfolio_role: "T1 核心8席·轨交高息现金牛（v2.0）"
     portfolio_conflict: null
     is_t4_blacklist: false
-    research_stage: "L2_初版深度定价"
-    research_version: "v1.0"
-    next_review_date: "2027-04（2026年报 + 补齐 PDF 穿透商誉）"
-    thesis: "轨交 LKJ 列控绝对龙头，纯存量维保底盘 ¥18.21 托底（概念溢价仅 15.8%），常态 65% 分红率 + 站稳 MA20。"
-    risk_redline: "蓝信科技等并购商誉大额减值，或国铁集团 LKJ-15S 招标换代节奏大幅推迟。"
+    research_stage: "L3_附注穿透校准"
+    research_version: "v2.0"
+    next_review_date: "2027-04（2026年报分红率与蓝信商誉减值测试）"
+    thesis: "零有息负债+研发全费用化+蓝信科技净利率44.1%+应收85%在1年内，纯存量维保底盘 ¥18.21 扎实，已通过官方PDF穿透。"
+    risk_redline: "蓝信科技收入大幅下滑触发二次商誉减值，或国铁集团 LKJ-15S 换代大幅推迟、常规分红率长期低于 35%。"
     watchpoints:
-      - "补齐 2025 年报及 2026 三季报 PDF，穿透审计蓝信科技商誉减值测试"
+      - "2027-04 年报核验常规分红率能否从 35.96% 恢复至 50%–65%"
+      - "盯防蓝信科技收入与毛利率维持稳态（商誉缓冲 +2.08 亿元）"
       - "跟踪国铁集团 LKJ-15S 与 5G-R 换代招标兑现"
 
   # ==============================================================================
@@ -1878,7 +1903,7 @@ stocks:
     canonical_report: "06_交通运输与航运/final/603162_海通发展_深度研究与客观定价_20261228.md"
     report_synced_date: "2026-12-28"
     assumptions_as_of: "2026-12-25"
-    key_assumptions: "计入 20 亿定增完全稀释 16.18 亿股；去周期底盘 ¥5.21（含 47.8% 高景气溢价）；2031E 中性 ¥9.27 + 累息 ¥0.81（含息 IRR +0.20%）"
+    key_assumptions: "计入 20 亿定增完全稀释 16.18 亿股；真实广义净负债 14.75 亿（含售后回租长期应付款 7.07 亿）；去周期底盘 ¥5.21；2031E 中性 ¥9.27 + 累息 ¥0.81（含息 IRR +0.20%）"
     valuation_anchor:
       floor_price: 5.21
       floor_note: "去周期稳态底盘"
@@ -1910,10 +1935,10 @@ stocks:
     portfolio_role: "T3 周期高位观望（0%）"
     portfolio_conflict: null
     is_t4_blacklist: false
-    research_stage: "L2_初版深度定价"
-    research_version: "v1.0"
+    research_stage: "L3_附注穿透验真"
+    research_version: "v2.0"
     next_review_date: "2027-04（定增落地与 BDI 节奏）"
-    thesis: "商品干散货航运龙头在景气高点支付 2.66x PB，即使乐观情景 5 年含息 IRR 也仅 +9.32%，耐心等回落至 ¥5.72 下方。"
-    risk_redline: "BDI 跌回 1,400 点下方或行业过热扩产导致运价承压。"
+    thesis: "商品干散货航运龙头在景气高点支付 2.66x PB，PDF 穿透发现长期应付款藏 7.07 亿售后回租负债（真实净负债 14.75 亿、船舶受限 21.38 亿），耐心等回落至 ¥5.72 下方。"
+    risk_redline: "BDI 跌回 1,400 点下方、行业过热扩产或高额售后回租/租赁刚性兑付反噬 ROE。"
     watchpoints:
       - "跟踪 20 亿定增落地价格与 BDI 运价指数回调节奏"

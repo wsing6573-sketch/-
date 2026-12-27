@@ -12,8 +12,10 @@
   "bps_2026e_diluted": 4.6,
   "nav_cur_yi": 61.59,
   "p_nav_cur": 2.24,
+  "total_debt_incl_sale_leaseback_yi": 25.32,
+  "lt_payables_lease_yi": 7.07,
   "net_debt_ex_lease_yi": 3.31,
-  "net_debt_incl_lease_yi": 7.68,
+  "net_debt_incl_lease_yi": 14.75,
   "deconcept_floor": {
     "steady_np_yi": 6.0,
     "floor_eq_yi": 72.0,

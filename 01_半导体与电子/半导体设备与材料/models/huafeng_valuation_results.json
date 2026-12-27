@@ -1,0 +1,57 @@
+{
+  "code": "688200.SH",
+  "name": "华峰测控",
+  "version": "v1.0",
+  "price": 220.74,
+  "shares_diluted_yi": 2.043,
+  "mcap_yi": 443.95,
+  "net_cash_ex_cb_yi": 27.68,
+  "sotp_2027e_base_yi": 345.68,
+  "sotp_2027e_base_ps": 169.2,
+  "dcf_base": {
+    "ev_yi": 319.7,
+    "eq_yi": 347.39,
+    "ps": 170.04
+  },
+  "deconcept_floor_yi": 222.68,
+  "deconcept_floor_ps": 109.0,
+  "implied_soc_option_yi": 221.27,
+  "t5_2031e": [
+    {
+      "name": "保守终局",
+      "desc": "STS8600进展慢于预期，仅守模拟测试盘，2031E 营收 36 亿/扣非 13.0 亿",
+      "rev_2031": 36.0,
+      "np_2031": 13.0,
+      "exit_pe": 24.0,
+      "term_mcap_yi": 312.0,
+      "term_ps": 152.72,
+      "irr_pct": -7.1,
+      "buy_12": 86.66,
+      "buy_15": 75.93
+    },
+    {
+      "name": "中性终局",
+      "desc": "模拟稳健+STS8600在SoC/AI放量，2031E 营收 54 亿/扣非 20.5 亿",
+      "rev_2031": 54.0,
+      "np_2031": 20.5,
+      "exit_pe": 26.0,
+      "term_mcap_yi": 533.0,
+      "term_ps": 260.89,
+      "irr_pct": 3.4,
+      "buy_12": 148.04,
+      "buy_15": 129.71
+    },
+    {
+      "name": "乐观终局",
+      "desc": "成为中国版泰瑞达/爱德万，2031E 营收 72 亿/扣非 28.0 亿",
+      "rev_2031": 72.0,
+      "np_2031": 28.0,
+      "exit_pe": 30.0,
+      "term_mcap_yi": 840.0,
+      "term_ps": 411.16,
+      "irr_pct": 13.25,
+      "buy_12": 233.3,
+      "buy_15": 204.42
+    }
+  ]
+}

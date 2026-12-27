@@ -34,11 +34,12 @@ ROU_ASSETS_2026Q3 = 9.2624      # 使用权资产（长租船舶）
 CASH_YI = 7.7970
 TRADING_FIN_YI = 2.7685
 BROAD_CASH_YI = CASH_YI + TRADING_FIN_YI  # 10.5655 亿元
-DEBT_EX_LEASE_YI = 1.9216 + 7.6217 + 4.3368  # 短借+一年内到期+长借 = 13.8801 亿元
-LEASE_LIAB_YI = 4.3635
-TOTAL_DEBT_YI = DEBT_EX_LEASE_YI + LEASE_LIAB_YI  # 18.2436 亿元
-NET_DEBT_EX_LEASE_YI = DEBT_EX_LEASE_YI - BROAD_CASH_YI  # +3.3146 亿元（净负债）
-NET_DEBT_INCL_LEASE_YI = TOTAL_DEBT_YI - BROAD_CASH_YI   # +7.6781 亿元（含租赁净负债）
+DEBT_EX_LEASE_YI = 1.9216 + 7.6217 + 4.3368  # 短借+一年内到期(含1.92亿售后回租及3.56亿租赁重分类口径)+长借 = 13.8801 亿元
+LEASE_LIAB_YI = 4.3635          # 经营性租赁负债（非流动）
+LT_PAYABLES_LEASE_YI = 7.0747   # 2026Q3 长期应付款（非流动，2026H1 附注 48 实锤 100% 为船舶售后回租应付租赁款）
+TOTAL_DEBT_YI = DEBT_EX_LEASE_YI + LEASE_LIAB_YI + LT_PAYABLES_LEASE_YI  # 25.3183 亿元（v2.0 PDF附注纠偏）
+NET_DEBT_EX_LEASE_YI = DEBT_EX_LEASE_YI - BROAD_CASH_YI  # +3.3146 亿元（表观不含非流动租赁）
+NET_DEBT_INCL_LEASE_YI = TOTAL_DEBT_YI - BROAD_CASH_YI   # +14.7528 亿元（真实广义净负债，较 v1.0 的 7.68 亿翻近一倍）
 
 
 def main():
@@ -151,6 +152,8 @@ def main():
         "bps_2026e_diluted": round(bps_diluted, 2),
         "nav_cur_yi": round(nav_cur_yi, 2),
         "p_nav_cur": round(p_nav_cur, 2),
+        "total_debt_incl_sale_leaseback_yi": round(TOTAL_DEBT_YI, 2),
+        "lt_payables_lease_yi": round(LT_PAYABLES_LEASE_YI, 2),
         "net_debt_ex_lease_yi": round(NET_DEBT_EX_LEASE_YI, 2),
         "net_debt_incl_lease_yi": round(NET_DEBT_INCL_LEASE_YI, 2),
         "deconcept_floor": {

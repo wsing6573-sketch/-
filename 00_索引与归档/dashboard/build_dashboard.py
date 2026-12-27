@@ -226,6 +226,34 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
     lines.append("> **口径说明**：① **离底部** = `(底部锚 / 现价 - 1)`，负数越小说明安全垫越厚；② **距建仓价** = `(现价 / 主建仓价 - 1)`，`≤ 0%` 表示已落入或低于建仓价；③ **未来空间** = `(中性目标价 / 现价 - 1)`，旁注期限（`2031E` 5年终局 / `12M` 1年目标 / `2027E`）；④ **盈亏比** = `未来空间 ÷ |离底部|`；缺失项标 `UNVERIFIABLE`。")
     lines.append("")
 
+    # Pinned Core 8 Section
+    core8 = sorted(
+        [s for s in stocks if s.get("core_8")],
+        key=lambda x: (0 if "第一梯队" in x.get("core_tier", "") else 1, x["computed"]["buy_gap_pct"] if x["computed"]["buy_gap_pct"] is not None else 999),
+    )
+    if core8:
+        total_budget = sum(int(x.get("core_budget_pct") or 0) for x in core8)
+        res_budget = sum(int(x.get("core_budget_pct") or 0) for x in core8 if x.get("sector_id") == "resources")
+        lines.append(f"## 零、⭐ 核心 8 席实战作战区（置顶必盯 · 目标总仓 `{total_budget}%` / 现金缓冲 `{100 - total_budget}%` / 资源合计 `{res_budget}% ≤ 33.3%`）")
+        lines.append("")
+        lines.append("| 梯队 | 标的（点进研报） | 目标仓位 | 现价（基准） | 距建仓价 | 离底部 | 未来空间 / 隐含年化 | PDF | 状态 |")
+        lines.append("| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |")
+        for s in core8:
+            c = s["computed"]
+            sym = c["currency_symbol"]
+            rep_rel = s.get("canonical_report", "").replace(" ", "%20")
+            lag_flag = " ⏳" if c.get("price_date_lag_days", 0) > 3 else ""
+            px_str = f"`{fmt_num(c['current_price'], sym, digits=2)}` ({c['price_date'][5:]}{lag_flag})"
+            pdf_str = f"`{c['filings']['present_count']}/3`" + (" ✓" if c["filings"]["present_count"] == 3 else "")
+            lines.append(
+                f"| {s.get('core_tier', '')} | ⭐ [{s['name']}]({rep_rel}) `{c['primary_code']}` | **`{s.get('core_budget_pct', 0)}%`** | "
+                f"{px_str} | **`{fmt_num(c['buy_gap_pct'], suffix='%', signed=True)}`** | "
+                f"`{fmt_num(c['downside_to_floor_pct'], suffix='%', signed=True)}` | "
+                f"{fmt_num(c['base_upside_pct'], suffix='%', signed=True)}（{c['upside_brief']}） | {pdf_str} | "
+                f"{light_emoji(c['light']['code'])} {c['light']['label']} |"
+            )
+        lines.append("")
+
     # Quick Top 6 Leaderboards
     lines.append("## 一、30 秒速览榜（跨行业直比）")
     lines.append("")
@@ -322,7 +350,7 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
     with open(MASTER_CSV_PATH, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
         w.writerow([
-            "标的", "代码", "板块", "细分赛道", "币种", "现价", "基准日", "MA20", "MA20偏离%",
+            "核心8席", "目标仓位%", "标的", "代码", "板块", "细分赛道", "币种", "现价", "基准日", "MA20", "MA20偏离%",
             "底部锚价", "底部锚口径", "离底部%", "主建仓价", "距建仓价%", "中性目标价", "目标期限",
             "未来空间%", "盈亏比", "隐含年化/赔率摘要", "复合灯号", "状态说明", "角色定位", "研究版本", "本地PDF完备"
         ])
@@ -330,6 +358,7 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
             c = s["computed"]
             va = s["valuation_anchor"]
             w.writerow([
+                "是" if s.get("core_8") else "", s.get("core_budget_pct") or "",
                 s["name"], c["primary_code"], sec_name_map.get(s["sector_id"], ""), s["sub_sector"],
                 c["currency"], c["current_price"], c["price_date"], c["ma20"], c["ma20_dev_pct"],
                 va.get("floor_price"), va.get("floor_note", ""), c["downside_to_floor_pct"],

@@ -1,0 +1,57 @@
+{
+  "code": "301611.SZ",
+  "name": "珂玛科技",
+  "version": "v1.0",
+  "price": 64.18,
+  "shares_diluted_yi": 4.69,
+  "mcap_yi": 279.82,
+  "mcap_diluted_yi": 301.0,
+  "net_cash_ex_cb_yi": 5.74,
+  "dcf_base": {
+    "ev_yi": 115.56,
+    "eq_yi": 121.3,
+    "ps": 25.86
+  },
+  "deconcept_floor_yi": 95.34,
+  "deconcept_floor_ps": 20.33,
+  "implied_option_pct": 68.32,
+  "lockup_warning": "2027-08-16 首发原股东解禁 2.894 亿股（占当前总股本 66.4%）",
+  "t5_2031e": [
+    {
+      "name": "保守终局",
+      "desc": "陶瓷加热器价格战延续、12寸ESC放量慢，2031E 营收 28 亿/净利 5.6 亿",
+      "rev_2031": 28.0,
+      "np_2031": 5.6,
+      "exit_pe": 22.0,
+      "term_mcap_yi": 123.2,
+      "term_ps": 26.27,
+      "irr_pct": -16.36,
+      "buy_12": 14.91,
+      "buy_15": 13.06
+    },
+    {
+      "name": "中性终局",
+      "desc": "加热器稳健+12寸ESC与石英协同放量，2031E 营收 42 亿/净利 9.6 亿",
+      "rev_2031": 42.0,
+      "np_2031": 9.6,
+      "exit_pe": 26.0,
+      "term_mcap_yi": 249.6,
+      "term_ps": 53.22,
+      "irr_pct": -3.68,
+      "buy_12": 30.2,
+      "buy_15": 26.46
+    },
+    {
+      "name": "乐观终局",
+      "desc": "成为中国版NGK/日本特殊陶业，2031E 营收 56 亿/净利 14.0 亿",
+      "rev_2031": 56.0,
+      "np_2031": 14.0,
+      "exit_pe": 28.0,
+      "term_mcap_yi": 392.0,
+      "term_ps": 83.58,
+      "irr_pct": 5.42,
+      "buy_12": 47.43,
+      "buy_15": 41.56
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "code": "688361.SH",
+  "name": "中科飞测",
+  "version": "v2.0",
+  "price": 262.94,
+  "shares_diluted_yi": 3.5205,
+  "mcap_yi": 925.68,
+  "net_cash_yi": 10.22,
+  "forward_ps_2027e_base_yi": 626.22,
+  "forward_ps_2027e_base_ps": 177.88,
+  "deconcept_floor_yi": 195.02,
+  "deconcept_floor_ps": 55.39,
+  "implied_option_pct": 78.93,
+  "t5_2031e": [
+    {
+      "name": "保守终局",
+      "desc": "新凯来挤压明场/暗场份额，2031E 营收 70 亿/净利率 20%",
+      "rev_2031": 70.0,
+      "np_2031": 14.0,
+      "exit_pe": 25.0,
+      "term_mcap_yi": 350.0,
+      "term_ps": 99.42,
+      "irr_pct": -17.68,
+      "buy_12": 56.41,
+      "buy_15": 49.43
+    },
+    {
+      "name": "中性终局",
+      "desc": "与新凯来形成双寡头，2031E 营收 95 亿/净利率 24%",
+      "rev_2031": 95.0,
+      "np_2031": 22.8,
+      "exit_pe": 28.0,
+      "term_mcap_yi": 638.4,
+      "term_ps": 181.34,
+      "irr_pct": -7.16,
+      "buy_12": 102.9,
+      "buy_15": 90.16
+    },
+    {
+      "name": "乐观终局",
+      "desc": "高端明场/套刻突破且份额超预期，2031E 营收 120 亿/净利率 27%",
+      "rev_2031": 120.0,
+      "np_2031": 32.4,
+      "exit_pe": 30.0,
+      "term_mcap_yi": 972.0,
+      "term_ps": 276.1,
+      "irr_pct": 0.98,
+      "buy_12": 156.66,
+      "buy_15": 137.27
+    }
+  ]
+}

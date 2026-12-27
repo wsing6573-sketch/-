@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1",
-  "built_at": "2026-12-28 06:52:20",
-  "pilot_note": "v2.1 全库横比版（覆盖 8 大板块 38 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）",
+  "built_at": "2026-12-28 06:58:59",
+  "pilot_note": "v2.1 全库横比版（覆盖 8 大板块 43 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）",
   "macro_anchors": {
     "as_of": "2026-12-18",
     "lme_copper_usd_t": 11866.0,
@@ -84,10 +84,10 @@
       "name": "半导体设备与材料",
       "cycle_stage": "国产替代深水区 · 估值分化",
       "cycle_tone": "neutral",
-      "summary": "剔除概念溢价后多数标的仍偏贵，重点紧盯菲利华等贴近 12%–15% 5年IRR 击球线的细分龙头。",
-      "total_count": 6,
+      "summary": "11 家标的完成定量称重：英杰电气（v2.0）唯一跌穿 12% 击球线（IRR +13.7%），菲利华贴线待右侧，其余 9 家仍偏贵透支。",
+      "total_count": 11,
       "green_count": 0,
-      "amber_count": 1
+      "amber_count": 2
     },
     {
       "id": "aiot",
@@ -931,6 +931,672 @@
         },
         "upside_brief": "5年IRR +2.8%",
         "upside_sub": "空间 +14.6%",
+        "drift_warning": null,
+        "assumption_stale": false,
+        "filings": {
+          "periods": {
+            "fy2025": null,
+            "h1_2026": null,
+            "q3_2026": null
+          },
+          "present_count": 0,
+          "total_expected": 3,
+          "all_matched_count": 0
+        },
+        "price_date_lag_days": 2
+      }
+    },
+    {
+      "id": "yingjie",
+      "name": "英杰电气",
+      "sector_id": "semi_equip",
+      "sub_sector": "半导体射频电源+真空泵",
+      "paradigm": "growth",
+      "preferred_market": "A",
+      "listings": [
+        {
+          "market": "A",
+          "code": "300820.SZ",
+          "currency": "CNY",
+          "price": 50.42,
+          "ma20": 55.41,
+          "price_date": "2026-12-25",
+          "price_source": "Wind实测"
+        }
+      ],
+      "model_json": "01_半导体与电子/半导体设备与材料/models/yingjie_v2_valuation_results.json",
+      "canonical_report": "01_半导体与电子/半导体设备与材料/final/300820_英杰电气_深度研究与客观定价_20261228.md",
+      "report_synced_date": "2026-12-28",
+      "assumptions_as_of": "2026-12-25",
+      "key_assumptions": "总股本 2.2220 亿股；严格净现金 16.05 亿；2031E 营收 38 亿 / 归母扣非 8.5 亿 × 25x PE（中性 IRR +13.66%）",
+      "valuation_anchor": {
+        "floor_price": 18.13,
+        "floor_note": "去概念化纯工业底盘",
+        "buy_price_primary": 54.26,
+        "buy_price_secondary": 47.55,
+        "buy_label": "12% IRR 买价 ¥54.26（15% 线 ¥47.55）",
+        "valuation_met": true,
+        "valuation_note": "半导体 11 家中唯一跌穿 12% 击球线的 v2.0 已验真标的（中性 5 年 IRR +13.66%）",
+        "t5_target_date": "2031-12-31",
+        "target_horizon": "2031E",
+        "scenarios": {
+          "bear": {
+            "target_price": 43.2,
+            "label": "光伏低迷+射频竞争加剧"
+          },
+          "base": {
+            "target_price": 95.63,
+            "label": "射频电源+开物真空泵放量"
+          },
+          "bull": {
+            "target_price": 161.29,
+            "label": "国产半导体电源+真空平台龙头"
+          }
+        },
+        "power_law_irr_pct": null,
+        "odds_ratio": null,
+        "chip_floor": "去概念纯底盘 ¥18.13 / 2031E 保守终局 ¥43.20"
+      },
+      "gate": {
+        "macro_gate_open": true,
+        "macro_gate_note": "破 MA20（¥55.41，-9.0%），估值已达标等待右侧企稳确认",
+        "event_warning": "关注光伏/充电桩毛利率压力及开物真空泵放量节奏"
+      },
+      "portfolio_role": "T1 半导体高赔率替补候选",
+      "portfolio_conflict": null,
+      "is_t4_blacklist": false,
+      "research_stage": "L3_附注穿透校准",
+      "research_version": "v2.0",
+      "next_review_date": "2027-04（2026年报）",
+      "thesis": "国产射频电源+真空泵平台型遗珠，现价已隐含 +13.66% 中性 5 年 IRR，是半导体设备材料板块目前唯一达标击球线。",
+      "risk_redline": "半导体射频电源导入受阻、光伏坏账减值扩大或真空泵并表低于预期。",
+      "watchpoints": [
+        "跟踪晨晖股权整合与开物真空泵出货/毛利率"
+      ],
+      "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/01_半导体与电子/半导体设备与材料/final/300820_英杰电气_深度研究与客观定价_20261228.md",
+      "report_mtime": "2026-12-28",
+      "computed": {
+        "primary_code": "300820.SZ",
+        "primary_market": "A",
+        "currency": "CNY",
+        "currency_symbol": "¥",
+        "current_price": 50.42,
+        "ma20": 55.41,
+        "ma20_dev_pct": -9.01,
+        "price_date": "2026-12-25",
+        "price_source": "Wind实测",
+        "buy_gap_pct": -7.1,
+        "downside_to_floor_pct": -64.0,
+        "base_target_price": 95.63,
+        "base_upside_pct": 89.7,
+        "reward_risk_ratio": 1.4,
+        "scenarios": {
+          "bear": {
+            "target_price": 43.2,
+            "label": "光伏低迷+射频竞争加剧",
+            "irr_pct": -3.03,
+            "upside_pct": -14.3
+          },
+          "base": {
+            "target_price": 95.63,
+            "label": "射频电源+开物真空泵放量",
+            "irr_pct": 13.61,
+            "upside_pct": 89.7
+          },
+          "bull": {
+            "target_price": 161.29,
+            "label": "国产半导体电源+真空平台龙头",
+            "irr_pct": 26.09,
+            "upside_pct": 219.9
+          }
+        },
+        "light": {
+          "code": "AMBER",
+          "label": "估值便宜·等趋势/事件",
+          "reason": "估值已具安全垫，但破 MA20（-9.0%）"
+        },
+        "upside_brief": "5年IRR +13.6%",
+        "upside_sub": "空间 +89.7%",
+        "drift_warning": null,
+        "assumption_stale": false,
+        "filings": {
+          "periods": {
+            "fy2025": {
+              "file": "2026-04-28-300820.SZ-英杰电气-英杰电气2025年年度报告.pdf",
+              "rel_path": "01_半导体与电子/半导体设备与材料/drafts/2026-04-28-300820.SZ-英杰电气-英杰电气2025年年度报告.pdf"
+            },
+            "h1_2026": {
+              "file": "2026-08-28-300820.SZ-英杰电气-英杰电气2026年半年度报告.pdf",
+              "rel_path": "01_半导体与电子/半导体设备与材料/drafts/2026-08-28-300820.SZ-英杰电气-英杰电气2026年半年度报告.pdf"
+            },
+            "q3_2026": {
+              "file": "2026-10-28-300820.SZ-英杰电气-英杰电气2026年三季度报告.pdf",
+              "rel_path": "01_半导体与电子/半导体设备与材料/drafts/2026-10-28-300820.SZ-英杰电气-英杰电气2026年三季度报告.pdf"
+            }
+          },
+          "present_count": 3,
+          "total_expected": 3,
+          "all_matched_count": 3
+        },
+        "price_date_lag_days": 2
+      }
+    },
+    {
+      "id": "huafeng",
+      "name": "华峰测控",
+      "sector_id": "semi_equip",
+      "sub_sector": "模拟/SoC半导体测试机",
+      "paradigm": "growth",
+      "preferred_market": "A",
+      "listings": [
+        {
+          "market": "A",
+          "code": "688200.SH",
+          "currency": "CNY",
+          "price": 220.74,
+          "ma20": 251.89,
+          "price_date": "2026-12-25",
+          "price_source": "Wind实测"
+        }
+      ],
+      "model_json": "01_半导体与电子/半导体设备与材料/models/huafeng_v2_valuation_results.json",
+      "canonical_report": "01_半导体与电子/半导体设备与材料/final/688200_华峰测控_深度研究与客观定价_20261228.md",
+      "report_synced_date": "2026-12-28",
+      "assumptions_as_of": "2026-12-25",
+      "key_assumptions": "完全稀释 2.0335 亿股（含 118071 转债）；严格净现金含转债 18.73 亿；2031E 中性含投资 ¥272.80（IRR +4.33%）",
+      "valuation_anchor": {
+        "floor_price": 119.49,
+        "floor_note": "纯底盘+60%折价股权池",
+        "buy_price_primary": 154.8,
+        "buy_price_secondary": 135.63,
+        "buy_label": "12% IRR 买价 ¥154.80（15% 线 ¥135.63）",
+        "valuation_met": false,
+        "valuation_note": "质地极优但现价含 45.9% SoC 期权溢价，中性 5 年 IRR 仅 +4.33%",
+        "t5_target_date": "2031-12-31",
+        "target_horizon": "2031E",
+        "scenarios": {
+          "bear": {
+            "target_price": 164.13,
+            "label": "STS8600导入偏慢，守模拟基本盘"
+          },
+          "base": {
+            "target_price": 272.8,
+            "label": "模拟稳健+STS8600放量"
+          },
+          "bull": {
+            "target_price": 423.77,
+            "label": "中国版泰瑞达/爱德万"
+          }
+        },
+        "power_law_irr_pct": null,
+        "odds_ratio": null,
+        "chip_floor": "纯模拟底盘 ¥108.79（含 60% 投资池 ¥119.49）"
+      },
+      "gate": {
+        "macro_gate_open": true,
+        "macro_gate_note": "破 MA20（¥251.89，-12.4%），现价偏贵严禁追高",
+        "event_warning": "118071 可转债 2026-12-29 起进入转股期（转股价 ¥335.33）"
+      },
+      "portfolio_role": "T2 优质等深蹲",
+      "portfolio_conflict": null,
+      "is_t4_blacklist": false,
+      "research_stage": "L3_附注穿透校准",
+      "research_version": "v2.0",
+      "next_review_date": "2027-04（2026年报）",
+      "thesis": "模拟测试机盈利皇冠+厚实股权投资池，等待回落至 ¥155 下方布局 STS8600 SoC 放量期权。",
+      "risk_redline": "STS8600 客户验证受挫或行业价格战侵蚀毛利率。",
+      "watchpoints": [
+        "跟踪 STS8600 订单落地与战略股权池减值/变现"
+      ],
+      "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/01_半导体与电子/半导体设备与材料/final/688200_华峰测控_深度研究与客观定价_20261228.md",
+      "report_mtime": "2026-12-28",
+      "computed": {
+        "primary_code": "688200.SH",
+        "primary_market": "A",
+        "currency": "CNY",
+        "currency_symbol": "¥",
+        "current_price": 220.74,
+        "ma20": 251.89,
+        "ma20_dev_pct": -12.37,
+        "price_date": "2026-12-25",
+        "price_source": "Wind实测",
+        "buy_gap_pct": 42.6,
+        "downside_to_floor_pct": -45.9,
+        "base_target_price": 272.8,
+        "base_upside_pct": 23.6,
+        "reward_risk_ratio": 0.51,
+        "scenarios": {
+          "bear": {
+            "target_price": 164.13,
+            "label": "STS8600导入偏慢，守模拟基本盘",
+            "irr_pct": -5.74,
+            "upside_pct": -25.6
+          },
+          "base": {
+            "target_price": 272.8,
+            "label": "模拟稳健+STS8600放量",
+            "irr_pct": 4.31,
+            "upside_pct": 23.6
+          },
+          "bull": {
+            "target_price": 423.77,
+            "label": "中国版泰瑞达/爱德万",
+            "irr_pct": 13.89,
+            "upside_pct": 92.0
+          }
+        },
+        "light": {
+          "code": "RED",
+          "label": "偏贵透支",
+          "reason": "现价高出主建仓锚 +42.6%，等待估值消化"
+        },
+        "upside_brief": "5年IRR +4.3%",
+        "upside_sub": "空间 +23.6%",
+        "drift_warning": null,
+        "assumption_stale": false,
+        "filings": {
+          "periods": {
+            "fy2025": {
+              "file": "2026-04-29-688200.SH-华峰测控-688200华峰测控2025年度报告.pdf",
+              "rel_path": "01_半导体与电子/半导体设备与材料/drafts/2026-04-29-688200.SH-华峰测控-688200华峰测控2025年度报告.pdf"
+            },
+            "h1_2026": {
+              "file": "2026-08-31-688200.SH-华峰测控-688200华峰测控2026年半年度报告.pdf",
+              "rel_path": "01_半导体与电子/半导体设备与材料/drafts/2026-08-31-688200.SH-华峰测控-688200华峰测控2026年半年度报告.pdf"
+            },
+            "q3_2026": {
+              "file": "2026-10-29-688200.SH-华峰测控-688200华峰测控2026年第三季度报告.pdf",
+              "rel_path": "01_半导体与电子/半导体设备与材料/drafts/2026-10-29-688200.SH-华峰测控-688200华峰测控2026年第三季度报告.pdf"
+            }
+          },
+          "present_count": 3,
+          "total_expected": 3,
+          "all_matched_count": 3
+        },
+        "price_date_lag_days": 2
+      }
+    },
+    {
+      "id": "kema",
+      "name": "珂玛科技",
+      "sector_id": "semi_equip",
+      "sub_sector": "半导体先进陶瓷/加热器",
+      "paradigm": "growth",
+      "preferred_market": "A",
+      "listings": [
+        {
+          "market": "A",
+          "code": "301611.SZ",
+          "currency": "CNY",
+          "price": 64.18,
+          "ma20": 73.98,
+          "price_date": "2026-12-25",
+          "price_source": "Wind实测"
+        }
+      ],
+      "model_json": "01_半导体与电子/半导体设备与材料/models/kema_v2_valuation_results.json",
+      "canonical_report": "01_半导体与电子/半导体设备与材料/final/301611_珂玛科技_深度研究与客观定价_20261228.md",
+      "report_synced_date": "2026-12-28",
+      "assumptions_as_of": "2026-12-25",
+      "key_assumptions": "基准稀释 4.5366 亿股（含 123267 转债）；去概念底盘 ¥17.13（含 73.3% 期权溢价）；2031E 中性 ¥55.02",
+      "valuation_anchor": {
+        "floor_price": 17.13,
+        "floor_note": "去概念化纯陶瓷底盘",
+        "buy_price_primary": 31.22,
+        "buy_price_secondary": 27.35,
+        "buy_label": "12% IRR 买价 ¥31.22（15% 线 ¥27.35）",
+        "valuation_met": false,
+        "valuation_note": "现价含 73.3% 新业务期权溢价，中性 5 年 IRR -3.03%",
+        "t5_target_date": "2031-12-31",
+        "target_horizon": "2031E",
+        "scenarios": {
+          "bear": {
+            "target_price": 27.16,
+            "label": "价格战延续/ESC消化偏慢"
+          },
+          "base": {
+            "target_price": 55.02,
+            "label": "12寸ESC放量+晶润石英协同"
+          },
+          "bull": {
+            "target_price": 86.41,
+            "label": "中国版NGK/日本特殊陶业"
+          }
+        },
+        "power_law_irr_pct": null,
+        "odds_ratio": null,
+        "chip_floor": "去概念底盘 ¥17.13 / 2031E 保守终局 ¥27.16"
+      },
+      "gate": {
+        "macro_gate_open": true,
+        "macro_gate_note": "破 MA20（¥73.98，-13.2%），严重透支严禁接刀",
+        "event_warning": "123267 可转债已进入转股期（转股价 ¥97.47）"
+      },
+      "portfolio_role": "T3 偏贵观察",
+      "portfolio_conflict": null,
+      "is_t4_blacklist": false,
+      "research_stage": "L3_附注穿透校准",
+      "research_version": "v2.0",
+      "next_review_date": "2027-04（2026年报）",
+      "thesis": "国产先进陶瓷结构件与加热器稀缺龙头，但现价概念溢价高达 73.3%，严守 ¥31 下方买点。",
+      "risk_redline": "加热器价格战加剧或 12 寸静电卡盘（ESC）认证延期。",
+      "watchpoints": [
+        "跟踪 12 寸 ESC 量产收入与晶润石英并购整合"
+      ],
+      "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/01_半导体与电子/半导体设备与材料/final/301611_珂玛科技_深度研究与客观定价_20261228.md",
+      "report_mtime": "2026-12-28",
+      "computed": {
+        "primary_code": "301611.SZ",
+        "primary_market": "A",
+        "currency": "CNY",
+        "currency_symbol": "¥",
+        "current_price": 64.18,
+        "ma20": 73.98,
+        "ma20_dev_pct": -13.25,
+        "price_date": "2026-12-25",
+        "price_source": "Wind实测",
+        "buy_gap_pct": 105.6,
+        "downside_to_floor_pct": -73.3,
+        "base_target_price": 55.02,
+        "base_upside_pct": -14.3,
+        "reward_risk_ratio": null,
+        "scenarios": {
+          "bear": {
+            "target_price": 27.16,
+            "label": "价格战延续/ESC消化偏慢",
+            "irr_pct": -15.76,
+            "upside_pct": -57.7
+          },
+          "base": {
+            "target_price": 55.02,
+            "label": "12寸ESC放量+晶润石英协同",
+            "irr_pct": -3.02,
+            "upside_pct": -14.3
+          },
+          "bull": {
+            "target_price": 86.41,
+            "label": "中国版NGK/日本特殊陶业",
+            "irr_pct": 6.11,
+            "upside_pct": 34.6
+          }
+        },
+        "light": {
+          "code": "RED",
+          "label": "偏贵透支",
+          "reason": "现价高出主建仓锚 +105.6%，等待估值消化"
+        },
+        "upside_brief": "5年IRR -3.0%",
+        "upside_sub": "空间 -14.3%",
+        "drift_warning": null,
+        "assumption_stale": false,
+        "filings": {
+          "periods": {
+            "fy2025": {
+              "file": "2026-04-28-301611.SZ-珂玛科技-珂玛科技2025年年度报告.pdf",
+              "rel_path": "01_半导体与电子/半导体设备与材料/drafts/2026-04-28-301611.SZ-珂玛科技-珂玛科技2025年年度报告.pdf"
+            },
+            "h1_2026": {
+              "file": "2026-08-20-301611.SZ-珂玛科技-珂玛科技2026年半年度报告.pdf",
+              "rel_path": "01_半导体与电子/半导体设备与材料/drafts/2026-08-20-301611.SZ-珂玛科技-珂玛科技2026年半年度报告.pdf"
+            },
+            "q3_2026": {
+              "file": "2026-10-27-301611.SZ-珂玛科技-珂玛科技2026年三季度报告.pdf",
+              "rel_path": "01_半导体与电子/半导体设备与材料/drafts/2026-10-27-301611.SZ-珂玛科技-珂玛科技2026年三季度报告.pdf"
+            }
+          },
+          "present_count": 3,
+          "total_expected": 3,
+          "all_matched_count": 3
+        },
+        "price_date_lag_days": 2
+      }
+    },
+    {
+      "id": "zkfc",
+      "name": "中科飞测",
+      "sector_id": "semi_equip",
+      "sub_sector": "半导体量检测设备",
+      "paradigm": "growth",
+      "preferred_market": "A",
+      "listings": [
+        {
+          "market": "A",
+          "code": "688361.SH",
+          "currency": "CNY",
+          "price": 262.94,
+          "ma20": 301.8,
+          "price_date": "2026-12-25",
+          "price_source": "Wind实测"
+        }
+      ],
+      "model_json": "01_半导体与电子/半导体设备与材料/models/zkfc_valuation_results.json",
+      "canonical_report": "01_半导体与电子/半导体设备与材料/final/688361_中科飞测_深度研究与客观定价_20261228.md",
+      "report_synced_date": "2026-12-28",
+      "assumptions_as_of": "2026-12-25",
+      "key_assumptions": "完全稀释 3.5205 亿股；净现金 10.22 亿；2031E 营收 95 亿 / 净利 22.8 亿 × 28x PE（中性 IRR -7.16%）",
+      "valuation_anchor": {
+        "floor_price": 55.39,
+        "floor_note": "去概念化底盘价值",
+        "buy_price_primary": 102.9,
+        "buy_price_secondary": 90.16,
+        "buy_label": "12% IRR 买价 ¥102.90（15% 线 ¥90.16）",
+        "valuation_met": false,
+        "valuation_note": "国产稀缺量检测龙头，但现价含 78.9% 期权溢价，中性 5 年 IRR -7.16%",
+        "t5_target_date": "2031-12-31",
+        "target_horizon": "2031E",
+        "scenarios": {
+          "bear": {
+            "target_price": 99.42,
+            "label": "新凯来挤压明场/暗场份额"
+          },
+          "base": {
+            "target_price": 181.34,
+            "label": "双寡头格局（24%净利率）"
+          },
+          "bull": {
+            "target_price": 276.1,
+            "label": "高端明场/套刻全面突破"
+          }
+        },
+        "power_law_irr_pct": null,
+        "odds_ratio": null,
+        "chip_floor": "去概念底盘 ¥55.39 / 2031E 保守终局 ¥99.42"
+      },
+      "gate": {
+        "macro_gate_open": true,
+        "macro_gate_note": "破 MA20（¥301.80，-12.9%），高估值透支严禁追高",
+        "event_warning": "需持续跟踪新凯来竞争对份额与毛利率的冲击"
+      },
+      "portfolio_role": "T3 偏贵观察",
+      "portfolio_conflict": null,
+      "is_t4_blacklist": false,
+      "research_stage": "L3_附注穿透校准",
+      "research_version": "v2.0",
+      "next_review_date": "2027-04（2026年报）",
+      "thesis": "国产前道量检测核心龙头，但即使乐观情景 5 年 IRR 也仅 +0.98%，耐心等待估值深度出清。",
+      "risk_redline": "明场/暗场高端机型研发延期或新凯来抢占头部晶圆厂份额。",
+      "watchpoints": [
+        "跟踪高端量检测订单增速与盈利拐点"
+      ],
+      "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/01_半导体与电子/半导体设备与材料/final/688361_中科飞测_深度研究与客观定价_20261228.md",
+      "report_mtime": "2026-12-28",
+      "computed": {
+        "primary_code": "688361.SH",
+        "primary_market": "A",
+        "currency": "CNY",
+        "currency_symbol": "¥",
+        "current_price": 262.94,
+        "ma20": 301.8,
+        "ma20_dev_pct": -12.88,
+        "price_date": "2026-12-25",
+        "price_source": "Wind实测",
+        "buy_gap_pct": 155.5,
+        "downside_to_floor_pct": -78.9,
+        "base_target_price": 181.34,
+        "base_upside_pct": -31.0,
+        "reward_risk_ratio": null,
+        "scenarios": {
+          "bear": {
+            "target_price": 99.42,
+            "label": "新凯来挤压明场/暗场份额",
+            "irr_pct": -17.63,
+            "upside_pct": -62.2
+          },
+          "base": {
+            "target_price": 181.34,
+            "label": "双寡头格局（24%净利率）",
+            "irr_pct": -7.14,
+            "upside_pct": -31.0
+          },
+          "bull": {
+            "target_price": 276.1,
+            "label": "高端明场/套刻全面突破",
+            "irr_pct": 0.98,
+            "upside_pct": 5.0
+          }
+        },
+        "light": {
+          "code": "RED",
+          "label": "偏贵透支",
+          "reason": "现价高出主建仓锚 +155.5%，等待估值消化"
+        },
+        "upside_brief": "5年IRR -7.1%",
+        "upside_sub": "空间 -31.0%",
+        "drift_warning": null,
+        "assumption_stale": false,
+        "filings": {
+          "periods": {
+            "fy2025": {
+              "file": "2026-04-25-688361.SH-中科飞测-688361深圳中科飞测科技股份有限公司2025年年度报告.pdf",
+              "rel_path": "01_半导体与电子/半导体设备与材料/drafts/2026-04-25-688361.SH-中科飞测-688361深圳中科飞测科技股份有限公司2025年年度报告.pdf"
+            },
+            "h1_2026": {
+              "file": "2026-08-26-688361.SH-中科飞测-688361深圳中科飞测科技股份有限公司2026年半年度报告.pdf",
+              "rel_path": "01_半导体与电子/半导体设备与材料/drafts/2026-08-26-688361.SH-中科飞测-688361深圳中科飞测科技股份有限公司2026年半年度报告.pdf"
+            },
+            "q3_2026": {
+              "file": "2026-10-30-688361.SH-中科飞测-688361深圳中科飞测科技股份有限公司2026年第三季度报告.pdf",
+              "rel_path": "01_半导体与电子/半导体设备与材料/drafts/2026-10-30-688361.SH-中科飞测-688361深圳中科飞测科技股份有限公司2026年第三季度报告.pdf"
+            }
+          },
+          "present_count": 3,
+          "total_expected": 3,
+          "all_matched_count": 3
+        },
+        "price_date_lag_days": 2
+      }
+    },
+    {
+      "id": "changchuan",
+      "name": "长川科技",
+      "sector_id": "semi_equip",
+      "sub_sector": "半导体测试机/分选机",
+      "paradigm": "growth",
+      "preferred_market": "A",
+      "listings": [
+        {
+          "market": "A",
+          "code": "300604.SZ",
+          "currency": "CNY",
+          "price": 176.94,
+          "ma20": 219.7,
+          "price_date": "2026-12-25",
+          "price_source": "Wind实测"
+        }
+      ],
+      "model_json": "01_半导体与电子/半导体设备与材料/models/changchuan_valuation_results.json",
+      "canonical_report": "01_半导体与电子/半导体设备与材料/final/300604_长川科技_深度研究与客观定价_20261228.md",
+      "report_synced_date": "2026-12-28",
+      "assumptions_as_of": "2026-12-25",
+      "key_assumptions": "完全稀释 6.4894 亿股；净现金 23.59 亿；2031E 营收 185 亿 / 扣非 46.5 亿 × 24x PE（中性 IRR -0.57%）",
+      "valuation_anchor": {
+        "floor_price": 64.66,
+        "floor_note": "去概念化底盘价值",
+        "buy_price_primary": 97.58,
+        "buy_price_secondary": 85.5,
+        "buy_label": "12% IRR 买价 ¥97.58（15% 线 ¥85.50）",
+        "valuation_met": false,
+        "valuation_note": "现价透支数字/存储替代预期（中性 5 年 IRR -0.57%），待补 PDF 排查高存货风险",
+        "t5_target_date": "2031-12-31",
+        "target_horizon": "2031E",
+        "scenarios": {
+          "bear": {
+            "target_price": 84.75,
+            "label": "封测回落+高存货计提跌价"
+          },
+          "base": {
+            "target_price": 171.97,
+            "label": "数字/存储测试机国产主导"
+          },
+          "bull": {
+            "target_price": 276.14,
+            "label": "亚洲级ATE综合巨头"
+          }
+        },
+        "power_law_irr_pct": null,
+        "odds_ratio": null,
+        "chip_floor": "去概念底盘 ¥64.66 / 2031E 保守终局 ¥84.75"
+      },
+      "gate": {
+        "macro_gate_open": true,
+        "macro_gate_note": "破 MA20（¥219.70，-19.5%），高波动回调中严禁盲接",
+        "event_warning": "缺本地 PDF 附注穿透，重点核查 61.8 亿高存货跌价风险"
+      },
+      "portfolio_role": "T3 偏贵观察",
+      "portfolio_conflict": null,
+      "is_t4_blacklist": false,
+      "research_stage": "L2_初版深度定价",
+      "research_version": "v1.0",
+      "next_review_date": "2027-04（2026年报）",
+      "thesis": "国产 ATE 测试机全平台龙头，但现价仅隐含 -0.57% 中性 5 年 IRR，严守 ¥98 下方击球线。",
+      "risk_redline": "封测资本开支回落引发存货跌价或数字测试机毛利承压。",
+      "watchpoints": [
+        "补齐官方 PDF 穿透核查 61.8 亿存货分类与账龄"
+      ],
+      "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/01_半导体与电子/半导体设备与材料/final/300604_长川科技_深度研究与客观定价_20261228.md",
+      "report_mtime": "2026-12-28",
+      "computed": {
+        "primary_code": "300604.SZ",
+        "primary_market": "A",
+        "currency": "CNY",
+        "currency_symbol": "¥",
+        "current_price": 176.94,
+        "ma20": 219.7,
+        "ma20_dev_pct": -19.46,
+        "price_date": "2026-12-25",
+        "price_source": "Wind实测",
+        "buy_gap_pct": 81.3,
+        "downside_to_floor_pct": -63.5,
+        "base_target_price": 171.97,
+        "base_upside_pct": -2.8,
+        "reward_risk_ratio": null,
+        "scenarios": {
+          "bear": {
+            "target_price": 84.75,
+            "label": "封测回落+高存货计提跌价",
+            "irr_pct": -13.65,
+            "upside_pct": -52.1
+          },
+          "base": {
+            "target_price": 171.97,
+            "label": "数字/存储测试机国产主导",
+            "irr_pct": -0.57,
+            "upside_pct": -2.8
+          },
+          "bull": {
+            "target_price": 276.14,
+            "label": "亚洲级ATE综合巨头",
+            "irr_pct": 9.28,
+            "upside_pct": 56.1
+          }
+        },
+        "light": {
+          "code": "RED",
+          "label": "偏贵透支",
+          "reason": "现价高出主建仓锚 +81.3%，等待估值消化"
+        },
+        "upside_brief": "5年IRR -0.6%",
+        "upside_sub": "空间 -2.8%",
         "drift_warning": null,
         "assumption_stale": false,
         "filings": {
@@ -5276,11 +5942,6 @@
     "01_半导体与电子/模拟IC设计/final/模拟IC买方投资方法论与投研框架.md",
     "01_半导体与电子/半导体设备与材料/final/2027_半导体设备与材料_买方可执行备忘录.md",
     "01_半导体与电子/半导体设备与材料/final/300054_鼎龙股份_企业称重与战略深度报告_20261227.md",
-    "01_半导体与电子/半导体设备与材料/final/300604_长川科技_深度研究与客观定价_20261228.md",
-    "01_半导体与电子/半导体设备与材料/final/300820_英杰电气_深度研究与客观定价_20261228.md",
-    "01_半导体与电子/半导体设备与材料/final/301611_珂玛科技_深度研究与客观定价_20261228.md",
-    "01_半导体与电子/半导体设备与材料/final/688200_华峰测控_深度研究与客观定价_20261228.md",
-    "01_半导体与电子/半导体设备与材料/final/688361_中科飞测_深度研究与客观定价_20261228.md",
     "01_半导体与电子/半导体设备与材料/final/半导体设备与材料买方投资方法论与投研框架.md",
     "01_半导体与电子/端侧AIoT/final/端侧AIoT龙头战略对比与终局推演_20261227.md",
     "03_有色与资源/铝/final/2027_中国电解铝三巨头_深度研究报告.md",
@@ -5292,14 +5953,14 @@
     "04_非银金融/final/非银金融顶级买方实战手册与分析框架_v1.0.md"
   ],
   "stats": {
-    "total_issuers": 38,
+    "total_issuers": 43,
     "green_count": 4,
-    "amber_count": 15,
+    "amber_count": 16,
     "t4_count": 2,
     "alert_count": 1,
     "price_date_span": "2026-12-18 ~ 2026-12-27",
     "latest_price_date": "2026-12-27",
     "price_lag_count": 6,
-    "missing_pdf_issuers": 18
+    "missing_pdf_issuers": 19
   }
 }

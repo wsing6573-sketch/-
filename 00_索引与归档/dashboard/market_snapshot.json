@@ -1,0 +1,134 @@
+{
+  "refreshed_at": "2026-12-27 22:48:14",
+  "mode": "local_wind_snapshots",
+  "macro_anchors": {
+    "lme_copper_usd_t": 11866.0,
+    "lme_copper_3m_usd_t": 11956.5,
+    "lme_ann_basis_pct": -3.07,
+    "dxy_close": 106.29,
+    "dxy_ma20": 104.97,
+    "as_of": "2026-12-18"
+  },
+  "prices": {
+    "601899.SH": {
+      "price": 25.04,
+      "ma20": 24.51,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(copper)"
+    },
+    "603979.SH": {
+      "price": 46.95,
+      "ma20": 46.96,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(copper)"
+    },
+    "601168.SH": {
+      "price": 25.75,
+      "ma20": 25.5,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(copper)"
+    },
+    "603993.SH": {
+      "price": 12.53,
+      "ma20": 12.37,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(copper)"
+    },
+    "3993.HK": {
+      "price": 11.11,
+      "ma20": 10.81,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(copper)"
+    },
+    "03993.HK": {
+      "price": 11.11,
+      "ma20": 10.81,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(copper)"
+    },
+    "2899.HK": {
+      "price": 25.04,
+      "ma20": 24.71,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(copper)"
+    },
+    "02899.HK": {
+      "price": 25.04,
+      "ma20": 24.71,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(copper)"
+    },
+    "0358.HK": {
+      "price": 19.71,
+      "ma20": 19.74,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(copper)"
+    },
+    "00358.HK": {
+      "price": 19.71,
+      "ma20": 19.74,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(copper)"
+    },
+    "000776.SZ": {
+      "price": 19.05,
+      "ma20": 19.01,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(nonbank)"
+    },
+    "601319.SH": {
+      "price": 6.93,
+      "ma20": 7.22,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(nonbank)"
+    },
+    "601318.SH": {
+      "price": 53.69,
+      "ma20": 54.83,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(nonbank)"
+    },
+    "601601.SH": {
+      "price": 31.03,
+      "ma20": 32.68,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(nonbank)"
+    },
+    "601211.SH": {
+      "price": 14.91,
+      "ma20": 15.67,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(nonbank)"
+    },
+    "601336.SH": {
+      "price": 52.14,
+      "ma20": 52.06,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(nonbank)"
+    },
+    "601688.SH": {
+      "price": 16.85,
+      "ma20": 17.12,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(nonbank)"
+    },
+    "600030.SH": {
+      "price": 25.15,
+      "ma20": 25.39,
+      "price_date": "2026-12-18",
+      "price_source": "Wind本地快照(nonbank)"
+    },
+    "300395.SZ": {
+      "price": 58.89,
+      "ma20": 64.96,
+      "price_date": "2026-12-25",
+      "price_source": "Wind本地模型(semi)"
+    },
+    "688019.SH": {
+      "price": 212.6,
+      "ma20": 236.08,
+      "price_date": "2026-12-25",
+      "price_source": "Wind本地模型(semi)"
+    }
+  }
+}

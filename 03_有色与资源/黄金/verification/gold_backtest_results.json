@@ -1,0 +1,265 @@
+{
+  "run_timestamp": "2026-12-20 14:54:34",
+  "ma20_zone_backtest": {
+    "aggregate": {
+      "站稳MA20甜蜜带 (0%~+12%)": {
+        "samples_20d": 746,
+        "win_rate_20d_pct": 61.3,
+        "avg_ret_20d_pct": 6.1,
+        "median_ret_20d_pct": 4.41,
+        "samples_60d": 718,
+        "win_rate_60d_pct": 64.8,
+        "avg_ret_60d_pct": 7.77,
+        "median_ret_60d_pct": 9.92
+      },
+      "防抖缓冲带 (-1.5%~0%)": {
+        "samples_20d": 150,
+        "win_rate_20d_pct": 56.0,
+        "avg_ret_20d_pct": 2.16,
+        "median_ret_20d_pct": 2.35,
+        "samples_60d": 142,
+        "win_rate_60d_pct": 68.3,
+        "avg_ret_60d_pct": 12.67,
+        "median_ret_60d_pct": 16.74
+      },
+      "弱势破位接飞刀 (<-1.5%)": {
+        "samples_20d": 723,
+        "win_rate_20d_pct": 41.2,
+        "avg_ret_20d_pct": -1.8,
+        "median_ret_20d_pct": -3.7,
+        "samples_60d": 559,
+        "win_rate_60d_pct": 63.7,
+        "avg_ret_60d_pct": 11.32,
+        "median_ret_60d_pct": 13.93
+      },
+      "过热追高区 (>+12%)": {
+        "samples_20d": 158,
+        "win_rate_20d_pct": 52.5,
+        "avg_ret_20d_pct": 2.4,
+        "median_ret_20d_pct": 1.33,
+        "samples_60d": 158,
+        "win_rate_60d_pct": 31.6,
+        "avg_ret_60d_pct": -7.85,
+        "median_ret_60d_pct": -8.13
+      }
+    },
+    "per_stock": {
+      "紫金矿业(601899.SH)": {
+        "站稳MA20甜蜜带 (0%~+12%)": {
+          "n20": 192,
+          "win20_pct": 63.5,
+          "avg20_pct": 5.38,
+          "win60_pct": 61.6,
+          "avg60_pct": 11.49
+        },
+        "防抖缓冲带 (-1.5%~0%)": {
+          "n20": 24,
+          "win20_pct": 54.2,
+          "avg20_pct": 2.0,
+          "win60_pct": 54.5,
+          "avg60_pct": 12.81
+        },
+        "弱势破位接飞刀 (<-1.5%)": {
+          "n20": 122,
+          "win20_pct": 41.8,
+          "avg20_pct": -1.85,
+          "win60_pct": 57.0,
+          "avg60_pct": 8.33
+        },
+        "过热追高区 (>+12%)": {
+          "n20": 21,
+          "win20_pct": 61.9,
+          "avg20_pct": 5.53,
+          "win60_pct": 57.1,
+          "avg60_pct": 7.01
+        }
+      },
+      "中金黄金(600489.SH)": {
+        "站稳MA20甜蜜带 (0%~+12%)": {
+          "n20": 146,
+          "win20_pct": 57.5,
+          "avg20_pct": 6.25,
+          "win60_pct": 67.4,
+          "avg60_pct": 11.26
+        },
+        "防抖缓冲带 (-1.5%~0%)": {
+          "n20": 30,
+          "win20_pct": 60.0,
+          "avg20_pct": 3.46,
+          "win60_pct": 73.3,
+          "avg60_pct": 19.73
+        },
+        "弱势破位接飞刀 (<-1.5%)": {
+          "n20": 139,
+          "win20_pct": 36.7,
+          "avg20_pct": -1.85,
+          "win60_pct": 59.6,
+          "avg60_pct": 11.19
+        },
+        "过热追高区 (>+12%)": {
+          "n20": 38,
+          "win20_pct": 55.3,
+          "avg20_pct": 6.15,
+          "win60_pct": 44.7,
+          "avg60_pct": -2.65
+        }
+      },
+      "山东黄金(600547.SH)": {
+        "站稳MA20甜蜜带 (0%~+12%)": {
+          "n20": 129,
+          "win20_pct": 58.1,
+          "avg20_pct": 6.79,
+          "win60_pct": 62.9,
+          "avg60_pct": 2.06
+        },
+        "防抖缓冲带 (-1.5%~0%)": {
+          "n20": 21,
+          "win20_pct": 57.1,
+          "avg20_pct": 4.11,
+          "win60_pct": 75.0,
+          "avg60_pct": 4.65
+        },
+        "弱势破位接飞刀 (<-1.5%)": {
+          "n20": 173,
+          "win20_pct": 32.9,
+          "avg20_pct": -5.14,
+          "win60_pct": 56.1,
+          "avg60_pct": 3.7
+        },
+        "过热追高区 (>+12%)": {
+          "n20": 36,
+          "win20_pct": 44.4,
+          "avg20_pct": -1.97,
+          "win60_pct": 2.8,
+          "avg60_pct": -21.82
+        }
+      },
+      "赤峰黄金(600988.SH)": {
+        "站稳MA20甜蜜带 (0%~+12%)": {
+          "n20": 148,
+          "win20_pct": 67.6,
+          "avg20_pct": 5.87,
+          "win60_pct": 61.3,
+          "avg60_pct": 6.29
+        },
+        "防抖缓冲带 (-1.5%~0%)": {
+          "n20": 40,
+          "win20_pct": 70.0,
+          "avg20_pct": 2.03,
+          "win60_pct": 70.3,
+          "avg60_pct": 16.93
+        },
+        "弱势破位接飞刀 (<-1.5%)": {
+          "n20": 132,
+          "win20_pct": 52.3,
+          "avg20_pct": 0.59,
+          "win60_pct": 78.2,
+          "avg60_pct": 21.53
+        },
+        "过热追高区 (>+12%)": {
+          "n20": 31,
+          "win20_pct": 64.5,
+          "avg20_pct": 3.37,
+          "win60_pct": 32.3,
+          "avg60_pct": -7.39
+        }
+      },
+      "山金国际(000975.SZ)": {
+        "站稳MA20甜蜜带 (0%~+12%)": {
+          "n20": 131,
+          "win20_pct": 58.0,
+          "avg20_pct": 6.55,
+          "win60_pct": 72.7,
+          "avg60_pct": 5.42
+        },
+        "防抖缓冲带 (-1.5%~0%)": {
+          "n20": 35,
+          "win20_pct": 37.1,
+          "avg20_pct": 0.15,
+          "win60_pct": 66.7,
+          "avg60_pct": 6.22
+        },
+        "弱势破位接飞刀 (<-1.5%)": {
+          "n20": 157,
+          "win20_pct": 44.6,
+          "avg20_pct": -0.02,
+          "win60_pct": 68.2,
+          "avg60_pct": 13.63
+        },
+        "过热追高区 (>+12%)": {
+          "n20": 32,
+          "win20_pct": 40.6,
+          "avg20_pct": -0.13,
+          "win60_pct": 31.2,
+          "avg60_pct": -8.52
+        }
+      }
+    }
+  },
+  "macro_and_stagflation_backtest": {
+    "four_anchors_backtest": {
+      "date_range": "2024-07-01 至 2026-12-18",
+      "regimes": {
+        "四锚达成共振 (≥3/4)": {
+          "days": 344,
+          "gdx_win20_pct": 71.2,
+          "gdx_avg20_pct": 4.3,
+          "gdx_win60_pct": 68.8,
+          "gdx_avg60_pct": 9.57,
+          "gld_win20_pct": 71.5,
+          "gld_avg20_pct": 2.86,
+          "gld_avg60_pct": 6.04
+        },
+        "四锚未共振 (<3/4)": {
+          "days": 280,
+          "gdx_win20_pct": 46.6,
+          "gdx_avg20_pct": 1.52,
+          "gdx_win60_pct": 70.5,
+          "gdx_avg60_pct": 11.57,
+          "gld_win20_pct": 48.1,
+          "gld_avg20_pct": -0.06,
+          "gld_avg60_pct": 4.99
+        }
+      }
+    },
+    "gold_up_copper_down_backtest": {
+      "condition": "20日 COMEX黄金 > 0% 且 COMEX铜 < -3%",
+      "matched_trading_days": 72,
+      "by_stock": {
+        "紫金矿业": {
+          "category": "铜金双主业",
+          "samples": 21,
+          "avg_20d_ret_pct": 5.1,
+          "win_20d_pct": 81.0
+        },
+        "中金黄金": {
+          "category": "金铜混合",
+          "samples": 21,
+          "avg_20d_ret_pct": 2.65,
+          "win_20d_pct": 57.1
+        },
+        "山东黄金": {
+          "category": "纯金高弹性",
+          "samples": 21,
+          "avg_20d_ret_pct": 2.87,
+          "win_20d_pct": 61.9
+        },
+        "赤峰黄金": {
+          "category": "纯金高弹性",
+          "samples": 21,
+          "avg_20d_ret_pct": 4.99,
+          "win_20d_pct": 90.5
+        },
+        "山金国际": {
+          "category": "纯金低成本",
+          "samples": 21,
+          "avg_20d_ret_pct": 0.14,
+          "win_20d_pct": 42.9
+        }
+      },
+      "pure_gold_3_avg_20d_pct": 2.67,
+      "copper_gold_2_avg_20d_pct": 3.88,
+      "pure_minus_mix_excess_pct": -1.21
+    }
+  }
+}

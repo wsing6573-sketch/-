@@ -1,0 +1,1 @@
+{"data": {"data": [{"columns": [{"name": "证券简称", "type": "string"}, {"name": "2012至2018年平均市盈率", "type": "number", "unit": "倍"}], "rows": [["德州仪器(TEXAS INSTRUMENTS)", 21.8608]]}, {"columns": [{"name": "证券简称", "type": "string"}, {"name": "2018年至2023年平均市盈率", "type": "number", "unit": "倍"}], "rows": [["芯源系统(MONOLITHIC POWER SYSTEMS)", 75.5634]]}]}, "error": null}

@@ -1,0 +1,2082 @@
+{
+  "generated_at": "2026-12-20T14:08:08.068201",
+  "pit_policy": {
+    "annual_YYYY1231": "next Apr 30 if actual disclosure date missing",
+    "interim_YYYY0630": "Aug 31 if actual disclosure date missing",
+    "q1_YYYY0331": "Apr 30",
+    "q3_YYYY0930": "Oct 31"
+  },
+  "pit_bps_audit": {
+    "600030.SH": {
+      "name": "中信证券",
+      "windows": [
+        {
+          "as_of": "2024-02-29",
+          "trade_date": "2024-02-29",
+          "rpt_date": "2023-09-30",
+          "avail_date": "2023-10-31",
+          "bps": 16.7805,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2025-03-31",
+          "trade_date": "2025-03-31",
+          "rpt_date": "2024-09-30",
+          "avail_date": "2024-10-31",
+          "bps": 17.594,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2026-02-27",
+          "trade_date": "2026-02-27",
+          "rpt_date": "2025-09-30",
+          "avail_date": "2025-10-31",
+          "bps": 18.9104,
+          "lookahead_blocked": false
+        }
+      ]
+    },
+    "601211.SH": {
+      "name": "国泰海通",
+      "windows": [
+        {
+          "as_of": "2024-02-29",
+          "trade_date": "2024-02-29",
+          "rpt_date": "2023-09-30",
+          "avail_date": "2023-10-31",
+          "bps": 16.3949,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2025-03-31",
+          "trade_date": "2025-03-31",
+          "rpt_date": "2024-09-30",
+          "avail_date": "2024-10-31",
+          "bps": 17.019,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2026-02-27",
+          "trade_date": "2026-02-27",
+          "rpt_date": "2025-09-30",
+          "avail_date": "2025-10-31",
+          "bps": 17.8211,
+          "lookahead_blocked": false
+        }
+      ]
+    },
+    "000776.SZ": {
+      "name": "广发证券",
+      "windows": [
+        {
+          "as_of": "2024-02-29",
+          "trade_date": "2024-02-29",
+          "rpt_date": "2023-09-30",
+          "avail_date": "2023-10-31",
+          "bps": 14.6967,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2025-03-31",
+          "trade_date": "2025-03-31",
+          "rpt_date": "2024-09-30",
+          "avail_date": "2024-10-31",
+          "bps": 15.5212,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2026-02-27",
+          "trade_date": "2026-02-27",
+          "rpt_date": "2025-09-30",
+          "avail_date": "2025-10-31",
+          "bps": 16.6851,
+          "lookahead_blocked": false
+        }
+      ]
+    },
+    "601688.SH": {
+      "name": "华泰证券",
+      "windows": [
+        {
+          "as_of": "2024-02-29",
+          "trade_date": "2024-02-29",
+          "rpt_date": "2023-09-30",
+          "avail_date": "2023-10-31",
+          "bps": 16.5717,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2025-03-31",
+          "trade_date": "2025-03-31",
+          "rpt_date": "2024-09-30",
+          "avail_date": "2024-10-31",
+          "bps": 17.708,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2026-02-27",
+          "trade_date": "2026-02-27",
+          "rpt_date": "2025-09-30",
+          "avail_date": "2025-10-31",
+          "bps": 19.0664,
+          "lookahead_blocked": false
+        }
+      ]
+    },
+    "601318.SH": {
+      "name": "中国平安",
+      "windows": [
+        {
+          "as_of": "2024-02-29",
+          "trade_date": "2024-02-29",
+          "rpt_date": "2023-09-30",
+          "avail_date": "2023-10-31",
+          "bps": 49.5938,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2025-03-31",
+          "trade_date": "2025-03-31",
+          "rpt_date": "2024-09-30",
+          "avail_date": "2024-10-31",
+          "bps": 49.8594,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2026-02-27",
+          "trade_date": "2026-02-27",
+          "rpt_date": "2025-09-30",
+          "avail_date": "2025-10-31",
+          "bps": 54.4735,
+          "lookahead_blocked": false
+        }
+      ]
+    },
+    "601601.SH": {
+      "name": "中国太保",
+      "windows": [
+        {
+          "as_of": "2024-02-29",
+          "trade_date": "2024-02-29",
+          "rpt_date": "2023-09-30",
+          "avail_date": "2023-10-31",
+          "bps": 24.7942,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2025-03-31",
+          "trade_date": "2025-03-31",
+          "rpt_date": "2024-09-30",
+          "avail_date": "2024-10-31",
+          "bps": 28.4131,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2026-02-27",
+          "trade_date": "2026-02-27",
+          "rpt_date": "2025-09-30",
+          "avail_date": "2025-10-31",
+          "bps": 29.5411,
+          "lookahead_blocked": false
+        }
+      ]
+    },
+    "601319.SH": {
+      "name": "中国人保",
+      "windows": [
+        {
+          "as_of": "2024-02-29",
+          "trade_date": "2024-02-29",
+          "rpt_date": "2023-09-30",
+          "avail_date": "2023-10-31",
+          "bps": 5.4369,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2025-03-31",
+          "trade_date": "2025-03-31",
+          "rpt_date": "2024-09-30",
+          "avail_date": "2024-10-31",
+          "bps": 6.0524,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2026-02-27",
+          "trade_date": "2026-02-27",
+          "rpt_date": "2025-09-30",
+          "avail_date": "2025-10-31",
+          "bps": 7.1018,
+          "lookahead_blocked": false
+        }
+      ]
+    },
+    "601628.SH": {
+      "name": "中国人寿",
+      "windows": [
+        {
+          "as_of": "2024-02-29",
+          "trade_date": "2024-02-29",
+          "rpt_date": "2023-09-30",
+          "avail_date": "2023-10-31",
+          "bps": 15.6334,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2025-03-31",
+          "trade_date": "2025-03-31",
+          "rpt_date": "2024-09-30",
+          "avail_date": "2024-10-31",
+          "bps": 20.0497,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2026-02-27",
+          "trade_date": "2026-02-27",
+          "rpt_date": "2025-09-30",
+          "avail_date": "2025-10-31",
+          "bps": 22.1414,
+          "lookahead_blocked": false
+        }
+      ]
+    },
+    "601336.SH": {
+      "name": "新华保险",
+      "windows": [
+        {
+          "as_of": "2024-02-29",
+          "trade_date": "2024-02-29",
+          "rpt_date": "2023-09-30",
+          "avail_date": "2023-10-31",
+          "bps": 34.7154,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2025-03-31",
+          "trade_date": "2025-03-31",
+          "rpt_date": "2024-09-30",
+          "avail_date": "2024-10-31",
+          "bps": 29.1792,
+          "lookahead_blocked": false
+        },
+        {
+          "as_of": "2026-02-27",
+          "trade_date": "2026-02-27",
+          "rpt_date": "2025-09-30",
+          "avail_date": "2025-10-31",
+          "bps": 32.2141,
+          "lookahead_blocked": false
+        }
+      ]
+    }
+  },
+  "module1_valuation_anchor": {
+    "600030.SH": {
+      "name": "中信证券",
+      "group": "券商",
+      "latest_date": "2026-12-18",
+      "latest_close": 25.15,
+      "pb_primary": 1.2333,
+      "pb_primary_source": "PIT A-share unadjusted close / Sina quarterly BPS; annual avail=next Apr 30, interim avail=Aug 31",
+      "pb_wind_lf": 1.2407,
+      "pb_wind_lf_role": "对照，不参与主分位排序",
+      "pb_calc": 1.23,
+      "wind_5y_pct": 25.4,
+      "wind_5y_median": 1.33,
+      "wind_5y_min": 1.01,
+      "vault_10y_insurer": null,
+      "vault_10y_role": "对照：MarketDataVault 周频引擎，年报 BPS，次年4月底切换，快照日 2026-12-15",
+      "calc_5y": {
+        "pct": 21.8,
+        "p10": 1.13,
+        "median": 1.34,
+        "min": 1.01,
+        "max": 1.98,
+        "n_days": 1206
+      },
+      "calc_10y": {
+        "pct": 11.2,
+        "p10": 1.23,
+        "median": 1.47,
+        "min": 1.01,
+        "max": 2.44,
+        "n_days": 2411
+      },
+      "episodes": {
+        "2018年底流动性底": {
+          "bottom_date": "2018-10-18",
+          "bottom_pb": 1.2,
+          "max_rebound_6m_pct": 80.4,
+          "max_rebound_12m_pct": 80.4
+        },
+        "2022年10月极值底": {
+          "bottom_date": "2022-10-31",
+          "bottom_pb": 1.09,
+          "max_rebound_6m_pct": 32.1,
+          "max_rebound_12m_pct": 46.4
+        },
+        "2024年初流动性底": {
+          "bottom_date": "2024-01-22",
+          "bottom_pb": 1.14,
+          "max_rebound_6m_pct": 13.5,
+          "max_rebound_12m_pct": 86.9
+        }
+      }
+    },
+    "601211.SH": {
+      "name": "国泰海通",
+      "group": "券商",
+      "latest_date": "2026-12-18",
+      "latest_close": 14.91,
+      "pb_primary": 0.7986,
+      "pb_primary_source": "PIT A-share unadjusted close / Sina quarterly BPS; annual avail=next Apr 30, interim avail=Aug 31",
+      "pb_wind_lf": 0.8328,
+      "pb_wind_lf_role": "对照，不参与主分位排序",
+      "pb_calc": 0.8,
+      "wind_5y_pct": 4.9,
+      "wind_5y_median": 0.94,
+      "wind_5y_min": 0.79,
+      "vault_10y_insurer": null,
+      "vault_10y_role": "对照：MarketDataVault 周频引擎，年报 BPS，次年4月底切换，快照日 2026-12-15",
+      "calc_5y": {
+        "pct": 0.2,
+        "p10": 0.85,
+        "median": 0.94,
+        "min": 0.8,
+        "max": 1.26,
+        "n_days": 1193
+      },
+      "calc_10y": {
+        "pct": 0.1,
+        "p10": 0.89,
+        "median": 1.15,
+        "min": 0.8,
+        "max": 1.86,
+        "n_days": 2409
+      },
+      "episodes": {
+        "2018年底流动性底": {
+          "bottom_date": "2018-10-16",
+          "bottom_pb": 1.06,
+          "max_rebound_6m_pct": 62.1,
+          "max_rebound_12m_pct": 62.1
+        },
+        "2022年10月极值底": {
+          "bottom_date": "2022-10-31",
+          "bottom_pb": 0.85,
+          "max_rebound_6m_pct": 19.4,
+          "max_rebound_12m_pct": 24.9
+        },
+        "2024年初流动性底": {
+          "bottom_date": "2024-01-22",
+          "bottom_pb": 0.86,
+          "max_rebound_6m_pct": 7.6,
+          "max_rebound_12m_pct": 57.7
+        }
+      }
+    },
+    "000776.SZ": {
+      "name": "广发证券",
+      "group": "券商",
+      "latest_date": "2026-12-18",
+      "latest_close": 19.05,
+      "pb_primary": 1.0564,
+      "pb_primary_source": "PIT A-share unadjusted close / Sina quarterly BPS; annual avail=next Apr 30, interim avail=Aug 31",
+      "pb_wind_lf": 1.0724,
+      "pb_wind_lf_role": "对照，不参与主分位排序",
+      "pb_calc": 1.06,
+      "wind_5y_pct": 43.5,
+      "wind_5y_median": 1.09,
+      "wind_5y_min": 0.75,
+      "vault_10y_insurer": null,
+      "vault_10y_role": "对照：MarketDataVault 周频引擎，年报 BPS，次年4月底切换，快照日 2026-12-15",
+      "calc_5y": {
+        "pct": 41.1,
+        "p10": 0.91,
+        "median": 1.09,
+        "min": 0.74,
+        "max": 1.82,
+        "n_days": 1212
+      },
+      "calc_10y": {
+        "pct": 20.7,
+        "p10": 0.99,
+        "median": 1.19,
+        "min": 0.74,
+        "max": 1.92,
+        "n_days": 2428
+      },
+      "episodes": {
+        "2018年底流动性底": {
+          "bottom_date": "2018-10-18",
+          "bottom_pb": 0.99,
+          "max_rebound_6m_pct": 65.2,
+          "max_rebound_12m_pct": 65.2
+        },
+        "2022年10月极值底": {
+          "bottom_date": "2022-10-31",
+          "bottom_pb": 0.97,
+          "max_rebound_6m_pct": 33.2,
+          "max_rebound_12m_pct": 33.2
+        },
+        "2024年初流动性底": {
+          "bottom_date": "2024-02-05",
+          "bottom_pb": 0.89,
+          "max_rebound_6m_pct": 8.3,
+          "max_rebound_12m_pct": 43.4
+        }
+      }
+    },
+    "601688.SH": {
+      "name": "华泰证券",
+      "group": "券商",
+      "latest_date": "2026-12-18",
+      "latest_close": 16.85,
+      "pb_primary": 0.8403,
+      "pb_primary_source": "PIT A-share unadjusted close / Sina quarterly BPS; annual avail=next Apr 30, interim avail=Aug 31",
+      "pb_wind_lf": 0.8539,
+      "pb_wind_lf_role": "对照，不参与主分位排序",
+      "pb_calc": 0.84,
+      "wind_5y_pct": 29.9,
+      "wind_5y_median": 0.92,
+      "wind_5y_min": 0.69,
+      "vault_10y_insurer": null,
+      "vault_10y_role": "对照：MarketDataVault 周频引擎，年报 BPS，次年4月底切换，快照日 2026-12-15",
+      "calc_5y": {
+        "pct": 25.7,
+        "p10": 0.79,
+        "median": 0.92,
+        "min": 0.7,
+        "max": 1.34,
+        "n_days": 1212
+      },
+      "calc_10y": {
+        "pct": 12.9,
+        "p10": 0.83,
+        "median": 1.14,
+        "min": 0.7,
+        "max": 2.0,
+        "n_days": 2428
+      },
+      "episodes": {
+        "2018年底流动性底": {
+          "bottom_date": "2018-10-16",
+          "bottom_pb": 1.1,
+          "max_rebound_6m_pct": 80.2,
+          "max_rebound_12m_pct": 80.2
+        },
+        "2022年10月极值底": {
+          "bottom_date": "2022-10-31",
+          "bottom_pb": 0.76,
+          "max_rebound_6m_pct": 26.2,
+          "max_rebound_12m_pct": 50.1
+        },
+        "2024年初流动性底": {
+          "bottom_date": "2024-02-05",
+          "bottom_pb": 0.8,
+          "max_rebound_6m_pct": 12.1,
+          "max_rebound_12m_pct": 61.6
+        }
+      }
+    },
+    "601318.SH": {
+      "name": "中国平安",
+      "group": "保险",
+      "latest_date": "2026-12-18",
+      "latest_close": 53.69,
+      "pb_primary": 0.9309,
+      "pb_primary_source": "PIT A-share unadjusted close / Sina quarterly BPS; annual avail=next Apr 30, interim avail=Aug 31",
+      "pb_wind_lf": 0.9533,
+      "pb_wind_lf_role": "对照，不参与主分位排序",
+      "pb_calc": 0.93,
+      "wind_5y_pct": 31.9,
+      "wind_5y_median": 1.0,
+      "wind_5y_min": 0.77,
+      "vault_10y_insurer": {
+        "pct": 12.5,
+        "median": 1.25,
+        "min": 0.8,
+        "max": 3.7,
+        "n": 513
+      },
+      "vault_10y_role": "对照：MarketDataVault 周频引擎，年报 BPS，次年4月底切换，快照日 2026-12-15",
+      "calc_5y": {
+        "pct": 28.8,
+        "p10": 0.84,
+        "median": 0.99,
+        "min": 0.76,
+        "max": 1.36,
+        "n_days": 1212
+      },
+      "calc_10y": {
+        "pct": 14.4,
+        "p10": 0.89,
+        "median": 1.2,
+        "min": 0.76,
+        "max": 3.21,
+        "n_days": 2428
+      },
+      "episodes": {
+        "2018年底流动性底": {
+          "bottom_date": "2018-12-28",
+          "bottom_pb": 1.94,
+          "max_rebound_6m_pct": 66.1,
+          "max_rebound_12m_pct": 68.4
+        },
+        "2022年10月极值底": {
+          "bottom_date": "2022-10-31",
+          "bottom_pb": 0.79,
+          "max_rebound_6m_pct": 51.9,
+          "max_rebound_12m_pct": 51.9
+        },
+        "2024年初流动性底": {
+          "bottom_date": "2024-01-10",
+          "bottom_pb": 0.76,
+          "max_rebound_6m_pct": 20.2,
+          "max_rebound_12m_pct": 69.4
+        }
+      }
+    },
+    "601601.SH": {
+      "name": "中国太保",
+      "group": "保险",
+      "latest_date": "2026-12-18",
+      "latest_close": 31.03,
+      "pb_primary": 0.9042,
+      "pb_primary_source": "PIT A-share unadjusted close / Sina quarterly BPS; annual avail=next Apr 30, interim avail=Aug 31",
+      "pb_wind_lf": 0.9753,
+      "pb_wind_lf_role": "对照，不参与主分位排序",
+      "pb_calc": 0.9,
+      "wind_5y_pct": 25.0,
+      "wind_5y_median": 1.1,
+      "wind_5y_min": 0.76,
+      "vault_10y_insurer": {
+        "pct": 9.0,
+        "median": 1.33,
+        "min": 0.76,
+        "max": 3.28,
+        "n": 513
+      },
+      "vault_10y_role": "对照：MarketDataVault 周频引擎，年报 BPS，次年4月底切换，快照日 2026-12-15",
+      "calc_5y": {
+        "pct": 9.8,
+        "p10": 0.91,
+        "median": 1.1,
+        "min": 0.76,
+        "max": 1.62,
+        "n_days": 1212
+      },
+      "calc_10y": {
+        "pct": 4.9,
+        "p10": 0.95,
+        "median": 1.34,
+        "min": 0.76,
+        "max": 3.19,
+        "n_days": 2428
+      },
+      "episodes": {
+        "2018年底流动性底": {
+          "bottom_date": "2018-12-26",
+          "bottom_pb": 1.79,
+          "max_rebound_6m_pct": 39.4,
+          "max_rebound_12m_pct": 45.5
+        },
+        "2022年10月极值底": {
+          "bottom_date": "2022-10-28",
+          "bottom_pb": 0.76,
+          "max_rebound_6m_pct": 93.9,
+          "max_rebound_12m_pct": 93.9
+        },
+        "2024年初流动性底": {
+          "bottom_date": "2024-01-23",
+          "bottom_pb": 0.88,
+          "max_rebound_6m_pct": 41.9,
+          "max_rebound_12m_pct": 94.1
+        }
+      }
+    },
+    "601319.SH": {
+      "name": "中国人保",
+      "group": "保险",
+      "latest_date": "2026-12-18",
+      "latest_close": 6.93,
+      "pb_primary": 0.9122,
+      "pb_primary_source": "PIT A-share unadjusted close / Sina quarterly BPS; annual avail=next Apr 30, interim avail=Aug 31",
+      "pb_wind_lf": 0.9657,
+      "pb_wind_lf_role": "对照，不参与主分位排序",
+      "pb_calc": 0.91,
+      "wind_5y_pct": 20.1,
+      "wind_5y_median": 1.04,
+      "wind_5y_min": 0.85,
+      "vault_10y_insurer": {
+        "pct": 6.0,
+        "median": 1.27,
+        "min": 0.93,
+        "max": 3.58,
+        "n": 415
+      },
+      "vault_10y_role": "对照：MarketDataVault 周频引擎，年报 BPS，次年4月底切换，快照日 2026-12-15",
+      "calc_5y": {
+        "pct": 3.9,
+        "p10": 0.94,
+        "median": 1.04,
+        "min": 0.85,
+        "max": 1.45,
+        "n_days": 1212
+      },
+      "calc_10y": {
+        "pct": 2.4,
+        "p10": 0.95,
+        "median": 1.18,
+        "min": 0.85,
+        "max": 3.75,
+        "n_days": 1963
+      },
+      "episodes": {
+        "2018年底流动性底": {
+          "bottom_date": "2018-11-16",
+          "bottom_pb": 1.4,
+          "max_rebound_6m_pct": 166.8,
+          "max_rebound_12m_pct": 166.8
+        },
+        "2022年10月极值底": {
+          "bottom_date": "2022-11-03",
+          "bottom_pb": 0.95,
+          "max_rebound_6m_pct": 40.7,
+          "max_rebound_12m_pct": 40.7
+        },
+        "2024年初流动性底": {
+          "bottom_date": "2024-01-22",
+          "bottom_pb": 0.85,
+          "max_rebound_6m_pct": 24.0,
+          "max_rebound_12m_pct": 80.5
+        }
+      }
+    },
+    "601628.SH": {
+      "name": "中国人寿",
+      "group": "保险",
+      "latest_date": "2026-12-18",
+      "latest_close": 34.5,
+      "pb_primary": 1.4961,
+      "pb_primary_source": "PIT A-share unadjusted close / Sina quarterly BPS; annual avail=next Apr 30, interim avail=Aug 31",
+      "pb_wind_lf": 1.5637,
+      "pb_wind_lf_role": "对照，不参与主分位排序",
+      "pb_calc": 1.5,
+      "wind_5y_pct": 7.3,
+      "wind_5y_median": 1.95,
+      "wind_5y_min": 1.45,
+      "vault_10y_insurer": {
+        "pct": 1.4,
+        "median": 2.25,
+        "min": 1.44,
+        "max": 3.54,
+        "n": 513
+      },
+      "vault_10y_role": "对照：MarketDataVault 周频引擎，年报 BPS，次年4月底切换，快照日 2026-12-15",
+      "calc_5y": {
+        "pct": 2.1,
+        "p10": 1.59,
+        "median": 1.94,
+        "min": 1.44,
+        "max": 2.77,
+        "n_days": 1212
+      },
+      "calc_10y": {
+        "pct": 1.1,
+        "p10": 1.71,
+        "median": 2.09,
+        "min": 1.44,
+        "max": 3.6,
+        "n_days": 2428
+      },
+      "episodes": {
+        "2018年底流动性底": {
+          "bottom_date": "2018-12-26",
+          "bottom_pb": 1.78,
+          "max_rebound_6m_pct": 54.8,
+          "max_rebound_12m_pct": 77.1
+        },
+        "2022年10月极值底": {
+          "bottom_date": "2022-10-28",
+          "bottom_pb": 1.61,
+          "max_rebound_6m_pct": 47.3,
+          "max_rebound_12m_pct": 56.8
+        },
+        "2024年初流动性底": {
+          "bottom_date": "2024-01-23",
+          "bottom_pb": 1.64,
+          "max_rebound_6m_pct": 30.0,
+          "max_rebound_12m_pct": 94.4
+        }
+      }
+    },
+    "601336.SH": {
+      "name": "新华保险",
+      "group": "保险",
+      "latest_date": "2026-12-18",
+      "latest_close": 52.14,
+      "pb_primary": 1.2623,
+      "pb_primary_source": "PIT A-share unadjusted close / Sina quarterly BPS; annual avail=next Apr 30, interim avail=Aug 31",
+      "pb_wind_lf": 1.273,
+      "pb_wind_lf_role": "对照，不参与主分位排序",
+      "pb_calc": 1.26,
+      "wind_5y_pct": 57.6,
+      "wind_5y_median": 1.15,
+      "wind_5y_min": 0.71,
+      "vault_10y_insurer": {
+        "pct": 29.4,
+        "median": 1.8,
+        "min": 0.69,
+        "max": 3.79,
+        "n": 513
+      },
+      "vault_10y_role": "对照：MarketDataVault 周频引擎，年报 BPS，次年4月底切换，快照日 2026-12-15",
+      "calc_5y": {
+        "pct": 57.2,
+        "p10": 0.85,
+        "median": 1.14,
+        "min": 0.71,
+        "max": 2.67,
+        "n_days": 1212
+      },
+      "calc_10y": {
+        "pct": 32.4,
+        "p10": 0.9,
+        "median": 1.73,
+        "min": 0.71,
+        "max": 3.52,
+        "n_days": 2428
+      },
+      "episodes": {
+        "2018年底流动性底": {
+          "bottom_date": "2018-12-21",
+          "bottom_pb": 1.94,
+          "max_rebound_6m_pct": 55.7,
+          "max_rebound_12m_pct": 55.7
+        },
+        "2022年10月极值底": {
+          "bottom_date": "2022-10-28",
+          "bottom_pb": 0.71,
+          "max_rebound_6m_pct": 80.2,
+          "max_rebound_12m_pct": 96.8
+        },
+        "2024年初流动性底": {
+          "bottom_date": "2024-01-23",
+          "bottom_pb": 0.81,
+          "max_rebound_6m_pct": 24.6,
+          "max_rebound_12m_pct": 106.2
+        }
+      }
+    }
+  },
+  "module2_stress_5x5": {
+    "brokers": {
+      "601211.SH": {
+        "name": "国泰海通",
+        "assumptions": {
+          "equity_yi": 3331.3,
+          "base_2027e_np_yi": 282.0,
+          "base_2027e_roe_pct": 8.47,
+          "adt_rev_share": 0.38,
+          "prop_assets_to_equity": 2.6,
+          "prop_assets_yi": 8661.4,
+          "div_yield_ttm_pct": 4.23
+        },
+        "matrix": [
+          [
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": -100,
+              "np_delta_pct": -37.2,
+              "roe_delta_pct": -3.15,
+              "new_roe_pct": 5.32
+            },
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": -50,
+              "np_delta_pct": -25.7,
+              "roe_delta_pct": -2.18,
+              "new_roe_pct": 6.29
+            },
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": 0,
+              "np_delta_pct": -14.2,
+              "roe_delta_pct": -1.2,
+              "new_roe_pct": 7.27
+            },
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": 50,
+              "np_delta_pct": -2.7,
+              "roe_delta_pct": -0.23,
+              "new_roe_pct": 8.24
+            },
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": 100,
+              "np_delta_pct": 8.8,
+              "roe_delta_pct": 0.75,
+              "new_roe_pct": 9.22
+            }
+          ],
+          [
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": -100,
+              "np_delta_pct": -30.1,
+              "roe_delta_pct": -2.55,
+              "new_roe_pct": 5.92
+            },
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": -50,
+              "np_delta_pct": -18.6,
+              "roe_delta_pct": -1.58,
+              "new_roe_pct": 6.89
+            },
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": 0,
+              "np_delta_pct": -7.1,
+              "roe_delta_pct": -0.6,
+              "new_roe_pct": 7.87
+            },
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": 50,
+              "np_delta_pct": 4.4,
+              "roe_delta_pct": 0.37,
+              "new_roe_pct": 8.84
+            },
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": 100,
+              "np_delta_pct": 15.9,
+              "roe_delta_pct": 1.35,
+              "new_roe_pct": 9.82
+            }
+          ],
+          [
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": -100,
+              "np_delta_pct": -23.0,
+              "roe_delta_pct": -1.95,
+              "new_roe_pct": 6.52
+            },
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": -50,
+              "np_delta_pct": -11.5,
+              "roe_delta_pct": -0.97,
+              "new_roe_pct": 7.49
+            },
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": 0,
+              "np_delta_pct": 0.0,
+              "roe_delta_pct": 0.0,
+              "new_roe_pct": 8.47
+            },
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": 50,
+              "np_delta_pct": 11.5,
+              "roe_delta_pct": 0.97,
+              "new_roe_pct": 9.44
+            },
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": 100,
+              "np_delta_pct": 23.0,
+              "roe_delta_pct": 1.95,
+              "new_roe_pct": 10.42
+            }
+          ],
+          [
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": -100,
+              "np_delta_pct": -15.9,
+              "roe_delta_pct": -1.35,
+              "new_roe_pct": 7.12
+            },
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": -50,
+              "np_delta_pct": -4.4,
+              "roe_delta_pct": -0.37,
+              "new_roe_pct": 8.09
+            },
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": 0,
+              "np_delta_pct": 7.1,
+              "roe_delta_pct": 0.6,
+              "new_roe_pct": 9.07
+            },
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": 50,
+              "np_delta_pct": 18.6,
+              "roe_delta_pct": 1.58,
+              "new_roe_pct": 10.04
+            },
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": 100,
+              "np_delta_pct": 30.1,
+              "roe_delta_pct": 2.55,
+              "new_roe_pct": 11.02
+            }
+          ],
+          [
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": -100,
+              "np_delta_pct": -8.8,
+              "roe_delta_pct": -0.75,
+              "new_roe_pct": 7.72
+            },
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": -50,
+              "np_delta_pct": 2.7,
+              "roe_delta_pct": 0.23,
+              "new_roe_pct": 8.69
+            },
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": 0,
+              "np_delta_pct": 14.2,
+              "roe_delta_pct": 1.2,
+              "new_roe_pct": 9.67
+            },
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": 50,
+              "np_delta_pct": 25.7,
+              "roe_delta_pct": 2.18,
+              "new_roe_pct": 10.64
+            },
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": 100,
+              "np_delta_pct": 37.2,
+              "roe_delta_pct": 3.15,
+              "new_roe_pct": 11.62
+            }
+          ]
+        ]
+      },
+      "000776.SZ": {
+        "name": "广发证券",
+        "assumptions": {
+          "equity_yi": 1463.7,
+          "base_2027e_np_yi": 181.6,
+          "base_2027e_roe_pct": 12.41,
+          "adt_rev_share": 0.35,
+          "prop_assets_to_equity": 2.4,
+          "prop_assets_yi": 3512.8,
+          "div_yield_ttm_pct": 3.93
+        },
+        "matrix": [
+          [
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": -100,
+              "np_delta_pct": -27.2,
+              "roe_delta_pct": -3.38,
+              "new_roe_pct": 9.03
+            },
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": -50,
+              "np_delta_pct": -20.0,
+              "roe_delta_pct": -2.48,
+              "new_roe_pct": 9.93
+            },
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": 0,
+              "np_delta_pct": -12.7,
+              "roe_delta_pct": -1.58,
+              "new_roe_pct": 10.83
+            },
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": 50,
+              "np_delta_pct": -5.5,
+              "roe_delta_pct": -0.68,
+              "new_roe_pct": 11.73
+            },
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": 100,
+              "np_delta_pct": 1.8,
+              "roe_delta_pct": 0.22,
+              "new_roe_pct": 12.63
+            }
+          ],
+          [
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": -100,
+              "np_delta_pct": -20.9,
+              "roe_delta_pct": -2.59,
+              "new_roe_pct": 9.82
+            },
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": -50,
+              "np_delta_pct": -13.6,
+              "roe_delta_pct": -1.69,
+              "new_roe_pct": 10.72
+            },
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": 0,
+              "np_delta_pct": -6.4,
+              "roe_delta_pct": -0.79,
+              "new_roe_pct": 11.62
+            },
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": 50,
+              "np_delta_pct": 0.9,
+              "roe_delta_pct": 0.11,
+              "new_roe_pct": 12.52
+            },
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": 100,
+              "np_delta_pct": 8.1,
+              "roe_delta_pct": 1.01,
+              "new_roe_pct": 13.42
+            }
+          ],
+          [
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": -100,
+              "np_delta_pct": -14.5,
+              "roe_delta_pct": -1.8,
+              "new_roe_pct": 10.61
+            },
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": -50,
+              "np_delta_pct": -7.3,
+              "roe_delta_pct": -0.9,
+              "new_roe_pct": 11.51
+            },
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": 0,
+              "np_delta_pct": 0.0,
+              "roe_delta_pct": 0.0,
+              "new_roe_pct": 12.41
+            },
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": 50,
+              "np_delta_pct": 7.3,
+              "roe_delta_pct": 0.9,
+              "new_roe_pct": 13.31
+            },
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": 100,
+              "np_delta_pct": 14.5,
+              "roe_delta_pct": 1.8,
+              "new_roe_pct": 14.21
+            }
+          ],
+          [
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": -100,
+              "np_delta_pct": -8.1,
+              "roe_delta_pct": -1.01,
+              "new_roe_pct": 11.4
+            },
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": -50,
+              "np_delta_pct": -0.9,
+              "roe_delta_pct": -0.11,
+              "new_roe_pct": 12.3
+            },
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": 0,
+              "np_delta_pct": 6.4,
+              "roe_delta_pct": 0.79,
+              "new_roe_pct": 13.2
+            },
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": 50,
+              "np_delta_pct": 13.6,
+              "roe_delta_pct": 1.69,
+              "new_roe_pct": 14.1
+            },
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": 100,
+              "np_delta_pct": 20.9,
+              "roe_delta_pct": 2.59,
+              "new_roe_pct": 15.0
+            }
+          ],
+          [
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": -100,
+              "np_delta_pct": -1.8,
+              "roe_delta_pct": -0.22,
+              "new_roe_pct": 12.19
+            },
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": -50,
+              "np_delta_pct": 5.5,
+              "roe_delta_pct": 0.68,
+              "new_roe_pct": 13.09
+            },
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": 0,
+              "np_delta_pct": 12.7,
+              "roe_delta_pct": 1.58,
+              "new_roe_pct": 13.99
+            },
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": 50,
+              "np_delta_pct": 20.0,
+              "roe_delta_pct": 2.48,
+              "new_roe_pct": 14.89
+            },
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": 100,
+              "np_delta_pct": 27.2,
+              "roe_delta_pct": 3.38,
+              "new_roe_pct": 15.79
+            }
+          ]
+        ]
+      },
+      "600030.SH": {
+        "name": "中信证券",
+        "assumptions": {
+          "equity_yi": 3038.4,
+          "base_2027e_np_yi": 351.6,
+          "base_2027e_roe_pct": 11.57,
+          "adt_rev_share": 0.32,
+          "prop_assets_to_equity": 2.9,
+          "prop_assets_yi": 8811.3,
+          "div_yield_ttm_pct": 3.31
+        },
+        "matrix": [
+          [
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": -100,
+              "np_delta_pct": -29.6,
+              "roe_delta_pct": -3.43,
+              "new_roe_pct": 8.14
+            },
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": -50,
+              "np_delta_pct": -20.2,
+              "roe_delta_pct": -2.34,
+              "new_roe_pct": 9.23
+            },
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": 0,
+              "np_delta_pct": -10.8,
+              "roe_delta_pct": -1.25,
+              "new_roe_pct": 10.32
+            },
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": 50,
+              "np_delta_pct": -1.4,
+              "roe_delta_pct": -0.16,
+              "new_roe_pct": 11.41
+            },
+            {
+              "adt_shock_pct": -30,
+              "prop_bps": 100,
+              "np_delta_pct": 8.0,
+              "roe_delta_pct": 0.92,
+              "new_roe_pct": 12.49
+            }
+          ],
+          [
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": -100,
+              "np_delta_pct": -24.2,
+              "roe_delta_pct": -2.8,
+              "new_roe_pct": 8.77
+            },
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": -50,
+              "np_delta_pct": -14.8,
+              "roe_delta_pct": -1.71,
+              "new_roe_pct": 9.86
+            },
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": 0,
+              "np_delta_pct": -5.4,
+              "roe_delta_pct": -0.63,
+              "new_roe_pct": 10.95
+            },
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": 50,
+              "np_delta_pct": 4.0,
+              "roe_delta_pct": 0.46,
+              "new_roe_pct": 12.03
+            },
+            {
+              "adt_shock_pct": -15,
+              "prop_bps": 100,
+              "np_delta_pct": 13.4,
+              "roe_delta_pct": 1.55,
+              "new_roe_pct": 13.12
+            }
+          ],
+          [
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": -100,
+              "np_delta_pct": -18.8,
+              "roe_delta_pct": -2.17,
+              "new_roe_pct": 9.4
+            },
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": -50,
+              "np_delta_pct": -9.4,
+              "roe_delta_pct": -1.09,
+              "new_roe_pct": 10.48
+            },
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": 0,
+              "np_delta_pct": 0.0,
+              "roe_delta_pct": 0.0,
+              "new_roe_pct": 11.57
+            },
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": 50,
+              "np_delta_pct": 9.4,
+              "roe_delta_pct": 1.09,
+              "new_roe_pct": 12.66
+            },
+            {
+              "adt_shock_pct": 0,
+              "prop_bps": 100,
+              "np_delta_pct": 18.8,
+              "roe_delta_pct": 2.17,
+              "new_roe_pct": 13.75
+            }
+          ],
+          [
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": -100,
+              "np_delta_pct": -13.4,
+              "roe_delta_pct": -1.55,
+              "new_roe_pct": 10.02
+            },
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": -50,
+              "np_delta_pct": -4.0,
+              "roe_delta_pct": -0.46,
+              "new_roe_pct": 11.11
+            },
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": 0,
+              "np_delta_pct": 5.4,
+              "roe_delta_pct": 0.63,
+              "new_roe_pct": 12.2
+            },
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": 50,
+              "np_delta_pct": 14.8,
+              "roe_delta_pct": 1.71,
+              "new_roe_pct": 13.28
+            },
+            {
+              "adt_shock_pct": 15,
+              "prop_bps": 100,
+              "np_delta_pct": 24.2,
+              "roe_delta_pct": 2.8,
+              "new_roe_pct": 14.37
+            }
+          ],
+          [
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": -100,
+              "np_delta_pct": -8.0,
+              "roe_delta_pct": -0.92,
+              "new_roe_pct": 10.65
+            },
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": -50,
+              "np_delta_pct": 1.4,
+              "roe_delta_pct": 0.16,
+              "new_roe_pct": 11.74
+            },
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": 0,
+              "np_delta_pct": 10.8,
+              "roe_delta_pct": 1.25,
+              "new_roe_pct": 12.82
+            },
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": 50,
+              "np_delta_pct": 20.2,
+              "roe_delta_pct": 2.34,
+              "new_roe_pct": 13.91
+            },
+            {
+              "adt_shock_pct": 30,
+              "prop_bps": 100,
+              "np_delta_pct": 29.6,
+              "roe_delta_pct": 3.43,
+              "new_roe_pct": 15.0
+            }
+          ]
+        ]
+      }
+    },
+    "insurers": {
+      "601318.SH": {
+        "name": "中国平安",
+        "spec": {
+          "code": "601318.SH",
+          "name": "中国平安",
+          "anchor_metric": "寿险EV(9,708亿) / 归母净资产(10,444亿)",
+          "base_val_yi": 10443.66,
+          "ev_yi": 9708.39,
+          "equity_exposure_yi": 10500.0,
+          "rate_sens_per_25bp_pct": 2.2,
+          "rate_sens_status": "SCENARIO_ASSUMPTION",
+          "official_minus_50bps_ev_pct": "UNVERIFIABLE",
+          "official_sens_note": "26H1中报仅有敏感性文字说明，数值表未核验；情景假设 -2.2%/25bps 与官方值并列",
+          "div_yield_ttm": 4.97,
+          "core_solvency": "165.6% (26H1集团)"
+        },
+        "matrix": [
+          [
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": -20,
+              "impact_pct": -19.5,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": -10,
+              "impact_pct": -11.9,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": 0,
+              "impact_pct": -4.4,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": 10,
+              "impact_pct": 3.1,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": 20,
+              "impact_pct": 10.7,
+              "net_asset_eq_shock_pct": null
+            }
+          ],
+          [
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": -20,
+              "impact_pct": -17.3,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": -10,
+              "impact_pct": -9.7,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": 0,
+              "impact_pct": -2.2,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": 10,
+              "impact_pct": 5.3,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": 20,
+              "impact_pct": 12.9,
+              "net_asset_eq_shock_pct": null
+            }
+          ],
+          [
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": -20,
+              "impact_pct": -15.1,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": -10,
+              "impact_pct": -7.5,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": 0,
+              "impact_pct": 0.0,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": 10,
+              "impact_pct": 7.5,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": 20,
+              "impact_pct": 15.1,
+              "net_asset_eq_shock_pct": null
+            }
+          ],
+          [
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": -20,
+              "impact_pct": -12.9,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": -10,
+              "impact_pct": -5.3,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": 0,
+              "impact_pct": 2.2,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": 10,
+              "impact_pct": 9.7,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": 20,
+              "impact_pct": 17.3,
+              "net_asset_eq_shock_pct": null
+            }
+          ],
+          [
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": -20,
+              "impact_pct": -10.7,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": -10,
+              "impact_pct": -3.1,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": 0,
+              "impact_pct": 4.4,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": 10,
+              "impact_pct": 11.9,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": 20,
+              "impact_pct": 19.5,
+              "net_asset_eq_shock_pct": null
+            }
+          ]
+        ]
+      },
+      "601319.SH": {
+        "name": "中国人保",
+        "spec": {
+          "code": "601319.SH",
+          "name": "中国人保",
+          "anchor_metric": "归母净资产(3,360亿，财险主锚)",
+          "base_val_yi": 3359.73,
+          "ev_yi": null,
+          "equity_exposure_yi": 2600.0,
+          "rate_sens_per_25bp_pct": 0.6,
+          "rate_sens_status": "SCENARIO_ASSUMPTION",
+          "official_minus_50bps_ev_pct": "UNVERIFIABLE",
+          "official_sens_note": "财险主锚为净资产，寿险EV敏感性不适用；情景假设 -0.6%/25bps",
+          "div_yield_ttm": 3.53,
+          "core_solvency": "197.7% (财险213.8%)"
+        },
+        "matrix": [
+          [
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": -20,
+              "impact_pct": -12.8,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": -10,
+              "impact_pct": -7.0,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": 0,
+              "impact_pct": -1.2,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": 10,
+              "impact_pct": 4.6,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": 20,
+              "impact_pct": 10.4,
+              "net_asset_eq_shock_pct": null
+            }
+          ],
+          [
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": -20,
+              "impact_pct": -12.2,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": -10,
+              "impact_pct": -6.4,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": 0,
+              "impact_pct": -0.6,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": 10,
+              "impact_pct": 5.2,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": 20,
+              "impact_pct": 11.0,
+              "net_asset_eq_shock_pct": null
+            }
+          ],
+          [
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": -20,
+              "impact_pct": -11.6,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": -10,
+              "impact_pct": -5.8,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": 0,
+              "impact_pct": 0.0,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": 10,
+              "impact_pct": 5.8,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": 20,
+              "impact_pct": 11.6,
+              "net_asset_eq_shock_pct": null
+            }
+          ],
+          [
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": -20,
+              "impact_pct": -11.0,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": -10,
+              "impact_pct": -5.2,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": 0,
+              "impact_pct": 0.6,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": 10,
+              "impact_pct": 6.4,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": 20,
+              "impact_pct": 12.2,
+              "net_asset_eq_shock_pct": null
+            }
+          ],
+          [
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": -20,
+              "impact_pct": -10.4,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": -10,
+              "impact_pct": -4.6,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": 0,
+              "impact_pct": 1.2,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": 10,
+              "impact_pct": 7.0,
+              "net_asset_eq_shock_pct": null
+            },
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": 20,
+              "impact_pct": 12.8,
+              "net_asset_eq_shock_pct": null
+            }
+          ]
+        ]
+      },
+      "601336.SH": {
+        "name": "新华保险",
+        "spec": {
+          "code": "601336.SH",
+          "name": "新华保险",
+          "anchor_metric": "集团EV(3,104亿) / 归母净资产(1,389亿)",
+          "base_val_yi": 3103.84,
+          "equity_yi": 1388.69,
+          "ev_yi": 3103.84,
+          "equity_exposure_yi": 4500.0,
+          "rate_sens_per_25bp_pct": 6.56,
+          "rate_sens_status": "VERIFIED_26H1",
+          "official_minus_50bps_ev_pct": -13.12,
+          "official_sens_note": "新华保险2026中报：投资回报率-50bps，ΔEV约-407.30亿 / -13.12%",
+          "div_yield_ttm": 5.4,
+          "core_solvency": "126.17% (26Q3，五大最薄)"
+        },
+        "matrix": [
+          [
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": -20,
+              "impact_pct": -34.9,
+              "net_asset_eq_shock_pct": -48.6
+            },
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": -10,
+              "impact_pct": -24.0,
+              "net_asset_eq_shock_pct": -24.3
+            },
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": 0,
+              "impact_pct": -13.1,
+              "net_asset_eq_shock_pct": 0.0
+            },
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": 10,
+              "impact_pct": -2.2,
+              "net_asset_eq_shock_pct": 24.3
+            },
+            {
+              "rate_bps": -50,
+              "eq_shock_pct": 20,
+              "impact_pct": 8.6,
+              "net_asset_eq_shock_pct": 48.6
+            }
+          ],
+          [
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": -20,
+              "impact_pct": -28.3,
+              "net_asset_eq_shock_pct": -48.6
+            },
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": -10,
+              "impact_pct": -17.4,
+              "net_asset_eq_shock_pct": -24.3
+            },
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": 0,
+              "impact_pct": -6.6,
+              "net_asset_eq_shock_pct": 0.0
+            },
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": 10,
+              "impact_pct": 4.3,
+              "net_asset_eq_shock_pct": 24.3
+            },
+            {
+              "rate_bps": -25,
+              "eq_shock_pct": 20,
+              "impact_pct": 15.2,
+              "net_asset_eq_shock_pct": 48.6
+            }
+          ],
+          [
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": -20,
+              "impact_pct": -21.7,
+              "net_asset_eq_shock_pct": -48.6
+            },
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": -10,
+              "impact_pct": -10.9,
+              "net_asset_eq_shock_pct": -24.3
+            },
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": 0,
+              "impact_pct": 0.0,
+              "net_asset_eq_shock_pct": 0.0
+            },
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": 10,
+              "impact_pct": 10.9,
+              "net_asset_eq_shock_pct": 24.3
+            },
+            {
+              "rate_bps": 0,
+              "eq_shock_pct": 20,
+              "impact_pct": 21.7,
+              "net_asset_eq_shock_pct": 48.6
+            }
+          ],
+          [
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": -20,
+              "impact_pct": -15.2,
+              "net_asset_eq_shock_pct": -48.6
+            },
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": -10,
+              "impact_pct": -4.3,
+              "net_asset_eq_shock_pct": -24.3
+            },
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": 0,
+              "impact_pct": 6.6,
+              "net_asset_eq_shock_pct": 0.0
+            },
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": 10,
+              "impact_pct": 17.4,
+              "net_asset_eq_shock_pct": 24.3
+            },
+            {
+              "rate_bps": 25,
+              "eq_shock_pct": 20,
+              "impact_pct": 28.3,
+              "net_asset_eq_shock_pct": 48.6
+            }
+          ],
+          [
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": -20,
+              "impact_pct": -8.6,
+              "net_asset_eq_shock_pct": -48.6
+            },
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": -10,
+              "impact_pct": 2.2,
+              "net_asset_eq_shock_pct": -24.3
+            },
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": 0,
+              "impact_pct": 13.1,
+              "net_asset_eq_shock_pct": 0.0
+            },
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": 10,
+              "impact_pct": 24.0,
+              "net_asset_eq_shock_pct": 24.3
+            },
+            {
+              "rate_bps": 50,
+              "eq_shock_pct": 20,
+              "impact_pct": 34.9,
+              "net_asset_eq_shock_pct": 48.6
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "module3_macro_timing": {
+    "adt_source": "Sina sh000001+sz399001 close*volume proxy (scale-invariant MA20/MA60 ratio)",
+    "macro_signals": {
+      "rate_up_broker": {
+        "label": "10Y上行≥+15bps → 券商",
+        "n_events": 4,
+        "abs_20d_win_pct": 25.0,
+        "abs_20d_mean_pct": -2.87,
+        "ex_20d_win_pct": 25.0,
+        "ex_20d_mean_pct": -2.04,
+        "mdd_20d_mean_pct": -6.32,
+        "abs_60d_win_pct": 50.0,
+        "abs_60d_mean_pct": 0.04,
+        "ex_60d_win_pct": 25.0,
+        "ex_60d_mean_pct": -1.96,
+        "mdd_60d_mean_pct": -6.59
+      },
+      "rate_up_insurer": {
+        "label": "10Y上行≥+15bps → 保险",
+        "n_events": 4,
+        "abs_20d_win_pct": 75.0,
+        "abs_20d_mean_pct": 1.05,
+        "ex_20d_win_pct": 100.0,
+        "ex_20d_mean_pct": 1.89,
+        "mdd_20d_mean_pct": -4.66,
+        "abs_60d_win_pct": 75.0,
+        "abs_60d_mean_pct": 6.23,
+        "ex_60d_win_pct": 75.0,
+        "ex_60d_mean_pct": 4.24,
+        "mdd_60d_mean_pct": -4.66
+      },
+      "rate_dn_broker": {
+        "label": "10Y下行≤-15bps → 券商",
+        "n_events": 9,
+        "abs_20d_win_pct": 55.6,
+        "abs_20d_mean_pct": -0.08,
+        "ex_20d_win_pct": 66.7,
+        "ex_20d_mean_pct": -0.1,
+        "mdd_20d_mean_pct": -3.09,
+        "abs_60d_win_pct": 33.3,
+        "abs_60d_mean_pct": 7.93,
+        "ex_60d_win_pct": 44.4,
+        "ex_60d_mean_pct": 4.01,
+        "mdd_60d_mean_pct": -6.37
+      },
+      "rate_dn_insurer": {
+        "label": "10Y下行≤-15bps → 保险",
+        "n_events": 9,
+        "abs_20d_win_pct": 66.7,
+        "abs_20d_mean_pct": 2.38,
+        "ex_20d_win_pct": 55.6,
+        "ex_20d_mean_pct": 2.37,
+        "mdd_20d_mean_pct": -3.78,
+        "abs_60d_win_pct": 66.7,
+        "abs_60d_mean_pct": 9.28,
+        "ex_60d_win_pct": 55.6,
+        "ex_60d_mean_pct": 5.36,
+        "mdd_60d_mean_pct": -5.57
+      },
+      "adt_surge_broker": {
+        "label": "ADT20/60≥1.15 → 券商",
+        "n_events": 16,
+        "abs_20d_win_pct": 50.0,
+        "abs_20d_mean_pct": -0.71,
+        "ex_20d_win_pct": 43.8,
+        "ex_20d_mean_pct": -1.39,
+        "mdd_20d_mean_pct": -4.1,
+        "abs_60d_win_pct": 31.2,
+        "abs_60d_mean_pct": -3.24,
+        "ex_60d_win_pct": 25.0,
+        "ex_60d_mean_pct": -4.37,
+        "mdd_60d_mean_pct": -8.31
+      },
+      "adt_surge_insurer": {
+        "label": "ADT20/60≥1.15 → 保险",
+        "n_events": 16,
+        "abs_20d_win_pct": 25.0,
+        "abs_20d_mean_pct": -2.3,
+        "ex_20d_win_pct": 31.2,
+        "ex_20d_mean_pct": -2.99,
+        "mdd_20d_mean_pct": -5.28,
+        "abs_60d_win_pct": 50.0,
+        "abs_60d_mean_pct": -2.01,
+        "ex_60d_win_pct": 43.8,
+        "ex_60d_mean_pct": -3.14,
+        "mdd_60d_mean_pct": -10.53
+      }
+    },
+    "ma20_guardrail": {
+      "all_lowpb_above_ma20": {
+        "n_events": 278,
+        "abs_20d_win_pct": 55.4,
+        "abs_20d_mean_pct": 1.78,
+        "ex_20d_win_pct": 62.2,
+        "ex_20d_mean_pct": 2.13,
+        "mdd_20d_mean_pct": -4.22,
+        "abs_60d_win_pct": 60.2,
+        "abs_60d_mean_pct": 5.38,
+        "ex_60d_win_pct": 69.9,
+        "ex_60d_mean_pct": 6.3,
+        "mdd_60d_mean_pct": -7.65
+      },
+      "all_lowpb_below_ma20": {
+        "n_events": 261,
+        "abs_20d_win_pct": 52.9,
+        "abs_20d_mean_pct": 0.95,
+        "ex_20d_win_pct": 57.9,
+        "ex_20d_mean_pct": 1.74,
+        "mdd_20d_mean_pct": -4.23,
+        "abs_60d_win_pct": 57.4,
+        "abs_60d_mean_pct": 4.18,
+        "ex_60d_win_pct": 63.5,
+        "ex_60d_mean_pct": 5.48,
+        "mdd_60d_mean_pct": -7.42
+      },
+      "broker_lowpb_above_ma20": {
+        "n_events": 126,
+        "abs_20d_win_pct": 50.8,
+        "abs_20d_mean_pct": 1.87,
+        "ex_20d_win_pct": 58.7,
+        "ex_20d_mean_pct": 1.63,
+        "mdd_20d_mean_pct": -3.69,
+        "abs_60d_win_pct": 51.2,
+        "abs_60d_mean_pct": 5.44,
+        "ex_60d_win_pct": 67.5,
+        "ex_60d_mean_pct": 5.43,
+        "mdd_60d_mean_pct": -6.91
+      },
+      "broker_lowpb_below_ma20": {
+        "n_events": 118,
+        "abs_20d_win_pct": 52.5,
+        "abs_20d_mean_pct": 0.76,
+        "ex_20d_win_pct": 58.5,
+        "ex_20d_mean_pct": 1.09,
+        "mdd_20d_mean_pct": -3.66,
+        "abs_60d_win_pct": 48.2,
+        "abs_60d_mean_pct": 3.34,
+        "ex_60d_win_pct": 54.5,
+        "ex_60d_mean_pct": 3.54,
+        "mdd_60d_mean_pct": -6.52
+      },
+      "insurer_lowpb_above_ma20": {
+        "n_events": 152,
+        "abs_20d_win_pct": 59.2,
+        "abs_20d_mean_pct": 1.71,
+        "ex_20d_win_pct": 65.1,
+        "ex_20d_mean_pct": 2.55,
+        "mdd_20d_mean_pct": -4.66,
+        "abs_60d_win_pct": 67.8,
+        "abs_60d_mean_pct": 5.34,
+        "ex_60d_win_pct": 71.9,
+        "ex_60d_mean_pct": 7.04,
+        "mdd_60d_mean_pct": -8.27
+      },
+      "insurer_lowpb_below_ma20": {
+        "n_events": 143,
+        "abs_20d_win_pct": 53.1,
+        "abs_20d_mean_pct": 1.1,
+        "ex_20d_win_pct": 57.3,
+        "ex_20d_mean_pct": 2.27,
+        "mdd_20d_mean_pct": -4.71,
+        "abs_60d_win_pct": 65.0,
+        "abs_60d_mean_pct": 4.87,
+        "ex_60d_win_pct": 70.8,
+        "ex_60d_mean_pct": 7.07,
+        "mdd_60d_mean_pct": -8.16
+      }
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "run_timestamp": "2026-12-20 21:30:54",
+  "mode": "LIVE",
+  "constants": {
+    "g_per_oz": 31.1035,
+    "usdcny": 6.703,
+    "usdcny_source": "Wind MCP (USDCNY.IB)",
+    "hkdcny": 0.8556,
+    "hkdcny_source": "Wind MCP (HKDCNY.IB)"
+  },
+  "left_four_anchors": {
+    "anchors": [
+      {
+        "anchor": "美国10年期通胀保值债券实际利率（10Y TIPS）",
+        "latest_date": "2026-12-11",
+        "latest_val": "2.79%",
+        "chg_20d": "-0.07pct",
+        "ma20": "2.85%",
+        "signal": "共振(看多)",
+        "bullish_bool": true,
+        "missing": false,
+        "source": "MarketDataVault Wind EDB (G0005428)"
+      },
+      {
+        "anchor": "美元指数（DXY）",
+        "latest_date": "2026-12-18",
+        "latest_val": "106.29",
+        "chg_20d": "+2.30%",
+        "ma20": "104.97",
+        "signal": "未共振(压制)",
+        "bullish_bool": false,
+        "missing": false,
+        "source": "Yahoo Finance (DXY)"
+      },
+      {
+        "anchor": "SPDR 黄金交易型开放式指数基金（GLD）",
+        "latest_date": "2026-12-18",
+        "latest_val": "$333.99",
+        "chg_20d": "-0.36%",
+        "ma20": "$336.82",
+        "signal": "未共振(压制)",
+        "bullish_bool": false,
+        "missing": false,
+        "source": "Yahoo Finance (GLD)"
+      },
+      {
+        "anchor": "金矿股相对黄金ETF比值（GDX/GLD）",
+        "latest_date": "2026-12-18",
+        "latest_val": "0.2308",
+        "chg_20d": "+7.42%",
+        "ma20": "0.2304",
+        "signal": "共振(看多)",
+        "bullish_bool": true,
+        "missing": false,
+        "source": "Yahoo Finance (GDX / GLD)"
+      }
+    ],
+    "bullish_count": 2,
+    "missing_count": 0,
+    "valid_count": 4,
+    "verdict": "未达成共振（2/4 < 3/4，有效观测 4/4；维持防御/观察）"
+  },
+  "gvz": {
+    "date": "2026-12-18",
+    "val": 27.12,
+    "source": "Yahoo Finance (^GVZ)"
+  },
+  "tech_card": {
+    "601899.SH": {
+      "name": "紫金矿业",
+      "h_code": "02899.HK",
+      "tier": "T1 压舱石底仓(默认1席)",
+      "ccy": "¥",
+      "date": "2026-12-18",
+      "close": 25.04,
+      "ma20": 24.51,
+      "ma60": 27.18,
+      "low20": 22.62,
+      "ma20_dev_pct": 2.16,
+      "break_15_px": 24.14,
+      "break_25_px": 23.9,
+      "overheat_12_px": 27.45,
+      "tp_15_px": 28.19,
+      "zone": "🟢 站稳MA20甜蜜带 (0%~+12%)",
+      "status": "OK"
+    },
+    "600489.SH": {
+      "name": "中金黄金",
+      "h_code": null,
+      "tier": "T1 候选池(衰退切换)",
+      "ccy": "¥",
+      "date": "2026-12-18",
+      "close": 19.44,
+      "ma20": 18.26,
+      "ma60": 19.96,
+      "low20": 16.34,
+      "ma20_dev_pct": 6.47,
+      "break_15_px": 17.98,
+      "break_25_px": 17.8,
+      "overheat_12_px": 20.45,
+      "tp_15_px": 21.0,
+      "zone": "🟢 站稳MA20甜蜜带 (0%~+12%)",
+      "status": "OK"
+    },
+    "600988.SH": {
+      "name": "赤峰黄金",
+      "h_code": "06693.HK",
+      "tier": "T2 核心阿尔法观察",
+      "ccy": "¥",
+      "date": "2026-12-18",
+      "close": 39.11,
+      "ma20": 37.83,
+      "ma60": 37.86,
+      "low20": 32.44,
+      "ma20_dev_pct": 3.38,
+      "break_15_px": 37.26,
+      "break_25_px": 36.89,
+      "overheat_12_px": 42.37,
+      "tp_15_px": 43.51,
+      "zone": "🟢 站稳MA20甜蜜带 (0%~+12%)",
+      "status": "OK"
+    },
+    "000975.SZ": {
+      "name": "山金国际",
+      "h_code": null,
+      "tier": "T2 低负债成长(防追高)",
+      "ccy": "¥",
+      "date": "2026-12-18",
+      "close": 26.32,
+      "ma20": 24.22,
+      "ma60": 23.46,
+      "low20": 20.74,
+      "ma20_dev_pct": 8.68,
+      "break_15_px": 23.86,
+      "break_25_px": 23.61,
+      "overheat_12_px": 27.13,
+      "tp_15_px": 27.85,
+      "zone": "🟢 站稳MA20甜蜜带 (0%~+12%)",
+      "status": "OK"
+    },
+    "600547.SH": {
+      "name": "山东黄金",
+      "h_code": "01787.HK",
+      "tier": "T3 高弹性右侧期权",
+      "ccy": "¥",
+      "date": "2026-12-18",
+      "close": 25.05,
+      "ma20": 24.34,
+      "ma60": 25.58,
+      "low20": 22.22,
+      "ma20_dev_pct": 2.93,
+      "break_15_px": 23.97,
+      "break_25_px": 23.73,
+      "overheat_12_px": 27.26,
+      "tp_15_px": 27.99,
+      "zone": "🟢 站稳MA20甜蜜带 (0%~+12%)",
+      "status": "OK"
+    },
+    "01787.HK": {
+      "name": "山东黄金 H",
+      "tier": "T3 右侧执行锚",
+      "ccy": "HK$",
+      "date": "2026-12-18",
+      "close": 16.95,
+      "ma20": 16.54,
+      "ma20_dev_pct": 2.46,
+      "break_15_px": 16.29,
+      "break_25_px": 16.13,
+      "overheat_12_px": 18.53,
+      "tp_15_px": 19.02,
+      "zone": "🟢 站稳MA20甜蜜带 (0%~+12%)",
+      "status": "OK"
+    },
+    "01818.HK": {
+      "name": "招金矿业 H",
+      "tier": "T4 暂规避",
+      "ccy": "HK$",
+      "date": "2026-12-18",
+      "close": 15.9,
+      "ma20": 15.92,
+      "ma20_dev_pct": -0.14,
+      "break_15_px": 15.68,
+      "break_25_px": 15.52,
+      "overheat_12_px": 17.83,
+      "tp_15_px": 18.31,
+      "zone": "🟡 防抖缓冲观察 (-1.5%~0%)",
+      "status": "OK"
+    }
+  },
+  "lucky_correlation": {
+    "lucky_active_count": 18,
+    "lucky_active_list": [
+      "600301.SH(华锡有色)",
+      "000776.SZ(广发证券)",
+      "002025.SZ(航天电器)",
+      "588200.SH(科创芯片ETF)",
+      "603259.SH(药明康德)",
+      "600276.SH(恒瑞医药)",
+      "002270.SZ(华明装备)",
+      "688122.SH(西部超导)",
+      "600009.SH(上海机场)",
+      "688303.SH(大全能源)",
+      "603369.SH(今世缘)",
+      "603806.SH(福斯特)",
+      "600577.SH(精达股份)",
+      "603011.SH(合锻智能)",
+      "300661.SZ(圣邦股份)",
+      "688192.SH(迪哲医药-U)",
+      "600900.SH(长江电力)",
+      "159981.SZ(能源化工ETF)"
+    ],
+    "vs_lucky": {
+      "601899.SH(紫金矿业)": {
+        "over_065_count": 0,
+        "over_065_list": [],
+        "top3": [
+          [
+            "600301.SH(华锡有色)",
+            0.615
+          ],
+          [
+            "603806.SH(福斯特)",
+            0.427
+          ],
+          [
+            "002270.SZ(华明装备)",
+            0.371
+          ]
+        ]
+      },
+      "600489.SH(中金黄金)": {
+        "over_065_count": 0,
+        "over_065_list": [],
+        "top3": [
+          [
+            "600301.SH(华锡有色)",
+            0.623
+          ],
+          [
+            "603806.SH(福斯特)",
+            0.366
+          ],
+          [
+            "002270.SZ(华明装备)",
+            0.343
+          ]
+        ]
+      },
+      "600988.SH(赤峰黄金)": {
+        "over_065_count": 0,
+        "over_065_list": [],
+        "top3": [
+          [
+            "600301.SH(华锡有色)",
+            0.575
+          ],
+          [
+            "603806.SH(福斯特)",
+            0.345
+          ],
+          [
+            "600577.SH(精达股份)",
+            0.317
+          ]
+        ]
+      },
+      "000975.SZ(山金国际)": {
+        "over_065_count": 0,
+        "over_065_list": [],
+        "top3": [
+          [
+            "600301.SH(华锡有色)",
+            0.575
+          ],
+          [
+            "002270.SZ(华明装备)",
+            0.373
+          ],
+          [
+            "600577.SH(精达股份)",
+            0.316
+          ]
+        ]
+      },
+      "600547.SH(山东黄金)": {
+        "over_065_count": 0,
+        "over_065_list": [],
+        "top3": [
+          [
+            "600301.SH(华锡有色)",
+            0.57
+          ],
+          [
+            "002270.SZ(华明装备)",
+            0.344
+          ],
+          [
+            "688122.SH(西部超导)",
+            0.31
+          ]
+        ]
+      }
+    },
+    "pairwise_gold_matrix": [
+      {
+        "name": "紫金矿业(601899.SH)",
+        "紫金矿业": 1.0,
+        "中金黄金": 0.842,
+        "赤峰黄金": 0.783,
+        "山金国际": 0.775,
+        "山东黄金": 0.757
+      },
+      {
+        "name": "中金黄金(600489.SH)",
+        "紫金矿业": 0.842,
+        "中金黄金": 1.0,
+        "赤峰黄金": 0.884,
+        "山金国际": 0.876,
+        "山东黄金": 0.873
+      },
+      {
+        "name": "赤峰黄金(600988.SH)",
+        "紫金矿业": 0.783,
+        "中金黄金": 0.884,
+        "赤峰黄金": 1.0,
+        "山金国际": 0.88,
+        "山东黄金": 0.852
+      },
+      {
+        "name": "山金国际(000975.SZ)",
+        "紫金矿业": 0.775,
+        "中金黄金": 0.876,
+        "赤峰黄金": 0.88,
+        "山金国际": 1.0,
+        "山东黄金": 0.848
+      },
+      {
+        "name": "山东黄金(600547.SH)",
+        "紫金矿业": 0.757,
+        "中金黄金": 0.873,
+        "赤峰黄金": 0.852,
+        "山金国际": 0.848,
+        "山东黄金": 1.0
+      }
+    ],
+    "pairwise_gold_over_065": [
+      {
+        "pair": "紫金矿业 vs 中金黄金",
+        "corr_1y": 0.842
+      },
+      {
+        "pair": "紫金矿业 vs 赤峰黄金",
+        "corr_1y": 0.783
+      },
+      {
+        "pair": "紫金矿业 vs 山金国际",
+        "corr_1y": 0.775
+      },
+      {
+        "pair": "紫金矿业 vs 山东黄金",
+        "corr_1y": 0.757
+      },
+      {
+        "pair": "中金黄金 vs 赤峰黄金",
+        "corr_1y": 0.884
+      },
+      {
+        "pair": "中金黄金 vs 山金国际",
+        "corr_1y": 0.876
+      },
+      {
+        "pair": "中金黄金 vs 山东黄金",
+        "corr_1y": 0.873
+      },
+      {
+        "pair": "赤峰黄金 vs 山金国际",
+        "corr_1y": 0.88
+      },
+      {
+        "pair": "赤峰黄金 vs 山东黄金",
+        "corr_1y": 0.852
+      },
+      {
+        "pair": "山金国际 vs 山东黄金",
+        "corr_1y": 0.848
+      }
+    ]
+  },
+  "ah_and_dividend_snapshot": [
+    {
+      "name": "紫金矿业",
+      "a_code": "601899.SH",
+      "h_code": "02899.HK",
+      "a_close": 25.04,
+      "h_close": 25.04,
+      "reference_fx_hkdcny": 0.8557,
+      "spot_fx_hkdcny": 0.8556,
+      "claimed_premium_pct": 20.3,
+      "calc_premium_ref_fx_pct": 16.86,
+      "calc_premium_spot_fx_pct": 16.88,
+      "fx_diff_pct": 0.02,
+      "diff_vs_claimed_pct": -3.42,
+      "status": "OK"
+    },
+    {
+      "name": "山东黄金",
+      "a_code": "600547.SH",
+      "h_code": "01787.HK",
+      "a_close": 25.05,
+      "h_close": 16.95,
+      "reference_fx_hkdcny": 0.8557,
+      "spot_fx_hkdcny": 0.8556,
+      "claimed_premium_pct": 73.9,
+      "calc_premium_ref_fx_pct": 72.71,
+      "calc_premium_spot_fx_pct": 72.73,
+      "fx_diff_pct": 0.02,
+      "diff_vs_claimed_pct": -1.17,
+      "status": "OK"
+    },
+    {
+      "name": "赤峰黄金",
+      "a_code": "600988.SH",
+      "h_code": "06693.HK",
+      "a_close": 39.11,
+      "h_close": 34.0,
+      "reference_fx_hkdcny": 0.8557,
+      "spot_fx_hkdcny": 0.8556,
+      "claimed_premium_pct": 50.0,
+      "calc_premium_ref_fx_pct": 34.43,
+      "calc_premium_spot_fx_pct": 34.44,
+      "fx_diff_pct": 0.01,
+      "diff_vs_claimed_pct": -15.56,
+      "status": "OK"
+    },
+    {
+      "name": "山金国际",
+      "a_code": "000975.SZ",
+      "h_code": null,
+      "a_close": 26.32,
+      "h_close": null,
+      "reference_fx_hkdcny": 0.8557,
+      "spot_fx_hkdcny": 0.8556,
+      "claimed_premium_pct": null,
+      "calc_premium_ref_fx_pct": null,
+      "calc_premium_spot_fx_pct": null,
+      "fx_diff_pct": null,
+      "diff_vs_claimed_pct": null,
+      "status": "N/A (SINGLE_LISTED)"
+    },
+    {
+      "name": "中金黄金",
+      "a_code": "600489.SH",
+      "h_code": null,
+      "a_close": 19.44,
+      "h_close": null,
+      "reference_fx_hkdcny": 0.8557,
+      "spot_fx_hkdcny": 0.8556,
+      "claimed_premium_pct": null,
+      "calc_premium_ref_fx_pct": null,
+      "calc_premium_spot_fx_pct": null,
+      "fx_diff_pct": null,
+      "diff_vs_claimed_pct": null,
+      "status": "N/A (SINGLE_LISTED)"
+    },
+    {
+      "name": "招金矿业",
+      "a_code": null,
+      "h_code": "01818.HK",
+      "a_close": null,
+      "h_close": 15.9,
+      "reference_fx_hkdcny": 0.8557,
+      "spot_fx_hkdcny": 0.8556,
+      "claimed_premium_pct": null,
+      "calc_premium_ref_fx_pct": null,
+      "calc_premium_spot_fx_pct": null,
+      "fx_diff_pct": null,
+      "diff_vs_claimed_pct": null,
+      "status": "N/A (SINGLE_LISTED)"
+    }
+  ]
+}

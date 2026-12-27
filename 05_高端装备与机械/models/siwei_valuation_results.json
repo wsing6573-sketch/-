@@ -1,0 +1,141 @@
+{
+  "as_of": "2026-12-25",
+  "code": "603508.SH",
+  "name": "思维列控",
+  "price": 21.63,
+  "shares_yi": 3.8127,
+  "mcap_yi": 82.47,
+  "net_cash_yi": 13.74,
+  "net_cash_pct_mcap": 16.65,
+  "goodwill_yi": 13.9148,
+  "dcf": {
+    "bear": {
+      "ev_yi": 66.33,
+      "eq_val_yi": 78.55,
+      "per_share": 20.6,
+      "upside_pct": -4.75,
+      "rev_2031": 16.77,
+      "fcff_2027": 5.28,
+      "fcff_2031": 5.24,
+      "fcff_2036": 5.02
+    },
+    "base": {
+      "ev_yi": 107.2,
+      "eq_val_yi": 119.42,
+      "per_share": 31.32,
+      "upside_pct": 44.81,
+      "rev_2031": 22.15,
+      "fcff_2027": 5.99,
+      "fcff_2031": 7.61,
+      "fcff_2036": 8.5
+    },
+    "bull": {
+      "ev_yi": 142.55,
+      "eq_val_yi": 154.77,
+      "per_share": 40.59,
+      "upside_pct": 87.67,
+      "rev_2031": 26.35,
+      "fcff_2027": 6.3,
+      "fcff_2031": 9.55,
+      "fcff_2036": 11.08
+    },
+    "sensitivity": {
+      "7.5%": {
+        "1.5%": 34.77,
+        "2.0%": 36.53,
+        "2.5%": 38.64
+      },
+      "8.0%": {
+        "1.5%": 32.28,
+        "2.0%": 33.71,
+        "2.5%": 35.4
+      },
+      "8.5%": {
+        "1.5%": 30.15,
+        "2.0%": 31.32,
+        "2.5%": 32.69
+      },
+      "9.0%": {
+        "1.5%": 28.3,
+        "2.0%": 29.28,
+        "2.5%": 30.4
+      },
+      "9.5%": {
+        "1.5%": 26.68,
+        "2.0%": 27.5,
+        "2.5%": 28.44
+      }
+    }
+  },
+  "sotp_2027e": {
+    "bear_eq_yi": 71.22,
+    "bear_ps": 18.68,
+    "base_eq_yi": 96.57,
+    "base_ps": 25.33,
+    "base_upside_pct": 17.1,
+    "bull_eq_yi": 125.97,
+    "bull_ps": 33.04
+  },
+  "deconcept_floor": {
+    "floor_eq_yi": 69.42,
+    "floor_ps": 18.21,
+    "implied_option_yi": 13.05,
+    "implied_option_pct_mcap": 15.82
+  },
+  "t5_2031e": [
+    {
+      "name": "保守终局",
+      "rev_2031": 16.8,
+      "np_2031": 5.8,
+      "exit_pe": 12.0,
+      "avg_np_5y": 5.65,
+      "payout": 0.65,
+      "term_mcap_yi": 69.6,
+      "term_ps": 18.25,
+      "cum_div_5y_ps": 4.82,
+      "total_val_ps": 23.07,
+      "irr_price_pct": -3.34,
+      "irr_total_pct": 1.3,
+      "buy_12_price": 10.36,
+      "buy_15_price": 9.08,
+      "buy_12_total": 13.09,
+      "buy_15_total": 11.47
+    },
+    {
+      "name": "中性终局",
+      "rev_2031": 22.1,
+      "np_2031": 7.95,
+      "exit_pe": 15.0,
+      "avg_np_5y": 6.85,
+      "payout": 0.65,
+      "term_mcap_yi": 119.25,
+      "term_ps": 31.28,
+      "cum_div_5y_ps": 5.84,
+      "total_val_ps": 37.12,
+      "irr_price_pct": 7.65,
+      "irr_total_pct": 11.4,
+      "buy_12_price": 17.75,
+      "buy_15_price": 15.55,
+      "buy_12_total": 21.06,
+      "buy_15_total": 18.45
+    },
+    {
+      "name": "乐观终局",
+      "rev_2031": 26.4,
+      "np_2031": 9.8,
+      "exit_pe": 18.0,
+      "avg_np_5y": 7.9,
+      "payout": 0.65,
+      "term_mcap_yi": 176.4,
+      "term_ps": 46.27,
+      "cum_div_5y_ps": 6.73,
+      "total_val_ps": 53.0,
+      "irr_price_pct": 16.42,
+      "irr_total_pct": 19.63,
+      "buy_12_price": 26.25,
+      "buy_15_price": 23.0,
+      "buy_12_total": 30.07,
+      "buy_15_total": 26.35
+    }
+  ]
+}

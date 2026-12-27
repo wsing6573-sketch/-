@@ -1,0 +1,83 @@
+{
+  "Bear (悲观)": {
+    "scenario": "Bear (悲观)",
+    "pad_dcf": 105.42250980365455,
+    "pad_detail": {
+      "rev_2031e": 26.153564575680004,
+      "rev_2036e": 31.207211712550976,
+      "pv_fcff": 46.403913915704884,
+      "pv_tv": 59.01859588794966,
+      "ev": 105.42250980365455
+    },
+    "slurry_pe_val": 44.800000000000004,
+    "oled_pe_val": 32.0,
+    "krf_rnpv": 7.421156604920459,
+    "arf_rnpv": 2.181348390311224,
+    "advpkg_rnpv": 3.574789191027175,
+    "pr_drag_pv": -4.0,
+    "pr_total": 9.177294186258859,
+    "haofei_attr_np27": 0.9099999999999999,
+    "haofei_70_val": 9.1,
+    "trad_upstream_val": 9.6,
+    "associates_val": 5.5360000000000005,
+    "sum_segments": 215.6358039899134,
+    "net_cash_bridge": -0.33999999999999986,
+    "equity_value": 215.2958039899134,
+    "per_share_diluted": 21.814607486532662,
+    "upside_vs_now_pct": -62.8687532144125
+  },
+  "Base (基准)": {
+    "scenario": "Base (基准)",
+    "pad_dcf": 208.49070516686237,
+    "pad_detail": {
+      "rev_2031e": 33.470072064,
+      "rev_2036e": 43.09690984198588,
+      "pv_fcff": 71.41515453192885,
+      "pv_tv": 137.0755506349335,
+      "ev": 208.49070516686237
+    },
+    "slurry_pe_val": 75.60000000000001,
+    "oled_pe_val": 48.0,
+    "krf_rnpv": 24.289500956632647,
+    "arf_rnpv": 10.942040309748885,
+    "advpkg_rnpv": 12.023157740094543,
+    "pr_drag_pv": -3.0,
+    "pr_total": 44.25469900647607,
+    "haofei_attr_np27": 1.26,
+    "haofei_70_val": 17.64,
+    "trad_upstream_val": 13.0,
+    "associates_val": 6.92,
+    "sum_segments": 413.90540417333847,
+    "net_cash_bridge": -0.33999999999999986,
+    "equity_value": 413.5654041733385,
+    "per_share_diluted": 41.904053840609386,
+    "upside_vs_now_pct": -28.673950909601043
+  },
+  "Bull (乐观)": {
+    "scenario": "Bull (乐观)",
+    "pad_dcf": 317.71184887733216,
+    "pad_detail": {
+      "rev_2031e": 39.69597358079999,
+      "rev_2036e": 54.32483459256931,
+      "pv_fcff": 93.7681527762303,
+      "pv_tv": 223.9436961011019,
+      "ev": 317.71184887733216
+    },
+    "slurry_pe_val": 109.2,
+    "oled_pe_val": 67.2,
+    "krf_rnpv": 51.736730709348315,
+    "arf_rnpv": 32.68378688939131,
+    "advpkg_rnpv": 27.845092548323194,
+    "pr_drag_pv": -2.0,
+    "pr_total": 110.26561014706282,
+    "haofei_attr_np27": 1.54,
+    "haofei_70_val": 27.72,
+    "trad_upstream_val": 16.799999999999997,
+    "associates_val": 8.304,
+    "sum_segments": 657.2014590243949,
+    "net_cash_bridge": -0.33999999999999986,
+    "equity_value": 656.8614590243949,
+    "per_share_diluted": 66.55575555164863,
+    "upside_vs_now_pct": 13.28639242833809
+  }
+}

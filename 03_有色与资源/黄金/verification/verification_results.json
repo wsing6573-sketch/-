@@ -1,0 +1,2557 @@
+{
+  "run_timestamp": "2026-12-20 15:10:52",
+  "constants": {
+    "g_per_oz": 31.1035,
+    "usdcny": 6.703,
+    "usdcny_source": "Wind MCP (USDCNY.IB)",
+    "hkdcny": 0.8556,
+    "hkdcny_source": "Wind MCP (HKDCNY.IB)"
+  },
+  "summary_counts": {
+    "PASS": 13,
+    "WARN": 4,
+    "FAIL": 0,
+    "UNVERIFIABLE": 15
+  },
+  "claims_verification": [
+    {
+      "id": "G01",
+      "metric": "2026年峰值、最大回撤、年内涨跌幅与12月中旬现货价",
+      "claimed": "峰值 $5,594.82/oz；LBMA峰值 $5,405.00/oz；最大回撤 35%–37.4%；YTD(至11/30) -16%；12/15现货 $3,696.49/oz",
+      "actual": "最新 $3628.45/oz；COMEX 2026峰值 $5586.20/oz(2026-01-29)；低点 $3425.20/oz(峰谷回撤-38.68%)",
+      "diff": "现价差 -1.84%",
+      "status": "PASS",
+      "source": "MarketDataVault(Wind EDB) + Yahoo Finance(GC=F)"
+    },
+    {
+      "id": "G02",
+      "metric": "上海金午盘价与USD/CNY即期汇率",
+      "claimed": "午盘 792.56元/克（早盘 798.55元/克）；USD/CNY=6.7030",
+      "actual": "SGE Au99.99 792.82元/克(2026-12-18)；实测USD/CNY=6.7030",
+      "diff": "金价 +0.26元/克；汇率 +0.0000",
+      "status": "PASS",
+      "source": "AKShare (SGE Au99.99) + Wind MCP(USDCNY.IB)"
+    },
+    {
+      "id": "G03",
+      "metric": "联邦基金利率、10年期美债名义与实际收益率（TIPS）、美元指数（DXY）",
+      "claimed": "FFR 4.00%–4.25%（27E点阵图4.625%）；10Y名义 4.94%–5.04%；10Y TIPS ~2.8%；DXY 104.6–105.2（YTD +6.5%）",
+      "actual": "FFR上限 4.25%；10Y名义 4.98%；10Y TIPS 2.79%(2026-12-11)；DXY 106.29(2026-12-18)",
+      "diff": "TIPS -0.01pct；10Y名义 -0.01pct；DXY +1.39",
+      "status": "WARN",
+      "source": "MarketDataVault(Wind EDB G0005428) + Yahoo Finance + AKShare"
+    },
+    {
+      "id": "G04",
+      "metric": "A/H股价、市值、PE/PB及双汇率A/H溢价率",
+      "claimed": "A: ¥25.25；H: HK$24.52；A口径总市值 ¥6,714亿；PE A 13.5x / H 11.2x；PB ~2.8x；A/H溢价 +20.3%（FX=0.8557）",
+      "actual": "A: ¥25.04；H: HK$25.04；A PE(TTM) 9.22x / H PE 8.00x、PB 3.16x；即期汇率(0.8556)A/H溢价 +16.88%",
+      "diff": "A价-0.83%；A PE差-4.28x；A/H溢价差-3.42pct",
+      "status": "WARN",
+      "source": "MarketDataVault(12/18 Wind) + Wind MCP(02899.HK)"
+    },
+    {
+      "id": "G05",
+      "metric": "9M26财务实绩、矿产金产量、克金成本、多金属毛利占比与少数股东损益占比",
+      "claimed": "营收¥2,834.53亿；归母净利¥575.26亿；OCF¥842.76亿；矿产金70.13吨；综合克金成本¥298.53/克；金毛利40.5%/铜37.6%；少数股东占21.7%",
+      "actual": "9M26营收¥2834.53亿(+11.51%)、归母¥575.26亿(Q3单季¥183.56亿)、OCF¥842.76亿、少数股东损益¥159.85亿、负债率49.90%（分产品克金成本待核三季报附注）",
+      "diff": "归母差-0.00亿；OCF差+0.00亿；Q3单季差0.00亿",
+      "status": "PASS",
+      "source": "MarketDataVault(Wind) + Wind MCP",
+      "v2_cost_footnote_status": "Wind MCP定向核查返回2行（已留存rows_preview供复核，单矿AISC仍建议以年报/中报附注为准）"
+    },
+    {
+      "id": "G06",
+      "metric": "股价市值、储量/资源量、9M26产量与全维持成本（AISC）、盈利及净现金",
+      "claimed": "HK$121.40；市值HK$3,258.8亿；储量917吨/资源1,972吨；9M26产41吨；AISC $1,649/oz；净现金$33.58亿；中期DPS HK$1.50",
+      "actual": "H股价 HK$121.60、市值HK$3258.83亿、PE(TTM) 16.41x、H126归母$14.51亿（储量917吨/AISC $1,649/oz需查港交所公告）",
+      "diff": "股价差+0.16%；PE较声称19.0x低-2.59x",
+      "status": "PASS",
+      "source": "Wind MCP(02259.HK)；储量/AISC待查港交所"
+    },
+    {
+      "id": "G07",
+      "metric": "A/H股价、市值、PE/PB及双汇率A/H溢价率",
+      "claimed": "A: ¥25.29；H: HK$16.65–17.35；A口径市值¥1,131亿；A/H溢价 +70.3%至+77.5%（FX=0.8557）",
+      "actual": "A: ¥25.05；H: HK$16.95；A PE 28.24x / H PE 16.92x、PB 3.49x；即期A/H溢价 +72.73%",
+      "diff": "A价 -0.95%；溢价 -1.17pct",
+      "status": "PASS",
+      "source": "MarketDataVault(12/18 Wind) + Wind MCP(01787.HK)"
+    },
+    {
+      "id": "G08",
+      "metric": "权益储量/资源量、2026产量指引下调、9M26/Q3盈利、现金流、负债率与权益漏损",
+      "claimed": "权益储量776吨/资源2,054吨；26E产量下调至36–38吨；9M26归母¥31.81亿、Q3亏¥3.63亿；负债率62.58%；少数股东占48.9%",
+      "actual": "9M26归母¥31.81亿(Q3单季¥-3.63亿)、OCF¥93.26亿、CapEx¥90.96亿、少数股东损益¥30.50亿、负债率62.58%（储量776吨与产量下调待查公告）",
+      "diff": "归母差-0.00亿；Q3差0.00亿；负债率差+0.00pct",
+      "status": "PASS",
+      "source": "MarketDataVault(Wind) + Wind MCP",
+      "v2_cost_footnote_status": "Wind MCP定向核查返回1行（已留存rows_preview供复核，单矿AISC仍建议以年报/中报附注为准）"
+    },
+    {
+      "id": "G09",
+      "metric": "股价回撤剪刀差、H126业绩、短期偿债压力、海域金矿储量与延期及成本分位",
+      "claimed": "HK$15.90（高点HK$42.36回撤62.5%）；H126归母¥15.78亿、无中息；短债¥101.1亿 vs 现金¥46.1亿；海域562吨延至2028年8月",
+      "actual": "H股价 HK$15.90（最高HK$42.36，回撤-62.46%）；H126营收¥90.22亿、归母¥15.78亿、现金¥63.11亿 vs 短债¥129.86亿（海域延至2028/08待查展期公告）",
+      "diff": "股价差+0.00%；回撤差+0.04pct；H126归母差0.00亿",
+      "status": "PASS",
+      "source": "Wind MCP(01818.HK 行情与中报)"
+    },
+    {
+      "id": "G10",
+      "metric": "A/H股价与溢价、紫金入主对价与净现金、9M26/Q3业绩及全维持成本（AISC）",
+      "claimed": "A: ¥41.30；H: HK$32.18；A/H溢价+50.0%；紫金¥182.58亿持股25.85%；9M26归母¥22.85亿（Q3 -41.84%）；9M26 AISC $2,243.34/oz",
+      "actual": "A: ¥39.11；H: HK$34.00；即期A/H溢价 +34.44%；9M26归母¥22.85亿（第三方AISC $2,243.34/oz待查年报）",
+      "diff": "A价-5.30%；A/H溢价差-15.56pct（大幅收窄）；归母差+0.00亿",
+      "status": "WARN",
+      "source": "MarketDataVault(12/18 Wind) + Wind MCP(06693.HK)",
+      "v2_cost_footnote_status": "Wind MCP定向核查返回0行（仍缺结构化单矿克金成本/AISC明细，已列入3行人工核实清单）"
+    },
+    {
+      "id": "G11",
+      "metric": "股价市值、9M26业绩、毛利率、负债率及2027增量项目CapEx",
+      "claimed": "A: ¥20.98–25.63；市值~¥660亿；9M26营收¥136.25亿、归母¥32.01亿；毛利率42.11%；负债率26.86%；Osino CapEx $2.72亿",
+      "actual": "A: ¥26.32（PE 18.93x，已高于初稿上限¥25.63）；9M26营收¥136.25亿、归母¥32.01亿、毛利率42.11%、负债率26.86%",
+      "diff": "归母差+0.00亿；毛利率差-0.00pct；负债率差+0.00pct",
+      "status": "PASS",
+      "source": "MarketDataVault(12/18 Wind) + Wind MCP"
+    },
+    {
+      "id": "G12",
+      "metric": "股价市值、PE/PB、9M26/Q3业绩、矿产金产量与历史分红率",
+      "claimed": "A: ¥19.44；市值¥939–950亿；PE 13.5x；9M26营收¥665.92亿、归母¥56.89亿（Q3环比-32.59%）；26计划自产18.72吨；分红率45%–60%+",
+      "actual": "A: ¥19.44；PE(TTM) 12.98x、PB 2.66x；9M26营收¥665.92亿(+23.37%)、归母¥56.89亿(Q3单季¥13.32亿)",
+      "diff": "A价 +0.00%；归母差+0.00亿；PE差-0.52x",
+      "status": "PASS",
+      "source": "MarketDataVault(12/18 Wind) + Wind MCP"
+    },
+    {
+      "id": "G13",
+      "metric": "当前A/H股价隐含2027E金价（Implied Gold Price）",
+      "claimed": "紫金A $3,121/H $3,108；山东A $4,058/H $3,798；招金H $3,892；赤峰A $4,899/H $4,648",
+      "actual": "紫金矿业(A:$3063/H:$3177)；山东黄金(A:$4536/H:$4074)；招金矿业(A:—/H:$3959)；赤峰黄金(A:$4731/H:$4550)；山金国际(A:$4267/H:—)；中金黄金(A:$3710/H:—)",
+      "diff": "实时汇率/市值下最大隐含金价差约 $478/oz（已补齐山金/中金）",
+      "status": "WARN",
+      "source": "Python独立复算(USD/CNY=6.7030, 31.1035 g/oz)"
+    },
+    {
+      "id": "G14",
+      "metric": "金价+$100/oz及+10%净利润弹性、2027E FCF盈亏平衡金价",
+      "claimed": "弹性：紫金0.75x/山东2.95x/招金2.82x/赤峰2.37x；FCF平衡：紫金~$1,740/山东$3,111/招金$3,275/赤峰$2,630",
+      "actual": "紫金矿业(+10%净利+7.5%/系数0.75x/FCF平衡$1738)；山东黄金(+10%净利+30.3%/系数3.03x/FCF平衡$3254)；招金矿业(+10%净利+29.9%/系数2.99x/FCF平衡$3543)；赤峰黄金(+10%净利+23.5%/系数2.35x/FCF平衡$2658)；山金国际(+10%净利+15.3%/系数1.54x/FCF平衡$2145)；中金黄金(+10%净利+15.1%/系数1.51x/FCF平衡$1797)",
+      "diff": "模型算术已独立验证，详见下节6标的对比表",
+      "status": "PASS",
+      "source": "Python独立复算(USD/CNY=6.7030, 31.1035 g/oz)"
+    },
+    {
+      "id": "G15",
+      "metric": "全球金矿平均全维持成本（AISC）",
+      "claimed": "2026Q2 $1,930/oz（环比+8%、同比+22%，折415.93元/克）；2026Q1 $1,785/oz",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "需查 WGC & Metals Focus Gold Mine Cost Service 原文（本地/公开接口无结构化AISC序列）"
+    },
+    {
+      "id": "G16",
+      "metric": "金价vs矿企股票剪刀差、港股通20%股息税后净股息率对比、左侧四锚近20日共振状态",
+      "claimed": "需以实盘日线与Wind分红数据验真（缺失项标UNVERIFIABLE）",
+      "actual": "已完成6标的剪刀差、双汇率A/H溢价与20%股息税测算；左侧四锚：未达成共振（2/4 < 3/4，有效观测 4/4；维持防御/观察）",
+      "diff": "详见专项附表（初稿缺失该三项量化表，本次已补齐）",
+      "status": "PASS",
+      "source": "MarketDataVault + Wind MCP + Yahoo Finance + AKShare"
+    },
+    {
+      "id": "G17",
+      "metric": "全球央行净购金量",
+      "claimed": "2025A 863.3吨；9M26 675吨（+6%）；Q3 321吨（+42%）；10月 40吨",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "WGC《Gold Demand Trends Q3 2026》、Wind全球央行黄金需求指标"
+    },
+    {
+      "id": "G18",
+      "metric": "中国官方黄金储备规模、连增月数及占外储比例",
+      "claimed": "7,894万盎司（~2,455吨）；连增25个月；11月+64万盎司；占外储约8%",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "Wind（中国官方黄金储备月度数据）、国家外汇管理局官网"
+    },
+    {
+      "id": "G19",
+      "metric": "黄金ETF资金净流入、持仓吨数与管理资产规模（AUM）",
+      "claimed": "YTD净流入~$400亿；Q3+211吨至4,256吨；11月-21吨至4,254吨（AUM $5,020亿）",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "WGC黄金ETF月报、Wind全球黄金ETF持仓数据"
+    },
+    {
+      "id": "G20",
+      "metric": "2027年金价目标预测区间",
+      "claimed": "WGC $3,470–$3,835；高盛 $4,650；瑞银 $5,000；大摩 $5,250；摩根大通私行 $4,600；汇丰 $4,825",
+      "actual": "卖方机构预测汇总（FORECAST_ASSUMPTION，非客观已发生事实）",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "需核对 WGC/高盛/瑞银/大摩/摩根大通/汇丰原研报"
+    },
+    {
+      "id": "G21",
+      "metric": "2026年分季度均价与年化已实现波动率",
+      "claimed": "9M26均价$4,540（Q1 $4,873 / Q2 $4,506 / Q3 $4,262）；年化波动率29%",
+      "actual": "COMEX期货 9M26均价 $4565.5/oz（Q1 $4876.8 / Q2 $4532.46 / Q3 $4300.8）；2026年化波动率 29.45%",
+      "diff": "9M26均价差 +25.50 USD/oz",
+      "status": "PASS",
+      "source": "Yahoo Finance (GC=F 自算；口径为COMEX期货，非LBMA定盘)"
+    },
+    {
+      "id": "G22",
+      "metric": "历史与规划矿产金产量、分红总额与标普现金流预测",
+      "claimed": "2025A 89.5吨；2026计划105吨；2028规划130–140吨；2026分红>¥200亿",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "紫金矿业2025年报、2026分红公告及Wind分红统计"
+    },
+    {
+      "id": "G23",
+      "metric": "分拆IPO募资规模、母公司持股比例及Allied Gold并购终止状态",
+      "claimed": "2025/9/30上市募资HK$250亿（紫金持股~85%）；Allied Gold 55亿加元收购于2026/7/29终止",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "港交所上市公告及2026年7月终止收购公告、Wind公司行动"
+    },
+    {
+      "id": "G24",
+      "metric": "永续债利息、西岭尾款及金融资产/套保公允价值损失",
+      "claimed": "9M26永续债息¥3.72亿；西岭尾款¥36.26亿；9M26东海证券公允价值损失¥7.05亿",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "山东黄金2025年报与2026三季报财务附注、Wind公告检索"
+    },
+    {
+      "id": "G25",
+      "metric": "加纳权利金税率新政及Namdini设计产能",
+      "claimed": "加纳权利金上调至5%–12%阶梯税率；Namdini设计年产~10.9吨（35万盎司）",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "赤峰黄金/山东黄金/紫金矿业2026公告及中报、行业公开政策资料"
+    },
+    {
+      "id": "G26",
+      "metric": "历史产量与2026计划、资产负债率、CapEx及副产品铜目标",
+      "claimed": "2025A 14.51吨；2026计划14.7吨；H1负债率29.62%、CapEx ¥14.1亿；塞班铜1.1万吨",
+      "actual": "9M26负债率 28.95%、9M26 CapEx ¥23.78亿（2025A产量14.51吨与H1口径需查年报/中报）",
+      "diff": "负债率对比H1(29.62%)变化 -0.67pct",
+      "status": "PASS",
+      "source": "Wind MCP + MarketDataVault(Wind)；产量待查年报"
+    },
+    {
+      "id": "G27",
+      "metric": "2025股东回报总额、赴港二次递表及Osino项目进度",
+      "claimed": "2025分红+回购¥14.3亿；二次递表港交所；Osino 2027年投产",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "山金国际2025年报/分红回购公告、港交所聆讯资料及Wind公告"
+    },
+    {
+      "id": "G28",
+      "metric": "纱岭金矿品位与设计产能、前十大股东变动与高管人事变动",
+      "claimed": "纱岭品位2.77g/t、年产~10吨；中国诚通持股0.77%；2026/11/18董事长辞任",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "中金黄金2026三季报前十大股东、高管变动公告及Wind公告"
+    },
+    {
+      "id": "G29",
+      "metric": "2026年金价波动因子解释度",
+      "claimed": "动量26% / 风险16% / 美元15% / 增长9% / 利率4%",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "WGC《Gold Outlook 2027》原文"
+    },
+    {
+      "id": "G30",
+      "metric": "Managed Money净多头仓位比例",
+      "claimed": "28%净多头仓位",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "Wind CFTC黄金持仓数据、CFTC官网COT报告"
+    },
+    {
+      "id": "G31",
+      "metric": "保险业总资产规模及前8月中国黄金进口量",
+      "claimed": "2026Q3险资总资产44.6万亿元；前8月进口1,141吨（$1,588亿）",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "国家金融监督管理总局统计数据、海关总署/Wind黄金进口数据"
+    },
+    {
+      "id": "G32",
+      "metric": "AISC细分项（现金运营成本、总现金成本、管理费、特许权使用费占比）",
+      "claimed": "现金运营$1,215/oz；总现金$1,406/oz；管理费$82/oz；权利金占比Q1 11.6%/Q2 9.6%",
+      "actual": "UNVERIFIABLE",
+      "diff": "—",
+      "status": "UNVERIFIABLE",
+      "source": "WGC & Metals Focus Gold Mine Cost Service（若无结构化接口标UNVERIFIABLE）"
+    }
+  ],
+  "g13_g14_recomputation": {
+    "usdcny_used": 6.703,
+    "hkdcny_used": 0.8556,
+    "g_per_oz": 31.1035,
+    "base_gold_usd_oz": 3750.0,
+    "base_gold_rmb_g": 808.15,
+    "rows": [
+      {
+        "name": "紫金矿业",
+        "a_code": "601899.SH",
+        "h_code": "02899.HK",
+        "a_mv_yi": 6655.13,
+        "a_mv_src": "MarketDataVault(2026-12-18收盘价 × 公告总股本)",
+        "h_px_hkd": 25.04,
+        "h_px_src": "Wind MCP",
+        "h_mv_rmb_yi": 5694.13,
+        "scenarios_np_yi": {
+          "2500": 481.8,
+          "3000": 546.5,
+          "3500": 611.2,
+          "3750": 643.5,
+          "4500": 740.6,
+          "5000": 805.3
+        },
+        "base_3750_np_yi": 634.8,
+        "wind_consensus_2027_np_yi": 902.7,
+        "delta_np_per_100usd_yi": 12.94,
+        "elasticity_coeff": 0.76,
+        "np_sensitivity_plus_10pct_gold_pct": 7.65,
+        "fcf_be_usd_oz": 1805.0,
+        "fcf_be_rmb_g": 388.99,
+        "fcf_be_stress_usd_oz": null,
+        "fcf_be_stress_rmb_g": null,
+        "fcf_scope": "黄金板块独立(CapEx 100亿/D&A 70亿；集团年化D&A 165.8亿)",
+        "target_pe_a": 12.0,
+        "target_pe_h": 10.0,
+        "implied_gold_a_usd_oz": 3130.0,
+        "implied_gold_a_rmb_g": 674.53,
+        "implied_gold_h_usd_oz": 3245.0,
+        "implied_gold_h_rmb_g": 699.32,
+        "draft_claimed": {
+          "np_3750": 640.0,
+          "d100": 12.8,
+          "elast": 0.75,
+          "fcf_be": 1740.0,
+          "imp_a": 3121.0,
+          "imp_h": 3108.0
+        },
+        "draft_math_check_at_6703": {
+          "recalc_np_3750_at_6703": 643.5,
+          "claimed_np_3750": 640.0,
+          "recalc_d100_at_6703": 12.94,
+          "claimed_d100": 12.8,
+          "recalc_elast_at_6703": 0.75,
+          "claimed_elast": 0.75,
+          "recalc_fcf_be_at_6703": 1738.0,
+          "claimed_fcf_be": 1740.0
+        },
+        "param_note": "v2.5 PDF公告实测校准：26Q3官方:9M26矿产金70t(+8%),金锭成本¥356.96/g,金精矿¥207.60/g,Q3加权¥313.03/g;26H1年化D&A¥165.8亿",
+        "v24_pre_pdf_snapshot": {
+          "fcf_be_usd_oz": 1738.0,
+          "implied_gold_a_usd_oz": 3063.0,
+          "implied_gold_h_usd_oz": 3177.0,
+          "base_3750_np_yi": 643.5,
+          "np_sensitivity_plus_10pct_gold_pct": 7.54
+        }
+      },
+      {
+        "name": "山东黄金",
+        "a_code": "600547.SH",
+        "h_code": "01787.HK",
+        "a_mv_yi": 1120.49,
+        "a_mv_src": "MarketDataVault(2026-12-18收盘价 × 公告总股本)",
+        "h_px_hkd": 16.95,
+        "h_px_src": "Wind MCP",
+        "h_mv_rmb_yi": 648.69,
+        "scenarios_np_yi": {
+          "2500": -0.4,
+          "3000": 16.9,
+          "3500": 34.2,
+          "3750": 42.8,
+          "4500": 68.8,
+          "5000": 86.1
+        },
+        "base_3750_np_yi": 40.8,
+        "wind_consensus_2027_np_yi": null,
+        "delta_np_per_100usd_yi": 3.31,
+        "elasticity_coeff": 3.05,
+        "np_sensitivity_plus_10pct_gold_pct": 30.47,
+        "fcf_be_usd_oz": 3231.0,
+        "fcf_be_rmb_g": 696.3,
+        "fcf_be_stress_usd_oz": null,
+        "fcf_be_stress_rmb_g": null,
+        "fcf_scope": "合并口径(9M26年化CapEx 121.3亿 / 26H1年化D&A 65.4亿)",
+        "target_pe_a": 16.0,
+        "target_pe_h": 12.0,
+        "implied_gold_a_usd_oz": 4634.0,
+        "implied_gold_a_rmb_g": 998.66,
+        "implied_gold_h_usd_oz": 4152.0,
+        "implied_gold_h_rmb_g": 894.78,
+        "draft_claimed": {
+          "np_3750": 52.0,
+          "d100": 4.1,
+          "elast": 2.95,
+          "fcf_be": 3111.0,
+          "imp_a": 4058.0,
+          "imp_h": 3798.0
+        },
+        "draft_math_check_at_6703": {
+          "recalc_np_3750_at_6703": 42.8,
+          "claimed_np_3750": 52.0,
+          "recalc_d100_at_6703": 3.46,
+          "claimed_d100": 4.1,
+          "recalc_elast_at_6703": 3.03,
+          "claimed_elast": 2.95,
+          "recalc_fcf_be_at_6703": 3254.0,
+          "claimed_fcf_be": 3111.0
+        },
+        "param_note": "v2.5 PDF公告实测校准：26Q3官方:9M26自产金26.21t(-30.63%),永续债息¥3.72亿,东海证券损¥7.05亿;26H1官方年化D&A¥65.4亿",
+        "v24_pre_pdf_snapshot": {
+          "fcf_be_usd_oz": 3254.0,
+          "implied_gold_a_usd_oz": 4536.0,
+          "implied_gold_h_usd_oz": 4074.0,
+          "base_3750_np_yi": 42.8,
+          "np_sensitivity_plus_10pct_gold_pct": 30.31
+        }
+      },
+      {
+        "name": "招金矿业",
+        "a_code": null,
+        "h_code": "01818.HK",
+        "a_mv_yi": null,
+        "a_mv_src": "N/A",
+        "h_px_hkd": 15.9,
+        "h_px_src": "Wind MCP",
+        "h_mv_rmb_yi": 502.81,
+        "scenarios_np_yi": {
+          "2500": 0.1,
+          "3000": 11.6,
+          "3500": 23.0,
+          "3750": 28.7,
+          "4500": 45.9,
+          "5000": 57.4
+        },
+        "base_3750_np_yi": 28.7,
+        "wind_consensus_2027_np_yi": null,
+        "delta_np_per_100usd_yi": 2.29,
+        "elasticity_coeff": 2.99,
+        "np_sensitivity_plus_10pct_gold_pct": 29.86,
+        "fcf_be_usd_oz": 3543.0,
+        "fcf_be_rmb_g": 763.54,
+        "fcf_be_stress_usd_oz": null,
+        "fcf_be_stress_rmb_g": null,
+        "fcf_scope": "合并口径(CapEx 48亿/D&A 16亿)",
+        "target_pe_a": null,
+        "target_pe_h": 15.0,
+        "implied_gold_a_usd_oz": null,
+        "implied_gold_a_rmb_g": null,
+        "implied_gold_h_usd_oz": 3959.0,
+        "implied_gold_h_rmb_g": 853.19,
+        "draft_claimed": {
+          "np_3750": 30.0,
+          "d100": 2.3,
+          "elast": 2.82,
+          "fcf_be": 3275.0,
+          "imp_a": null,
+          "imp_h": 3892.0
+        },
+        "draft_math_check_at_6703": {
+          "recalc_np_3750_at_6703": 28.7,
+          "claimed_np_3750": 30.0,
+          "recalc_d100_at_6703": 2.29,
+          "claimed_d100": 2.3,
+          "recalc_elast_at_6703": 2.99,
+          "claimed_elast": 2.82,
+          "recalc_fcf_be_at_6703": 3543.0,
+          "claimed_fcf_be": 3275.0
+        },
+        "param_note": "沿用初稿第4章假设：27E自产金20.5吨（海域延至2028）、固定税前成本495元/克、少数股东25%"
+      },
+      {
+        "name": "赤峰黄金",
+        "a_code": "600988.SH",
+        "h_code": "06693.HK",
+        "a_mv_yi": 793.93,
+        "a_mv_src": "MarketDataVault(2026-12-18收盘价 × 公告总股本)",
+        "h_px_hkd": 34.0,
+        "h_px_src": "Wind MCP",
+        "h_mv_rmb_yi": 590.54,
+        "scenarios_np_yi": {
+          "2500": 7.1,
+          "3000": 17.3,
+          "3500": 27.6,
+          "3750": 32.8,
+          "4500": 48.2,
+          "5000": 58.5
+        },
+        "base_3750_np_yi": 25.1,
+        "wind_consensus_2027_np_yi": null,
+        "delta_np_per_100usd_yi": 1.68,
+        "elasticity_coeff": 2.51,
+        "np_sensitivity_plus_10pct_gold_pct": 25.14,
+        "fcf_be_usd_oz": 3348.0,
+        "fcf_be_rmb_g": 721.52,
+        "fcf_be_stress_usd_oz": null,
+        "fcf_be_stress_rmb_g": null,
+        "fcf_scope": "合并口径(9M26年化CapEx 31.7亿 / 26H1年化D&A 10.4亿)",
+        "target_pe_a": 15.0,
+        "target_pe_h": 12.0,
+        "implied_gold_a_usd_oz": 5405.0,
+        "implied_gold_a_rmb_g": 1164.81,
+        "implied_gold_h_usd_oz": 5184.0,
+        "implied_gold_h_rmb_g": 1117.18,
+        "draft_claimed": {
+          "np_3750": 32.0,
+          "d100": 2.0,
+          "elast": 2.37,
+          "fcf_be": 2630.0,
+          "imp_a": 4899.0,
+          "imp_h": 4648.0
+        },
+        "draft_math_check_at_6703": {
+          "recalc_np_3750_at_6703": 32.8,
+          "claimed_np_3750": 32.0,
+          "recalc_d100_at_6703": 2.06,
+          "claimed_d100": 2.0,
+          "recalc_elast_at_6703": 2.35,
+          "claimed_elast": 2.37,
+          "recalc_fcf_be_at_6703": 2658.0,
+          "claimed_fcf_be": 2630.0
+        },
+        "param_note": "v2.5 PDF公告实测校准：26Q3官方:9M26自产金8.91t(-16.78%),全年目标下调12.5-13t;AISC ¥494.31/g(+38.71%),瓦萨$2788.69/oz;年化D&A¥10.4亿",
+        "v24_pre_pdf_snapshot": {
+          "fcf_be_usd_oz": 2658.0,
+          "implied_gold_a_usd_oz": 4731.0,
+          "implied_gold_h_usd_oz": 4550.0,
+          "base_3750_np_yi": 32.8,
+          "np_sensitivity_plus_10pct_gold_pct": 23.53
+        }
+      },
+      {
+        "name": "山金国际",
+        "a_code": "000975.SZ",
+        "h_code": null,
+        "a_mv_yi": 730.91,
+        "a_mv_src": "MarketDataVault(2026-12-18收盘价 × 公告总股本)",
+        "h_px_hkd": null,
+        "h_px_src": "N/A",
+        "h_mv_rmb_yi": null,
+        "scenarios_np_yi": {
+          "2500": 19.6,
+          "3000": 27.9,
+          "3500": 36.1,
+          "3750": 40.2,
+          "4500": 52.6,
+          "5000": 60.8
+        },
+        "base_3750_np_yi": 36.5,
+        "wind_consensus_2027_np_yi": null,
+        "delta_np_per_100usd_yi": 1.22,
+        "elasticity_coeff": 1.25,
+        "np_sensitivity_plus_10pct_gold_pct": 12.5,
+        "fcf_be_usd_oz": 2072.0,
+        "fcf_be_rmb_g": 446.53,
+        "fcf_be_stress_usd_oz": null,
+        "fcf_be_stress_rmb_g": null,
+        "fcf_scope": "合并口径(9M26年化CapEx 23.6亿 / 26H1年化D&A 6.1亿)",
+        "target_pe_a": 15.0,
+        "target_pe_h": null,
+        "implied_gold_a_usd_oz": 4754.0,
+        "implied_gold_a_rmb_g": 1024.52,
+        "implied_gold_h_usd_oz": null,
+        "implied_gold_h_rmb_g": null,
+        "draft_claimed": null,
+        "draft_math_check_at_6703": null,
+        "param_note": "v2.5 PDF公告实测校准：26H1官方:矿产金3.26t(年化6.5t),摊销后营业成本仅¥163.69/g(毛利率83.81%),年化D&A¥6.1亿",
+        "v24_pre_pdf_snapshot": {
+          "fcf_be_usd_oz": 2145.0,
+          "implied_gold_a_usd_oz": 4267.0,
+          "implied_gold_h_usd_oz": null,
+          "base_3750_np_yi": 40.2,
+          "np_sensitivity_plus_10pct_gold_pct": 15.35
+        }
+      },
+      {
+        "name": "中金黄金",
+        "a_code": "600489.SH",
+        "h_code": null,
+        "a_mv_yi": 942.26,
+        "a_mv_src": "MarketDataVault(2026-12-18收盘价 × 公告总股本)",
+        "h_px_hkd": null,
+        "h_px_src": "N/A",
+        "h_mv_rmb_yi": null,
+        "scenarios_np_yi": {
+          "2500": 34.1,
+          "3000": 47.8,
+          "3500": 61.5,
+          "3750": 68.4,
+          "4500": 89.0,
+          "5000": 102.7
+        },
+        "base_3750_np_yi": 67.3,
+        "wind_consensus_2027_np_yi": null,
+        "delta_np_per_100usd_yi": 2.69,
+        "elasticity_coeff": 1.5,
+        "np_sensitivity_plus_10pct_gold_pct": 14.97,
+        "fcf_be_usd_oz": 1702.0,
+        "fcf_be_rmb_g": 366.79,
+        "fcf_be_stress_usd_oz": null,
+        "fcf_be_stress_rmb_g": null,
+        "fcf_scope": "合并口径(9M26年化CapEx 38.4亿 / 26H1年化D&A 23.4亿)",
+        "target_pe_a": 14.0,
+        "target_pe_h": null,
+        "implied_gold_a_usd_oz": 3751.0,
+        "implied_gold_a_rmb_g": 808.36,
+        "implied_gold_h_usd_oz": null,
+        "implied_gold_h_rmb_g": null,
+        "draft_claimed": null,
+        "draft_math_check_at_6703": null,
+        "param_note": "v2.5 PDF公告实测校准：26H1官方:矿产金9.14t,纱岭选矿厂带水试车,年化D&A¥23.4亿,年化CapEx¥38.4亿",
+        "v24_pre_pdf_snapshot": {
+          "fcf_be_usd_oz": 1797.0,
+          "implied_gold_a_usd_oz": 3710.0,
+          "implied_gold_h_usd_oz": null,
+          "base_3750_np_yi": 68.4,
+          "np_sensitivity_plus_10pct_gold_pct": 15.06
+        }
+      }
+    ]
+  },
+  "g16_scissors_and_ah_tax": {
+    "cn_gold_bench": {
+      "source": "AKShare (SGE Au99.99)",
+      "latest_date": "2026-12-18",
+      "latest_close": 792.82,
+      "chg_20d_pct": 3.7,
+      "chg_60d_pct": -15.19,
+      "ytd_pct": -18.68,
+      "high_2026": 1256.0
+    },
+    "us_gold_bench": {
+      "source": "Yahoo Finance",
+      "symbol": "GC=F",
+      "latest_date": "2026-12-18",
+      "latest_close": 3677.8999,
+      "ma20": 3689.175,
+      "chg_20d_pct": -0.21,
+      "chg_60d_pct": -14.43,
+      "ytd_pct": -15.28,
+      "high_2026": 5586.2002,
+      "high_2026_date": "2026-01-29",
+      "low_2026": 3425.2,
+      "series_tail_25": [
+        {
+          "date": "2026-11-13",
+          "close": 3886.3
+        },
+        {
+          "date": "2026-11-16",
+          "close": 3853.0
+        },
+        {
+          "date": "2026-11-17",
+          "close": 3864.2
+        },
+        {
+          "date": "2026-11-18",
+          "close": 3741.8999
+        },
+        {
+          "date": "2026-11-19",
+          "close": 3685.5
+        },
+        {
+          "date": "2026-11-20",
+          "close": 3515.3999
+        },
+        {
+          "date": "2026-11-23",
+          "close": 3651.3999
+        },
+        {
+          "date": "2026-11-24",
+          "close": 3561.8999
+        },
+        {
+          "date": "2026-11-25",
+          "close": 3535.8
+        },
+        {
+          "date": "2026-11-27",
+          "close": 3639.6001
+        },
+        {
+          "date": "2026-11-30",
+          "close": 3665.8
+        },
+        {
+          "date": "2026-12-01",
+          "close": 3627.7
+        },
+        {
+          "date": "2026-12-02",
+          "close": 3679.5
+        },
+        {
+          "date": "2026-12-03",
+          "close": 3770.8999
+        },
+        {
+          "date": "2026-12-04",
+          "close": 3783.3
+        },
+        {
+          "date": "2026-12-07",
+          "close": 3784.8
+        },
+        {
+          "date": "2026-12-08",
+          "close": 3797.1001
+        },
+        {
+          "date": "2026-12-09",
+          "close": 3801.8
+        },
+        {
+          "date": "2026-12-10",
+          "close": 3745.8
+        },
+        {
+          "date": "2026-12-11",
+          "close": 3743.7
+        },
+        {
+          "date": "2026-12-14",
+          "close": 3689.6001
+        },
+        {
+          "date": "2026-12-15",
+          "close": 3738.1001
+        },
+        {
+          "date": "2026-12-16",
+          "close": 3638.8
+        },
+        {
+          "date": "2026-12-17",
+          "close": 3734.6001
+        },
+        {
+          "date": "2026-12-18",
+          "close": 3677.8999
+        }
+      ],
+      "extra": {
+        "Q1": 4876.8,
+        "Q2": 4532.46,
+        "Q3": 4300.8,
+        "9M26": 4565.5,
+        "realized_vol_2026_pct": 29.45
+      }
+    },
+    "scissors": [
+      {
+        "name": "紫金矿业(A)",
+        "code": "601899.SH",
+        "bench_gold": "AKShare (SGE Au99.99)",
+        "stock_20d_pct": 5.52,
+        "gold_20d_pct": 3.7,
+        "scissors_20d_pct": 1.82,
+        "stock_60d_pct": -18.96,
+        "gold_60d_pct": -15.19,
+        "scissors_60d_pct": -3.77,
+        "stock_ytd_pct": -25.63,
+        "gold_ytd_pct": -18.68,
+        "scissors_ytd_pct": -6.95,
+        "dd_from_2026_high_pct": -43.27,
+        "source": "MarketDataVault(kline_cache)"
+      },
+      {
+        "name": "山东黄金(A)",
+        "code": "600547.SH",
+        "bench_gold": "AKShare (SGE Au99.99)",
+        "stock_20d_pct": 10.3,
+        "gold_20d_pct": 3.7,
+        "scissors_20d_pct": 6.6,
+        "stock_60d_pct": -23.77,
+        "gold_60d_pct": -15.19,
+        "scissors_60d_pct": -8.58,
+        "stock_ytd_pct": -34.82,
+        "gold_ytd_pct": -18.68,
+        "scissors_ytd_pct": -16.14,
+        "dd_from_2026_high_pct": -61.62,
+        "source": "MarketDataVault(kline_cache)"
+      },
+      {
+        "name": "赤峰黄金(A)",
+        "code": "600988.SH",
+        "bench_gold": "AKShare (SGE Au99.99)",
+        "stock_20d_pct": 17.73,
+        "gold_20d_pct": 3.7,
+        "scissors_20d_pct": 14.03,
+        "stock_60d_pct": -9.97,
+        "gold_60d_pct": -15.19,
+        "scissors_60d_pct": 5.22,
+        "stock_ytd_pct": 26.24,
+        "gold_ytd_pct": -18.68,
+        "scissors_ytd_pct": 44.92,
+        "dd_from_2026_high_pct": -24.77,
+        "source": "MarketDataVault(kline_cache)"
+      },
+      {
+        "name": "山金国际(A)",
+        "code": "000975.SZ",
+        "bench_gold": "AKShare (SGE Au99.99)",
+        "stock_20d_pct": 28.83,
+        "gold_20d_pct": 3.7,
+        "scissors_20d_pct": 25.13,
+        "stock_60d_pct": 5.2,
+        "gold_60d_pct": -15.19,
+        "scissors_60d_pct": 20.39,
+        "stock_ytd_pct": 10.03,
+        "gold_ytd_pct": -18.68,
+        "scissors_ytd_pct": 28.71,
+        "dd_from_2026_high_pct": -36.69,
+        "source": "MarketDataVault(kline_cache)"
+      },
+      {
+        "name": "中金黄金(A)",
+        "code": "600489.SH",
+        "bench_gold": "AKShare (SGE Au99.99)",
+        "stock_20d_pct": 14.42,
+        "gold_20d_pct": 3.7,
+        "scissors_20d_pct": 10.72,
+        "stock_60d_pct": -18.66,
+        "gold_60d_pct": -15.19,
+        "scissors_60d_pct": -3.47,
+        "stock_ytd_pct": -15.26,
+        "gold_ytd_pct": -18.68,
+        "scissors_ytd_pct": 3.42,
+        "dd_from_2026_high_pct": -52.27,
+        "source": "MarketDataVault(kline_cache)"
+      },
+      {
+        "name": "招金矿业(H)",
+        "code": "01818.HK",
+        "bench_gold": "Yahoo Finance",
+        "stock_20d_pct": 0.3155,
+        "gold_20d_pct": -0.21,
+        "scissors_20d_pct": 0.53,
+        "stock_60d_pct": -12.5893,
+        "gold_60d_pct": -14.43,
+        "scissors_60d_pct": 1.84,
+        "stock_ytd_pct": -48.0036,
+        "gold_ytd_pct": -15.28,
+        "scissors_ytd_pct": -32.72,
+        "dd_from_2026_high_pct": -62.46,
+        "source": "Wind MCP"
+      },
+      {
+        "name": "紫金矿业(H)",
+        "code": "02899.HK",
+        "bench_gold": "Yahoo Finance",
+        "stock_20d_pct": 1.1309,
+        "gold_20d_pct": -0.21,
+        "scissors_20d_pct": 1.34,
+        "stock_60d_pct": -21.6521,
+        "gold_60d_pct": -14.43,
+        "scissors_60d_pct": -7.22,
+        "stock_ytd_pct": -27.7446,
+        "gold_ytd_pct": -15.28,
+        "scissors_ytd_pct": -12.46,
+        "dd_from_2026_high_pct": -46.7,
+        "source": "Wind MCP"
+      },
+      {
+        "name": "山东黄金(H)",
+        "code": "01787.HK",
+        "bench_gold": "Yahoo Finance",
+        "stock_20d_pct": 1.9856,
+        "gold_20d_pct": -0.21,
+        "scissors_20d_pct": 2.2,
+        "stock_60d_pct": -9.6963,
+        "gold_60d_pct": -14.43,
+        "scissors_60d_pct": 4.73,
+        "stock_ytd_pct": -50.1512,
+        "gold_ytd_pct": -15.28,
+        "scissors_ytd_pct": -34.87,
+        "dd_from_2026_high_pct": -68.87,
+        "source": "Wind MCP"
+      },
+      {
+        "name": "赤峰黄金(H)",
+        "code": "06693.HK",
+        "bench_gold": "Yahoo Finance",
+        "stock_20d_pct": 10.5332,
+        "gold_20d_pct": -0.21,
+        "scissors_20d_pct": 10.74,
+        "stock_60d_pct": -2.8016,
+        "gold_60d_pct": -14.43,
+        "scissors_60d_pct": 11.63,
+        "stock_ytd_pct": 15.4241,
+        "gold_ytd_pct": -15.28,
+        "scissors_ytd_pct": 30.7,
+        "dd_from_2026_high_pct": -31.86,
+        "source": "Wind MCP"
+      },
+      {
+        "name": "紫金黄金国际(H)",
+        "code": "02259.HK",
+        "bench_gold": "Yahoo Finance",
+        "stock_20d_pct": 5.5556,
+        "gold_20d_pct": -0.21,
+        "scissors_20d_pct": 5.77,
+        "stock_60d_pct": -18.0593,
+        "gold_60d_pct": -14.43,
+        "scissors_60d_pct": -3.63,
+        "stock_ytd_pct": -14.9169,
+        "gold_ytd_pct": -15.28,
+        "scissors_ytd_pct": 0.36,
+        "dd_from_2026_high_pct": -54.63,
+        "source": "Wind MCP"
+      }
+    ],
+    "ah_premium_dual_fx": [
+      {
+        "name": "紫金矿业",
+        "a_code": "601899.SH",
+        "h_code": "02899.HK",
+        "a_close": 25.04,
+        "h_close": 25.04,
+        "reference_fx_hkdcny": 0.8557,
+        "spot_fx_hkdcny": 0.8556,
+        "claimed_premium_pct": 20.3,
+        "calc_premium_ref_fx_pct": 16.86,
+        "calc_premium_spot_fx_pct": 16.88,
+        "fx_diff_pct": 0.02,
+        "diff_vs_claimed_pct": -3.42,
+        "status": "OK"
+      },
+      {
+        "name": "山东黄金",
+        "a_code": "600547.SH",
+        "h_code": "01787.HK",
+        "a_close": 25.05,
+        "h_close": 16.95,
+        "reference_fx_hkdcny": 0.8557,
+        "spot_fx_hkdcny": 0.8556,
+        "claimed_premium_pct": 73.9,
+        "calc_premium_ref_fx_pct": 72.71,
+        "calc_premium_spot_fx_pct": 72.73,
+        "fx_diff_pct": 0.02,
+        "diff_vs_claimed_pct": -1.17,
+        "status": "OK"
+      },
+      {
+        "name": "赤峰黄金",
+        "a_code": "600988.SH",
+        "h_code": "06693.HK",
+        "a_close": 39.11,
+        "h_close": 34.0,
+        "reference_fx_hkdcny": 0.8557,
+        "spot_fx_hkdcny": 0.8556,
+        "claimed_premium_pct": 50.0,
+        "calc_premium_ref_fx_pct": 34.43,
+        "calc_premium_spot_fx_pct": 34.44,
+        "fx_diff_pct": 0.01,
+        "diff_vs_claimed_pct": -15.56,
+        "status": "OK"
+      },
+      {
+        "name": "山金国际",
+        "a_code": "000975.SZ",
+        "h_code": null,
+        "a_close": 26.32,
+        "h_close": null,
+        "reference_fx_hkdcny": 0.8557,
+        "spot_fx_hkdcny": 0.8556,
+        "claimed_premium_pct": null,
+        "calc_premium_ref_fx_pct": null,
+        "calc_premium_spot_fx_pct": null,
+        "fx_diff_pct": null,
+        "diff_vs_claimed_pct": null,
+        "status": "N/A (SINGLE_LISTED)"
+      },
+      {
+        "name": "中金黄金",
+        "a_code": "600489.SH",
+        "h_code": null,
+        "a_close": 19.44,
+        "h_close": null,
+        "reference_fx_hkdcny": 0.8557,
+        "spot_fx_hkdcny": 0.8556,
+        "claimed_premium_pct": null,
+        "calc_premium_ref_fx_pct": null,
+        "calc_premium_spot_fx_pct": null,
+        "fx_diff_pct": null,
+        "diff_vs_claimed_pct": null,
+        "status": "N/A (SINGLE_LISTED)"
+      },
+      {
+        "name": "招金矿业",
+        "a_code": null,
+        "h_code": "01818.HK",
+        "a_close": null,
+        "h_close": 15.9,
+        "reference_fx_hkdcny": 0.8557,
+        "spot_fx_hkdcny": 0.8556,
+        "claimed_premium_pct": null,
+        "calc_premium_ref_fx_pct": null,
+        "calc_premium_spot_fx_pct": null,
+        "fx_diff_pct": null,
+        "diff_vs_claimed_pct": null,
+        "status": "N/A (SINGLE_LISTED)"
+      }
+    ],
+    "southbound_dividend_20pct_tax": [
+      {
+        "name": "紫金矿业",
+        "a_code": "601899.SH",
+        "h_code": "02899.HK",
+        "a_div_taxfree_pct": 3.2216,
+        "h_div_gross_pct": 3.6769,
+        "southbound_tax_rate_pct": 20.0,
+        "h_div_southbound_net_pct": 2.94,
+        "h_net_minus_a_pct": -0.28,
+        "ah_premium_pct": 16.88,
+        "status": "OK"
+      },
+      {
+        "name": "山东黄金",
+        "a_code": "600547.SH",
+        "h_code": "01787.HK",
+        "a_div_taxfree_pct": 1.1532,
+        "h_div_gross_pct": 1.9031,
+        "southbound_tax_rate_pct": 20.0,
+        "h_div_southbound_net_pct": 1.52,
+        "h_net_minus_a_pct": 0.37,
+        "ah_premium_pct": 72.73,
+        "status": "OK"
+      },
+      {
+        "name": "赤峰黄金",
+        "a_code": "600988.SH",
+        "h_code": "06693.HK",
+        "a_div_taxfree_pct": 0.8205,
+        "h_div_gross_pct": 0.4646,
+        "southbound_tax_rate_pct": 20.0,
+        "h_div_southbound_net_pct": 0.37,
+        "h_net_minus_a_pct": -0.45,
+        "ah_premium_pct": 34.44,
+        "status": "OK"
+      },
+      {
+        "name": "山金国际",
+        "a_code": "000975.SZ",
+        "h_code": null,
+        "a_div_taxfree_pct": 1.8951,
+        "h_div_gross_pct": null,
+        "southbound_tax_rate_pct": 20.0,
+        "h_div_southbound_net_pct": null,
+        "h_net_minus_a_pct": null,
+        "ah_premium_pct": null,
+        "status": "OK"
+      },
+      {
+        "name": "中金黄金",
+        "a_code": "600489.SH",
+        "h_code": null,
+        "a_div_taxfree_pct": 2.4637,
+        "h_div_gross_pct": null,
+        "southbound_tax_rate_pct": 20.0,
+        "h_div_southbound_net_pct": null,
+        "h_net_minus_a_pct": null,
+        "ah_premium_pct": null,
+        "status": "OK"
+      },
+      {
+        "name": "招金矿业",
+        "a_code": null,
+        "h_code": "01818.HK",
+        "a_div_taxfree_pct": null,
+        "h_div_gross_pct": 0.7218,
+        "southbound_tax_rate_pct": 20.0,
+        "h_div_southbound_net_pct": 0.58,
+        "h_net_minus_a_pct": null,
+        "ah_premium_pct": null,
+        "status": "OK"
+      }
+    ]
+  },
+  "left_four_anchors": {
+    "anchors": [
+      {
+        "anchor": "美国10年期通胀保值债券实际利率（10Y TIPS）",
+        "latest_date": "2026-12-11",
+        "latest_val": "2.79%",
+        "chg_20d": "-0.07pct",
+        "ma20": "2.85%",
+        "rule": "20日变化 < 0 且 最新值 < MA20",
+        "signal": "共振(看多)",
+        "bullish_bool": true,
+        "missing": false,
+        "source": "MarketDataVault Wind EDB (G0005428，滞后至2026-12-11)"
+      },
+      {
+        "anchor": "美元指数（DXY）",
+        "latest_date": "2026-12-18",
+        "latest_val": "106.29",
+        "chg_20d": "+2.30%",
+        "ma20": "104.97",
+        "rule": "20日涨跌幅 < 0 且 最新值 < MA20",
+        "signal": "未共振(压制)",
+        "bullish_bool": false,
+        "missing": false,
+        "source": "Yahoo Finance (DX-Y.NYB)"
+      },
+      {
+        "anchor": "SPDR 黄金交易型开放式指数基金（GLD）",
+        "latest_date": "2026-12-18",
+        "latest_val": "$333.99",
+        "chg_20d": "-0.36%",
+        "ma20": "$336.82",
+        "rule": "20日涨跌幅 > 0 且 最新值 > MA20",
+        "signal": "未共振(压制)",
+        "bullish_bool": false,
+        "missing": false,
+        "source": "Yahoo Finance (GLD)"
+      },
+      {
+        "anchor": "金矿股相对黄金ETF比值（GDX/GLD）",
+        "latest_date": "2026-12-18",
+        "latest_val": "0.2308",
+        "chg_20d": "+7.42%",
+        "ma20": "0.2304",
+        "rule": "20日变化 > 0 且 比值 > MA20",
+        "signal": "共振(看多)",
+        "bullish_bool": true,
+        "missing": false,
+        "source": "Yahoo Finance (GDX / GLD)"
+      }
+    ],
+    "bullish_count": 2,
+    "missing_count": 0,
+    "valid_count": 4,
+    "verdict": "未达成共振（2/4 < 3/4，有效观测 4/4；维持防御/观察）"
+  },
+  "hk_ma20_defense_card": {
+    "01787.HK": {
+      "name": "山东黄金(H)",
+      "date": "2026-12-18",
+      "close_hkd": 16.95,
+      "ma20_hkd": 16.54,
+      "ma20_dev_pct": 2.46,
+      "break_15_hkd": 16.29,
+      "break_25_hkd": 16.13,
+      "overheat_12_hkd": 18.53,
+      "tp_15_hkd": 19.02,
+      "source": "Yahoo Finance"
+    },
+    "01818.HK": {
+      "name": "招金矿业(H)",
+      "date": "2026-12-18",
+      "close_hkd": 15.9,
+      "ma20_hkd": 15.92,
+      "ma20_dev_pct": -0.14,
+      "break_15_hkd": 15.68,
+      "break_25_hkd": 15.52,
+      "overheat_12_hkd": 17.83,
+      "tp_15_hkd": 18.31,
+      "source": "Yahoo Finance"
+    },
+    "02899.HK": {
+      "name": "紫金矿业(H)",
+      "date": "2026-12-18",
+      "close_hkd": 25.04,
+      "ma20_hkd": 24.71,
+      "ma20_dev_pct": 1.32,
+      "break_15_hkd": 24.34,
+      "break_25_hkd": 24.1,
+      "overheat_12_hkd": 27.68,
+      "tp_15_hkd": 28.42,
+      "source": "Yahoo Finance"
+    },
+    "06693.HK": {
+      "name": "赤峰黄金(H)",
+      "date": "2026-12-18",
+      "close_hkd": 34.0,
+      "ma20_hkd": 31.93,
+      "ma20_dev_pct": 6.49,
+      "break_15_hkd": 31.45,
+      "break_25_hkd": 31.13,
+      "overheat_12_hkd": 35.76,
+      "tp_15_hkd": 36.72,
+      "source": "Yahoo Finance"
+    },
+    "02259.HK": {
+      "name": "紫金黄金国际(H)",
+      "date": "2026-12-18",
+      "close_hkd": 121.6,
+      "ma20_hkd": 115.28,
+      "ma20_dev_pct": 5.48,
+      "break_15_hkd": 113.56,
+      "break_25_hkd": 112.4,
+      "overheat_12_hkd": 129.12,
+      "tp_15_hkd": 132.58,
+      "source": "Yahoo Finance"
+    }
+  },
+  "wind_parsed": {
+    "fx": {
+      "hkdcny": 0.8556,
+      "usdcny": 6.703
+    },
+    "gold": {
+      "comex_usd_oz": 3675.1,
+      "london_usd_oz": 3628.45,
+      "sge_rmb_g": 888.12
+    },
+    "macro": {
+      "us10y_nominal": 4.98,
+      "us10y_tips": 2.84,
+      "ffr_upper": 4.25,
+      "dxy": 106.4447
+    },
+    "hk_quotes": {
+      "02259.HK": {
+        "source": "Wind MCP",
+        "div_yield_ttm": 2.4638,
+        "chg_20d_pct": 5.5556,
+        "pb": 4.4499,
+        "high_2026": 268.0,
+        "close": 121.6,
+        "mv_yi": 3258.83,
+        "pe_ttm": 16.4139,
+        "chg_60d_pct": -18.0593,
+        "ytd_pct": -14.9169
+      },
+      "01787.HK": {
+        "source": "Wind MCP",
+        "div_yield_ttm": 1.9031,
+        "chg_20d_pct": 1.9856,
+        "pb": 2.0927,
+        "high_2026": 54.45,
+        "close": 16.95,
+        "mv_yi": 1226.58,
+        "pe_ttm": 16.9218,
+        "chg_60d_pct": -9.6963,
+        "ytd_pct": -50.1512
+      },
+      "06693.HK": {
+        "source": "Wind MCP",
+        "div_yield_ttm": 0.4646,
+        "chg_20d_pct": 10.5332,
+        "pb": 4.365,
+        "high_2026": 49.9,
+        "close": 34.0,
+        "mv_yi": 946.43,
+        "pe_ttm": 19.4994,
+        "chg_60d_pct": -2.8016,
+        "ytd_pct": 15.4241
+      },
+      "01818.HK": {
+        "source": "Wind MCP",
+        "div_yield_ttm": 0.7218,
+        "chg_20d_pct": 0.3155,
+        "pb": 1.7989,
+        "high_2026": 42.36,
+        "close": 15.9,
+        "mv_yi": 563.24,
+        "pe_ttm": 13.949,
+        "chg_60d_pct": -12.5893,
+        "ytd_pct": -48.0036
+      },
+      "02899.HK": {
+        "source": "Wind MCP",
+        "div_yield_ttm": 3.6769,
+        "chg_20d_pct": 1.1309,
+        "pb": 2.7408,
+        "high_2026": 46.98,
+        "close": 25.04,
+        "mv_yi": 7528.13,
+        "pe_ttm": 8.0021,
+        "chg_60d_pct": -21.6521,
+        "ytd_pct": -27.7446
+      }
+    },
+    "a_extra": {
+      "000975.SZ": {
+        "source": "Wind MCP",
+        "np_9m26_yi": 32.01,
+        "np_q3_yi": 7.85,
+        "mv_yi": 631.03,
+        "debt_ratio": 26.86,
+        "minority_9m26_yi": 3.66,
+        "rev_9m26_yi": 136.25
+      },
+      "601899.SH": {
+        "source": "Wind MCP",
+        "np_9m26_yi": 575.26,
+        "np_q3_yi": 183.56,
+        "mv_yi": 7794.76,
+        "debt_ratio": 49.9,
+        "minority_9m26_yi": 159.85,
+        "rev_9m26_yi": 2834.53
+      },
+      "600988.SH": {
+        "source": "Wind MCP",
+        "np_9m26_yi": 22.85,
+        "np_q3_yi": 5.53,
+        "mv_yi": 731.98,
+        "debt_ratio": 28.95,
+        "minority_9m26_yi": 5.25,
+        "rev_9m26_yi": 100.87
+      },
+      "600489.SH": {
+        "source": "Wind MCP",
+        "np_9m26_yi": 56.89,
+        "np_q3_yi": 13.32,
+        "mv_yi": 1061.56,
+        "debt_ratio": 44.23,
+        "minority_9m26_yi": 14.06,
+        "rev_9m26_yi": 665.92
+      },
+      "600547.SH": {
+        "source": "Wind MCP",
+        "np_9m26_yi": 31.81,
+        "np_q3_yi": -3.63,
+        "mv_yi": 1153.04,
+        "debt_ratio": 62.58,
+        "minority_9m26_yi": 30.5,
+        "rev_9m26_yi": 905.01
+      }
+    },
+    "hk_fin": {
+      "02259.HK": {
+        "source": "Wind MCP",
+        "np_h126_yi": 14.51,
+        "rev_h126_yi": 39.87,
+        "st_debt_h126_yi": 3.43
+      },
+      "01818.HK": {
+        "source": "Wind MCP",
+        "np_h126_yi": 15.78,
+        "rev_h126_yi": 90.22,
+        "cash_h126_yi": 63.11,
+        "st_debt_h126_yi": 129.86
+      }
+    },
+    "a_payout": {
+      "000975.SZ": {
+        "source": "Wind MCP",
+        "dps_2025": 0.4804
+      },
+      "601899.SH": {
+        "source": "Wind MCP",
+        "dps_2025": 0.38
+      },
+      "600988.SH": {
+        "source": "Wind MCP",
+        "dps_2025": 0.32
+      },
+      "600489.SH": {
+        "source": "Wind MCP",
+        "dps_2025": 0.458
+      },
+      "600547.SH": {
+        "source": "Wind MCP",
+        "dps_2025": 0.18
+      }
+    }
+  },
+  "supplement_errors": {},
+  "v2_copper_gold_sensitivity": {
+    "scenario_note": "基准金价 $3,750/oz，汇率 USD/CNY=6.7030，换算常数 31.1035 g/oz（FORECAST_ASSUMPTION）",
+    "pure_gold_plus10_benchmark_pct": {
+      "山东黄金": 30.31,
+      "赤峰黄金": 23.53,
+      "山金国际": 15.35
+    },
+    "zijin_mining": {
+      "params_fingerprint": "e0d27841ff71",
+      "data_source": "9M26 财报毛利结构(金40.5%/铜37.6%/铜毛利率70.34%) + Step 2 2027E基准模型",
+      "base_np_yi": 643.5,
+      "gold_gp_share_9m26_pct": 40.5,
+      "copper_gp_share_9m26_pct": 37.6,
+      "copper_gm_9m26_pct": 70.34,
+      "gold_plus10_delta_yi": 48.52,
+      "copper_plus15_delta_yi": 60.69,
+      "matrix": [
+        {
+          "gold_shock": "-10%",
+          "cells": {
+            "copper_-15pct": {
+              "np_yi": 534.3,
+              "chg_pct": -16.97,
+              "delta_yi": -109.2
+            },
+            "copper_+0pct": {
+              "np_yi": 595.0,
+              "chg_pct": -7.54,
+              "delta_yi": -48.5
+            },
+            "copper_+15pct": {
+              "np_yi": 655.7,
+              "chg_pct": 1.89,
+              "delta_yi": 12.2
+            }
+          }
+        },
+        {
+          "gold_shock": "+0%",
+          "cells": {
+            "copper_-15pct": {
+              "np_yi": 582.8,
+              "chg_pct": -9.43,
+              "delta_yi": -60.7
+            },
+            "copper_+0pct": {
+              "np_yi": 643.5,
+              "chg_pct": 0.0,
+              "delta_yi": 0.0
+            },
+            "copper_+15pct": {
+              "np_yi": 704.2,
+              "chg_pct": 9.43,
+              "delta_yi": 60.7
+            }
+          }
+        },
+        {
+          "gold_shock": "+10%",
+          "cells": {
+            "copper_-15pct": {
+              "np_yi": 631.3,
+              "chg_pct": -1.89,
+              "delta_yi": -12.2
+            },
+            "copper_+0pct": {
+              "np_yi": 692.0,
+              "chg_pct": 7.54,
+              "delta_yi": 48.5
+            },
+            "copper_+15pct": {
+              "np_yi": 752.7,
+              "chg_pct": 16.97,
+              "delta_yi": 109.2
+            }
+          }
+        }
+      ],
+      "stagflation_gold_up10_copper_down15_pct": -1.89,
+      "discount_vs_shandong_pct": -32.2,
+      "discount_vs_chifeng_pct": -25.42,
+      "discount_vs_shanjin_pct": -17.24
+    },
+    "zhongjin_gold": {
+      "params_fingerprint": "7dca15ffedca",
+      "data_source": "Wind MCP 核验2025年报分产品实绩(黄金毛利65.14%/矿山铜毛利21.14%/矿山铜毛利率61.88%)；2026H1分产品Wind为空标UNVERIFIABLE",
+      "copper_moly_gp_share_status": "2026H1分产品明细Wind为空(UNVERIFIABLE)；已采用Wind MCP核验之2025年报实绩（黄金毛利占65.14%、矿山铜毛利占21.14%、矿山铜毛利率61.88%）锚定测算",
+      "copper_gp_share_2025a_pct": 21.14,
+      "copper_gm_2025a_pct": 61.88,
+      "wind_segment_rows_preview": [
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2025年毛利": 132.0972,
+          "__unit__2025年毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2025年主营项目收入": 501.0162,
+          "__unit__2025年主营项目收入": "亿元",
+          "2025年主营项目成本": 414.9715,
+          "__unit__2025年主营项目成本": "亿元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2025年营业成本": 658.6494,
+          "__unit__2025年营业成本": "亿元",
+          "2025年主营项目名称": "黄金",
+          "__unit__2025年主营项目名称": null,
+          "名次": 1,
+          "__unit__名次": null,
+          "2025年营业收入": 790.7466,
+          "__unit__2025年营业收入": "亿元",
+          "2025年主营项目毛利": 86.0447,
+          "__unit__2025年主营项目毛利": "亿元",
+          "2025年主营项目毛利占比": 65.1374,
+          "__unit__2025年主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2025年毛利": 132.0972,
+          "__unit__2025年毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2025年主营项目收入": 71.3326,
+          "__unit__2025年主营项目收入": "亿元",
+          "2025年主营项目成本": 46.61,
+          "__unit__2025年主营项目成本": "亿元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2025年营业成本": 658.6494,
+          "__unit__2025年营业成本": "亿元",
+          "2025年主营项目名称": "其他",
+          "__unit__2025年主营项目名称": null,
+          "名次": 2,
+          "__unit__名次": null,
+          "2025年营业收入": 790.7466,
+          "__unit__2025年营业收入": "亿元",
+          "2025年主营项目毛利": 24.7227,
+          "__unit__2025年主营项目毛利": "亿元",
+          "2025年主营项目毛利占比": 18.7155,
+          "__unit__2025年主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2025年毛利": 132.0972,
+          "__unit__2025年毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2025年主营项目收入": 45.1206,
+          "__unit__2025年主营项目收入": "亿元",
+          "2025年主营项目成本": 17.2018,
+          "__unit__2025年主营项目成本": "亿元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2025年营业成本": 658.6494,
+          "__unit__2025年营业成本": "亿元",
+          "2025年主营项目名称": "其中:矿山铜",
+          "__unit__2025年主营项目名称": null,
+          "名次": 3,
+          "__unit__名次": null,
+          "2025年营业收入": 790.7466,
+          "__unit__2025年营业收入": "亿元",
+          "2025年主营项目毛利": 27.9188,
+          "__unit__2025年主营项目毛利": "亿元",
+          "2025年主营项目毛利占比": 21.135,
+          "__unit__2025年主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2025年毛利": 132.0972,
+          "__unit__2025年毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2025年主营项目收入": 3.249,
+          "__unit__2025年主营项目收入": "亿元",
+          "2025年主营项目成本": 2.7493,
+          "__unit__2025年主营项目成本": "亿元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2025年营业成本": 658.6494,
+          "__unit__2025年营业成本": "亿元",
+          "2025年主营项目名称": "其他业务",
+          "__unit__2025年主营项目名称": null,
+          "名次": 4,
+          "__unit__名次": null,
+          "2025年营业收入": 790.7466,
+          "__unit__2025年营业收入": "亿元",
+          "2025年主营项目毛利": 0.4997,
+          "__unit__2025年主营项目毛利": "亿元",
+          "2025年主营项目毛利占比": 0.3783,
+          "__unit__2025年主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2025年毛利": 132.0972,
+          "__unit__2025年毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2025年主营项目收入": -124.3144,
+          "__unit__2025年主营项目收入": "亿元",
+          "2025年主营项目成本": -118.4797,
+          "__unit__2025年主营项目成本": "亿元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2025年营业成本": 658.6494,
+          "__unit__2025年营业成本": "亿元",
+          "2025年主营项目名称": "内部抵销",
+          "__unit__2025年主营项目名称": null,
+          "名次": 5,
+          "__unit__名次": null,
+          "2025年营业收入": 790.7466,
+          "__unit__2025年营业收入": "亿元",
+          "2025年主营项目毛利": -5.8347,
+          "__unit__2025年主营项目毛利": "亿元",
+          "2025年主营项目毛利占比": -4.417,
+          "__unit__2025年主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2026年中报毛利": 88.828,
+          "__unit__2026年中报毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2026年中报主营项目收入": null,
+          "__unit__2026年中报主营项目收入": "元",
+          "2026年中报主营项目成本": null,
+          "__unit__2026年中报主营项目成本": "元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2026年中报营业收入": 429.8154,
+          "__unit__2026年中报营业收入": "亿元",
+          "2026年中报主营项目名称": "",
+          "__unit__2026年中报主营项目名称": null,
+          "名次": 1,
+          "__unit__名次": null,
+          "2026年中报营业成本": 340.9873,
+          "__unit__2026年中报营业成本": "亿元",
+          "2026年中报主营项目毛利": null,
+          "__unit__2026年中报主营项目毛利": "元",
+          "2026年中报主营项目毛利占比": null,
+          "__unit__2026年中报主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2026年中报毛利": 88.828,
+          "__unit__2026年中报毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2026年中报主营项目收入": null,
+          "__unit__2026年中报主营项目收入": "元",
+          "2026年中报主营项目成本": null,
+          "__unit__2026年中报主营项目成本": "元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2026年中报营业收入": 429.8154,
+          "__unit__2026年中报营业收入": "亿元",
+          "2026年中报主营项目名称": null,
+          "__unit__2026年中报主营项目名称": null,
+          "名次": 2,
+          "__unit__名次": null,
+          "2026年中报营业成本": 340.9873,
+          "__unit__2026年中报营业成本": "亿元",
+          "2026年中报主营项目毛利": null,
+          "__unit__2026年中报主营项目毛利": "元",
+          "2026年中报主营项目毛利占比": null,
+          "__unit__2026年中报主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2026年中报毛利": 88.828,
+          "__unit__2026年中报毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2026年中报主营项目收入": null,
+          "__unit__2026年中报主营项目收入": "元",
+          "2026年中报主营项目成本": null,
+          "__unit__2026年中报主营项目成本": "元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2026年中报营业收入": 429.8154,
+          "__unit__2026年中报营业收入": "亿元",
+          "2026年中报主营项目名称": null,
+          "__unit__2026年中报主营项目名称": null,
+          "名次": 3,
+          "__unit__名次": null,
+          "2026年中报营业成本": 340.9873,
+          "__unit__2026年中报营业成本": "亿元",
+          "2026年中报主营项目毛利": null,
+          "__unit__2026年中报主营项目毛利": "元",
+          "2026年中报主营项目毛利占比": null,
+          "__unit__2026年中报主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2026年中报毛利": 88.828,
+          "__unit__2026年中报毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2026年中报主营项目收入": null,
+          "__unit__2026年中报主营项目收入": "元",
+          "2026年中报主营项目成本": null,
+          "__unit__2026年中报主营项目成本": "元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2026年中报营业收入": 429.8154,
+          "__unit__2026年中报营业收入": "亿元",
+          "2026年中报主营项目名称": null,
+          "__unit__2026年中报主营项目名称": null,
+          "名次": 4,
+          "__unit__名次": null,
+          "2026年中报营业成本": 340.9873,
+          "__unit__2026年中报营业成本": "亿元",
+          "2026年中报主营项目毛利": null,
+          "__unit__2026年中报主营项目毛利": "元",
+          "2026年中报主营项目毛利占比": null,
+          "__unit__2026年中报主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2026年中报毛利": 88.828,
+          "__unit__2026年中报毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2026年中报主营项目收入": null,
+          "__unit__2026年中报主营项目收入": "元",
+          "2026年中报主营项目成本": null,
+          "__unit__2026年中报主营项目成本": "元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2026年中报营业收入": 429.8154,
+          "__unit__2026年中报营业收入": "亿元",
+          "2026年中报主营项目名称": null,
+          "__unit__2026年中报主营项目名称": null,
+          "名次": 5,
+          "__unit__名次": null,
+          "2026年中报营业成本": 340.9873,
+          "__unit__2026年中报营业成本": "亿元",
+          "2026年中报主营项目毛利": null,
+          "__unit__2026年中报主营项目毛利": "元",
+          "2026年中报主营项目毛利占比": null,
+          "__unit__2026年中报主营项目毛利占比": "%"
+        }
+      ],
+      "base_np_yi": 68.4,
+      "gold_plus10_delta_yi": 10.31,
+      "copper_plus15_delta_yi": 3.28,
+      "matrix": [
+        {
+          "gold_shock": "-10%",
+          "cells": {
+            "copper_-15pct": {
+              "np_yi": 54.8,
+              "chg_pct": -19.87,
+              "delta_yi": -13.6
+            },
+            "copper_+0pct": {
+              "np_yi": 58.1,
+              "chg_pct": -15.08,
+              "delta_yi": -10.3
+            },
+            "copper_+15pct": {
+              "np_yi": 61.4,
+              "chg_pct": -10.28,
+              "delta_yi": -7.0
+            }
+          }
+        },
+        {
+          "gold_shock": "+0%",
+          "cells": {
+            "copper_-15pct": {
+              "np_yi": 65.1,
+              "chg_pct": -4.8,
+              "delta_yi": -3.3
+            },
+            "copper_+0pct": {
+              "np_yi": 68.4,
+              "chg_pct": 0.0,
+              "delta_yi": 0.0
+            },
+            "copper_+15pct": {
+              "np_yi": 71.7,
+              "chg_pct": 4.8,
+              "delta_yi": 3.3
+            }
+          }
+        },
+        {
+          "gold_shock": "+10%",
+          "cells": {
+            "copper_-15pct": {
+              "np_yi": 75.4,
+              "chg_pct": 10.28,
+              "delta_yi": 7.0
+            },
+            "copper_+0pct": {
+              "np_yi": 78.7,
+              "chg_pct": 15.08,
+              "delta_yi": 10.3
+            },
+            "copper_+15pct": {
+              "np_yi": 82.0,
+              "chg_pct": 19.87,
+              "delta_yi": 13.6
+            }
+          }
+        }
+      ],
+      "stagflation_gold_up10_copper_down15_pct": 10.28,
+      "discount_vs_shandong_pct": -20.03,
+      "discount_vs_chifeng_pct": -13.25,
+      "discount_vs_shanjin_pct": -5.07
+    }
+  },
+  "v2_cost_footnote_audit": {
+    "紫金矿业": {
+      "claim_id": "G05",
+      "wind_ok": true,
+      "restricted": false,
+      "error": null,
+      "tables_count": 2,
+      "rows_count": 2,
+      "rows_preview": [
+        {
+          "Wind代码": "601899.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "紫金矿业",
+          "__unit__证券简称": null,
+          "2026年中报归属母公司股东的净利润": 391.6981,
+          "__unit__2026年中报归属母公司股东的净利润": "亿元",
+          "2026年中报EBIT": 602.7465,
+          "__unit__2026年中报EBIT": "亿元",
+          "2026年中报EBITDA": 685.9615,
+          "__unit__2026年中报EBITDA": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2026年中报营业总收入": 1941.7846,
+          "__unit__2026年中报营业总收入": "亿元",
+          "2026年中报营业总成本": 1349.1197,
+          "__unit__2026年中报营业总成本": "亿元",
+          "2026年中报营业利润": 637.8778,
+          "__unit__2026年中报营业利润": "亿元",
+          "2026年中报净利润": 498.1269,
+          "__unit__2026年中报净利润": "亿元",
+          "2026年中报研发费用": 8.0808,
+          "__unit__2026年中报研发费用": "亿元"
+        },
+        {
+          "Wind代码": "601899.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "紫金矿业",
+          "__unit__证券简称": null,
+          "2027年中报归属母公司股东的净利润": null,
+          "__unit__2027年中报归属母公司股东的净利润": "元",
+          "2027年中报EBIT": null,
+          "__unit__2027年中报EBIT": "元",
+          "2027年中报EBITDA": null,
+          "__unit__2027年中报EBITDA": "元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2027年中报营业总收入": null,
+          "__unit__2027年中报营业总收入": "元",
+          "2027年中报营业总成本": null,
+          "__unit__2027年中报营业总成本": "元",
+          "2027年中报营业利润": null,
+          "__unit__2027年中报营业利润": "元",
+          "2027年中报净利润": null,
+          "__unit__2027年中报净利润": "元",
+          "2027年中报研发费用": null,
+          "__unit__2027年中报研发费用": "元"
+        }
+      ],
+      "summary_preview": "{\"data\": {\"data\": [{\"columns\": [{\"name\": \"Wind代码\", \"type\": \"string\"}, {\"name\": \"证券简称\", \"type\": \"string\"}, {\"name\": \"2026年中报归属母公司股东的净利润\", \"type\": \"number\", \"unit\": \"亿元\"}, {\"name\": \"2026年中报EBIT\", \"type\": \"number\", \"unit\": \"亿元\"}, {\"name\": \"2026年中报EBITDA\", \"type\": \"number\", \"unit\": \"亿元\"}, {\"name\": \"记账本位"
+    },
+    "山东黄金": {
+      "claim_id": "G08",
+      "wind_ok": true,
+      "restricted": false,
+      "error": null,
+      "tables_count": 1,
+      "rows_count": 1,
+      "rows_preview": [
+        {
+          "日期": "2025-12-31",
+          "__unit__日期": null,
+          "山东黄金:产量:矿产金(上市公司公告)": 48.89,
+          "__unit__山东黄金:产量:矿产金(上市公司公告)": "吨"
+        }
+      ],
+      "summary_preview": "{\"data\": {\"data\": [{\"columns\": [{\"name\": \"日期\", \"type\": \"date\"}, {\"name\": \"山东黄金:产量:矿产金(上市公司公告)\", \"type\": \"number\", \"unit\": \"吨\"}], \"rows\": [[\"2025-12-31\", 48.89]]}]}, \"error\": null}"
+    },
+    "赤峰黄金": {
+      "claim_id": "G10",
+      "wind_ok": false,
+      "restricted": false,
+      "error": "RuntimeError: Wind general.general_query_data 失败: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "tables_count": 0,
+      "rows_count": 0,
+      "rows_preview": [],
+      "summary_preview": ""
+    },
+    "中金黄金": {
+      "claim_id": "G12",
+      "wind_ok": true,
+      "restricted": false,
+      "error": null,
+      "tables_count": 2,
+      "rows_count": 10,
+      "rows_preview": [
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2025年毛利": 132.0972,
+          "__unit__2025年毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2025年主营项目收入": 501.0162,
+          "__unit__2025年主营项目收入": "亿元",
+          "2025年主营项目成本": 414.9715,
+          "__unit__2025年主营项目成本": "亿元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2025年营业成本": 658.6494,
+          "__unit__2025年营业成本": "亿元",
+          "2025年主营项目名称": "黄金",
+          "__unit__2025年主营项目名称": null,
+          "名次": 1,
+          "__unit__名次": null,
+          "2025年营业收入": 790.7466,
+          "__unit__2025年营业收入": "亿元",
+          "2025年主营项目毛利": 86.0447,
+          "__unit__2025年主营项目毛利": "亿元",
+          "2025年主营项目毛利占比": 65.1374,
+          "__unit__2025年主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2025年毛利": 132.0972,
+          "__unit__2025年毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2025年主营项目收入": 71.3326,
+          "__unit__2025年主营项目收入": "亿元",
+          "2025年主营项目成本": 46.61,
+          "__unit__2025年主营项目成本": "亿元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2025年营业成本": 658.6494,
+          "__unit__2025年营业成本": "亿元",
+          "2025年主营项目名称": "其他",
+          "__unit__2025年主营项目名称": null,
+          "名次": 2,
+          "__unit__名次": null,
+          "2025年营业收入": 790.7466,
+          "__unit__2025年营业收入": "亿元",
+          "2025年主营项目毛利": 24.7227,
+          "__unit__2025年主营项目毛利": "亿元",
+          "2025年主营项目毛利占比": 18.7155,
+          "__unit__2025年主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2025年毛利": 132.0972,
+          "__unit__2025年毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2025年主营项目收入": 45.1206,
+          "__unit__2025年主营项目收入": "亿元",
+          "2025年主营项目成本": 17.2018,
+          "__unit__2025年主营项目成本": "亿元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2025年营业成本": 658.6494,
+          "__unit__2025年营业成本": "亿元",
+          "2025年主营项目名称": "其中:矿山铜",
+          "__unit__2025年主营项目名称": null,
+          "名次": 3,
+          "__unit__名次": null,
+          "2025年营业收入": 790.7466,
+          "__unit__2025年营业收入": "亿元",
+          "2025年主营项目毛利": 27.9188,
+          "__unit__2025年主营项目毛利": "亿元",
+          "2025年主营项目毛利占比": 21.135,
+          "__unit__2025年主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2025年毛利": 132.0972,
+          "__unit__2025年毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2025年主营项目收入": 3.249,
+          "__unit__2025年主营项目收入": "亿元",
+          "2025年主营项目成本": 2.7493,
+          "__unit__2025年主营项目成本": "亿元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2025年营业成本": 658.6494,
+          "__unit__2025年营业成本": "亿元",
+          "2025年主营项目名称": "其他业务",
+          "__unit__2025年主营项目名称": null,
+          "名次": 4,
+          "__unit__名次": null,
+          "2025年营业收入": 790.7466,
+          "__unit__2025年营业收入": "亿元",
+          "2025年主营项目毛利": 0.4997,
+          "__unit__2025年主营项目毛利": "亿元",
+          "2025年主营项目毛利占比": 0.3783,
+          "__unit__2025年主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2025年毛利": 132.0972,
+          "__unit__2025年毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2025年主营项目收入": -124.3144,
+          "__unit__2025年主营项目收入": "亿元",
+          "2025年主营项目成本": -118.4797,
+          "__unit__2025年主营项目成本": "亿元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2025年营业成本": 658.6494,
+          "__unit__2025年营业成本": "亿元",
+          "2025年主营项目名称": "内部抵销",
+          "__unit__2025年主营项目名称": null,
+          "名次": 5,
+          "__unit__名次": null,
+          "2025年营业收入": 790.7466,
+          "__unit__2025年营业收入": "亿元",
+          "2025年主营项目毛利": -5.8347,
+          "__unit__2025年主营项目毛利": "亿元",
+          "2025年主营项目毛利占比": -4.417,
+          "__unit__2025年主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2026年中报毛利": 88.828,
+          "__unit__2026年中报毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2026年中报主营项目收入": null,
+          "__unit__2026年中报主营项目收入": "元",
+          "2026年中报主营项目成本": null,
+          "__unit__2026年中报主营项目成本": "元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2026年中报营业收入": 429.8154,
+          "__unit__2026年中报营业收入": "亿元",
+          "2026年中报主营项目名称": "",
+          "__unit__2026年中报主营项目名称": null,
+          "名次": 1,
+          "__unit__名次": null,
+          "2026年中报营业成本": 340.9873,
+          "__unit__2026年中报营业成本": "亿元",
+          "2026年中报主营项目毛利": null,
+          "__unit__2026年中报主营项目毛利": "元",
+          "2026年中报主营项目毛利占比": null,
+          "__unit__2026年中报主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2026年中报毛利": 88.828,
+          "__unit__2026年中报毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2026年中报主营项目收入": null,
+          "__unit__2026年中报主营项目收入": "元",
+          "2026年中报主营项目成本": null,
+          "__unit__2026年中报主营项目成本": "元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2026年中报营业收入": 429.8154,
+          "__unit__2026年中报营业收入": "亿元",
+          "2026年中报主营项目名称": null,
+          "__unit__2026年中报主营项目名称": null,
+          "名次": 2,
+          "__unit__名次": null,
+          "2026年中报营业成本": 340.9873,
+          "__unit__2026年中报营业成本": "亿元",
+          "2026年中报主营项目毛利": null,
+          "__unit__2026年中报主营项目毛利": "元",
+          "2026年中报主营项目毛利占比": null,
+          "__unit__2026年中报主营项目毛利占比": "%"
+        },
+        {
+          "Wind代码": "600489.SH",
+          "__unit__Wind代码": null,
+          "证券简称": "中金黄金",
+          "__unit__证券简称": null,
+          "2026年中报毛利": 88.828,
+          "__unit__2026年中报毛利": "亿元",
+          "记账本位币": "CNY",
+          "__unit__记账本位币": null,
+          "2026年中报主营项目收入": null,
+          "__unit__2026年中报主营项目收入": "元",
+          "2026年中报主营项目成本": null,
+          "__unit__2026年中报主营项目成本": "元",
+          "记账本位币_2": "CNY",
+          "__unit__记账本位币_2": null,
+          "2026年中报营业收入": 429.8154,
+          "__unit__2026年中报营业收入": "亿元",
+          "2026年中报主营项目名称": null,
+          "__unit__2026年中报主营项目名称": null,
+          "名次": 3,
+          "__unit__名次": null,
+          "2026年中报营业成本": 340.9873,
+          "__unit__2026年中报营业成本": "亿元",
+          "2026年中报主营项目毛利": null,
+          "__unit__2026年中报主营项目毛利": "元",
+          "2026年中报主营项目毛利占比": null,
+          "__unit__2026年中报主营项目毛利占比": "%"
+        }
+      ],
+      "summary_preview": "{\"data\": {\"data\": [{\"columns\": [{\"name\": \"Wind代码\", \"type\": \"string\"}, {\"name\": \"证券简称\", \"type\": \"string\"}, {\"name\": \"2025年毛利\", \"type\": \"number\", \"unit\": \"亿元\"}, {\"name\": \"记账本位币\", \"type\": \"string\"}, {\"name\": \"2025年主营项目收入\", \"type\": \"number\", \"unit\": \"亿元\"}, {\"name\": \"2025年主营项目成本\", \"type\": \"number\", \"unit"
+    }
+  },
+  "v2_manual_verification_checklist": [
+    {
+      "company": "紫金矿业（601899.SH / 02899.HK）",
+      "claim_id": "G05",
+      "platform_and_filing": "巨潮资讯网 / 上交所：《紫金矿业2026年第三季度报告》及《2026年半年度报告》",
+      "section_and_page_hint": "三季报“主要经营数据表（分产品量价成本）”及中报“管理层讨论与分析—主营业务分产品情况”",
+      "exact_line_items": "矿产金产量（kg/吨）、矿产金锭单位销售成本（元/克）、矿产金精矿单位销售成本（元/克）、矿产金/矿产铜毛利占比（%）、2026-2027年产量计划"
+    },
+    {
+      "company": "山东黄金（600547.SH / 01787.HK）",
+      "claim_id": "G08",
+      "platform_and_filing": "巨潮资讯网 / 港交所披露易：《山东黄金2026年半年度报告》《2026年第三季度报告》及《2026年度生产经营计划调整公告》",
+      "section_and_page_hint": "中报“管理层讨论与分析—黄金行业经营性信息分析（自产金/外购金拆分）”及临时公告正文",
+      "exact_line_items": "自产矿产金产量（吨）、自产金单位营业成本（元/克）、加纳Namdini爬坡进度、2026年下调后自产金目标（36–38吨）与2027年复产指引"
+    },
+    {
+      "company": "赤峰黄金（600988.SH / 06693.HK）",
+      "claim_id": "G10",
+      "platform_and_filing": "巨潮资讯网 / 港交所披露易：《赤峰黄金2026年半年度报告》《2026年第三季度报告》及港股运营更新公告",
+      "section_and_page_hint": "中报“管理层讨论与分析—矿产金产量及单位全维持成本（AISC）分矿山明细表”及附注“营业成本构成”",
+      "exact_line_items": "合并矿产金产量（吨）、加纳Wassa/老挝万象/国内矿山单位全维持成本（AISC，USD/oz 或 RMB/g）、加纳权利金税率变化及紫金入主后2027年降本目标"
+    }
+  ],
+  "v25_pdf_calibration": {
+    "calibrated_at": "2026-12-21 19:31:16",
+    "filings_parsed": [
+      "601899.SH 2026H1 & 2026Q3",
+      "600547.SH 2026H1 & 2026Q3",
+      "600988.SH 2026H1 & 2026Q3",
+      "000975.SZ 2026H1",
+      "600489.SH 2026H1"
+    ],
+    "pending_hk_filings": [
+      "01818.HK (招金矿业)",
+      "02259.HK (紫金黄金国际)",
+      "03330.HK (灵宝黄金)",
+      "03939.HK (万国黄金集团)"
+    ],
+    "audit_diff": {
+      "紫金矿业": {
+        "before": {
+          "fcf_be_usd_oz": 1738.0,
+          "implied_gold_a_usd_oz": 3063.0,
+          "implied_gold_h_usd_oz": 3177.0,
+          "base_3750_np_yi": 643.5,
+          "np_sensitivity_plus_10pct_gold_pct": 7.54
+        },
+        "after_pdf": {
+          "fcf_be_usd_oz": 1805.0,
+          "implied_gold_a_usd_oz": 3130.0,
+          "implied_gold_h_usd_oz": 3245.0,
+          "base_3750_np_yi": 634.8,
+          "np_sensitivity_plus_10pct_gold_pct": 7.65
+        },
+        "pdf_note": "26Q3官方:9M26矿产金70t(+8%),金锭成本¥356.96/g,金精矿¥207.60/g,Q3加权¥313.03/g;26H1年化D&A¥165.8亿"
+      },
+      "山东黄金": {
+        "before": {
+          "fcf_be_usd_oz": 3254.0,
+          "implied_gold_a_usd_oz": 4536.0,
+          "implied_gold_h_usd_oz": 4074.0,
+          "base_3750_np_yi": 42.8,
+          "np_sensitivity_plus_10pct_gold_pct": 30.31
+        },
+        "after_pdf": {
+          "fcf_be_usd_oz": 3231.0,
+          "implied_gold_a_usd_oz": 4634.0,
+          "implied_gold_h_usd_oz": 4152.0,
+          "base_3750_np_yi": 40.8,
+          "np_sensitivity_plus_10pct_gold_pct": 30.47
+        },
+        "pdf_note": "26Q3官方:9M26自产金26.21t(-30.63%),永续债息¥3.72亿,东海证券损¥7.05亿;26H1官方年化D&A¥65.4亿"
+      },
+      "赤峰黄金": {
+        "before": {
+          "fcf_be_usd_oz": 2658.0,
+          "implied_gold_a_usd_oz": 4731.0,
+          "implied_gold_h_usd_oz": 4550.0,
+          "base_3750_np_yi": 32.8,
+          "np_sensitivity_plus_10pct_gold_pct": 23.53
+        },
+        "after_pdf": {
+          "fcf_be_usd_oz": 3348.0,
+          "implied_gold_a_usd_oz": 5405.0,
+          "implied_gold_h_usd_oz": 5184.0,
+          "base_3750_np_yi": 25.1,
+          "np_sensitivity_plus_10pct_gold_pct": 25.14
+        },
+        "pdf_note": "26Q3官方:9M26自产金8.91t(-16.78%),全年目标下调12.5-13t;AISC ¥494.31/g(+38.71%),瓦萨$2788.69/oz;年化D&A¥10.4亿"
+      },
+      "山金国际": {
+        "before": {
+          "fcf_be_usd_oz": 2145.0,
+          "implied_gold_a_usd_oz": 4267.0,
+          "implied_gold_h_usd_oz": null,
+          "base_3750_np_yi": 40.2,
+          "np_sensitivity_plus_10pct_gold_pct": 15.35
+        },
+        "after_pdf": {
+          "fcf_be_usd_oz": 2072.0,
+          "implied_gold_a_usd_oz": 4754.0,
+          "implied_gold_h_usd_oz": null,
+          "base_3750_np_yi": 36.5,
+          "np_sensitivity_plus_10pct_gold_pct": 12.5
+        },
+        "pdf_note": "26H1官方:矿产金3.26t(年化6.5t),摊销后营业成本仅¥163.69/g(毛利率83.81%),年化D&A¥6.1亿"
+      },
+      "中金黄金": {
+        "before": {
+          "fcf_be_usd_oz": 1797.0,
+          "implied_gold_a_usd_oz": 3710.0,
+          "implied_gold_h_usd_oz": null,
+          "base_3750_np_yi": 68.4,
+          "np_sensitivity_plus_10pct_gold_pct": 15.06
+        },
+        "after_pdf": {
+          "fcf_be_usd_oz": 1702.0,
+          "implied_gold_a_usd_oz": 3751.0,
+          "implied_gold_h_usd_oz": null,
+          "base_3750_np_yi": 67.3,
+          "np_sensitivity_plus_10pct_gold_pct": 14.97
+        },
+        "pdf_note": "26H1官方:矿产金9.14t,纱岭选矿厂带水试车,年化D&A¥23.4亿,年化CapEx¥38.4亿"
+      }
+    }
+  },
+  "v31_hk_pdf_and_reserves": {
+    "updated_at": "2026-12-21 19:58:05",
+    "hk_filings_parsed": [
+      "01818.HK 2026 Interim Report (57p)",
+      "02259.HK 2026 Interim Report (66p)",
+      "03330.HK 2026 Interim Report (65p)",
+      "03939.HK 2026 Interim Report (49p)"
+    ],
+    "hk_26h1_actuals": {
+      "02259.HK": {
+        "name": "紫金黄金国际",
+        "currency": "USD",
+        "gold_prod_t": 27.3,
+        "revenue_yi": 39.87,
+        "np_attr_yi": 14.51,
+        "ocf_yi": 17.98,
+        "capex_yi": 3.8,
+        "da_yi": 4.09,
+        "aisc_usd_oz": 1678.0,
+        "cash_yi": 38.69,
+        "interest_debt_yi": 4.3,
+        "debt_ratio_pct": 26.0,
+        "interim_dps_hkd": 1.5
+      },
+      "01818.HK": {
+        "name": "招金矿业",
+        "currency": "RMB",
+        "revenue_yi": 90.22,
+        "np_attr_yi": 15.78,
+        "minority_pct": 25.0,
+        "ocf_yi": 49.32,
+        "capex_yi": 14.77,
+        "da_yi": 8.12,
+        "domestic_cost_rmb_g": 322.97,
+        "domestic_cost_yoy_pct": 49.39,
+        "overseas_cost_usd_oz": 1838.04,
+        "cash_yi": 46.09,
+        "st_interest_debt_yi": 101.15,
+        "total_interest_debt_yi": 185.39,
+        "perpetual_bond_yi": 53.93,
+        "h1_new_resource_t": 28.46
+      },
+      "03330.HK": {
+        "name": "灵宝黄金",
+        "currency": "RMB",
+        "mining_gold_prod_t": 2.977,
+        "total_ingot_t": 6.891,
+        "revenue_yi": 79.88,
+        "mining_rev_yi": 26.39,
+        "mining_profit_yi": 13.87,
+        "np_attr_yi": 9.72,
+        "cb_fv_loss_yi": 2.49,
+        "ocf_yi": 19.31,
+        "capex_ex_ma_yi": 7.5,
+        "da_yi": 2.07,
+        "cash_yi": 12.78,
+        "restricted_cash_yi": 8.38,
+        "st_debt_yi": 25.65,
+        "total_debt_yi": 39.78,
+        "total_resource_t": 366.0
+      },
+      "03939.HK": {
+        "name": "万国黄金集团",
+        "currency": "RMB",
+        "revenue_yi": 18.63,
+        "gross_margin_pct": 77.3,
+        "np_attr_yi": 9.05,
+        "ocf_yi": 7.09,
+        "capex_yi": 7.8,
+        "da_yi": 0.62,
+        "gold_ridge_ingot_kg": 1161.3,
+        "gold_ridge_sold_au_kg": 1522.0,
+        "gold_ridge_head_grade_g_t": 1.33,
+        "gold_ridge_ore_cash_cost_rmb_t": 155.1,
+        "cash_plus_liquid_yi": 23.52,
+        "total_debt_yi": 1.23,
+        "interim_dps_hkd": 0.06
+      }
+    },
+    "reserve_and_grade_matrix_9co": {
+      "fx_usdcny": 6.703,
+      "fx_hkdcny": 0.8556,
+      "g_per_oz": 31.1035,
+      "spot_usd_oz": 3628.45,
+      "companies": [
+        {
+          "name": "紫金矿业(A)",
+          "code": "601899.SH",
+          "res_t": 4610.0,
+          "rsv_t": 1996.0,
+          "rsv_res_pct": 43.3,
+          "lom_rsv_yr": 22.3,
+          "mv_res_usd_oz": 670,
+          "mv_rsv_usd_oz": 1547,
+          "multi_metal": true
+        },
+        {
+          "name": "紫金矿业(H)",
+          "code": "02899.HK",
+          "res_t": 4610.0,
+          "rsv_t": 1996.0,
+          "rsv_res_pct": 43.3,
+          "lom_rsv_yr": 22.3,
+          "mv_res_usd_oz": 573,
+          "mv_rsv_usd_oz": 1324,
+          "multi_metal": true
+        },
+        {
+          "name": "紫金黄金国际",
+          "code": "02259.HK",
+          "res_t": 1972.0,
+          "rsv_t": 917.0,
+          "rsv_res_pct": 46.5,
+          "lom_rsv_yr": 16.8,
+          "mv_res_usd_oz": 656,
+          "mv_rsv_usd_oz": 1411,
+          "multi_metal": false
+        },
+        {
+          "name": "山东黄金(A)",
+          "code": "600547.SH",
+          "res_t": 2054.33,
+          "rsv_t": 776.44,
+          "rsv_res_pct": 37.8,
+          "lom_rsv_yr": 15.9,
+          "mv_res_usd_oz": 253,
+          "mv_rsv_usd_oz": 670,
+          "multi_metal": false
+        },
+        {
+          "name": "山东黄金(H)",
+          "code": "01787.HK",
+          "res_t": 2054.33,
+          "rsv_t": 776.44,
+          "rsv_res_pct": 37.8,
+          "lom_rsv_yr": 15.9,
+          "mv_res_usd_oz": 147,
+          "mv_rsv_usd_oz": 388,
+          "multi_metal": false
+        },
+        {
+          "name": "招金矿业",
+          "code": "01818.HK",
+          "res_t": 1504.68,
+          "rsv_t": 521.24,
+          "rsv_res_pct": 34.6,
+          "lom_rsv_yr": 26.3,
+          "mv_res_usd_oz": 155,
+          "mv_rsv_usd_oz": 448,
+          "multi_metal": false
+        },
+        {
+          "name": "中金黄金(A)",
+          "code": "600489.SH",
+          "res_t": 917.35,
+          "rsv_t": null,
+          "rsv_res_pct": null,
+          "lom_rsv_yr": null,
+          "mv_res_usd_oz": 477,
+          "mv_rsv_usd_oz": null,
+          "multi_metal": true
+        },
+        {
+          "name": "赤峰黄金(A)",
+          "code": "600988.SH",
+          "res_t": 512.0,
+          "rsv_t": 106.0,
+          "rsv_res_pct": 20.7,
+          "lom_rsv_yr": 8.3,
+          "mv_res_usd_oz": 720,
+          "mv_rsv_usd_oz": 3475,
+          "multi_metal": false
+        },
+        {
+          "name": "赤峰黄金(H)",
+          "code": "06693.HK",
+          "res_t": 512.0,
+          "rsv_t": 106.0,
+          "rsv_res_pct": 20.7,
+          "lom_rsv_yr": 8.3,
+          "mv_res_usd_oz": 535,
+          "mv_rsv_usd_oz": 2585,
+          "multi_metal": false
+        },
+        {
+          "name": "万国黄金集团",
+          "code": "03939.HK",
+          "res_t": 367.0,
+          "rsv_t": 241.9,
+          "rsv_res_pct": 65.9,
+          "lom_rsv_yr": 79.6,
+          "mv_res_usd_oz": 609,
+          "mv_rsv_usd_oz": 923,
+          "multi_metal": false
+        },
+        {
+          "name": "灵宝黄金",
+          "code": "03330.HK",
+          "res_t": 366.0,
+          "rsv_t": null,
+          "rsv_res_pct": null,
+          "lom_rsv_yr": null,
+          "mv_res_usd_oz": 215,
+          "mv_rsv_usd_oz": null,
+          "multi_metal": false
+        },
+        {
+          "name": "山金国际(A)",
+          "code": "000975.SZ",
+          "res_t": 280.94,
+          "rsv_t": 149.5,
+          "rsv_res_pct": 53.2,
+          "lom_rsv_yr": 22.9,
+          "mv_res_usd_oz": 1207,
+          "mv_rsv_usd_oz": 2269,
+          "multi_metal": false
+        }
+      ]
+    }
+  },
+  "v32_four_new_anchors": {
+    "updated_at": "2026-12-21 20:08:31",
+    "data_sources": "公开权威源核验（sge.com.cn / iShares / SPDR GLD / CFTC COT / CME）",
+    "gld_slv_physical_holdings": {
+      "gld_date": "2026-12-21",
+      "gld_tonnes": 1039.2,
+      "gld_1d_change_tonnes": 14.24,
+      "gld_2025_yearend_tonnes": 1070.56,
+      "gld_ytd_change_tonnes": -31.36,
+      "gld_ytd_change_pct": -2.93,
+      "gld_note": "2026-12-21 单日暴增 +14.24t（2026 全年最大单日增持），但 YTD 仍净流出 31.36t；需连续 3–5 日确认趋势回流",
+      "slv_date": "2026-12-18",
+      "slv_tonnes": 15447.48,
+      "slv_moz": 500.17
+    },
+    "sge_premium": {
+      "date": "2026-12-18",
+      "sge_au9999_close_rmb_g": 792.82,
+      "sge_au9999_1221_close_rmb_g": 789.58,
+      "london_spot_usd_oz": 3628.45,
+      "fx_usdcny": 6.703,
+      "london_spot_rmb_g": 781.95,
+      "spread_rmb_g": 10.87,
+      "spread_usd_oz": 50.44,
+      "spread_pct": 1.39,
+      "status": "温和健康正溢价（非狂热抢筹亦非折价）",
+      "data_audit_note": "排雷记录：wind_parsed.gold.sge_rmb_g=888.12 与 sge.com.cn 官方收盘 792.82 相差 +95.30元/克，判定为错期/脏字段，本表以官方 792.82 为准"
+    },
+    "copper_gold_and_oil_gold": {
+      "comex_copper_hg_mid_usd_lb": 5.45,
+      "comex_copper_range_usd_lb": "5.35–5.55",
+      "copper_gold_ratio_lb_oz_x1000": 1.502,
+      "gold_copper_lb_per_oz": 665.8,
+      "wti_clf27_mid_usd_bbl": 79.0,
+      "wti_range_usd_bbl": "77–81",
+      "gold_oil_ratio_bbl_per_oz": 45.9,
+      "oil_gold_x100": 2.18,
+      "signal": "金油比 45.9 桶/盎司显著高于长期中枢（15–20），矿企成本暂未遭能源通胀系统性吞噬；铜金比 1.502 未触发衰退级急跌警报"
+    },
+    "cftc_managed_money_gold": {
+      "latest_week": "2026-12-16",
+      "net_long_contracts": 106910,
+      "wow_change": -719,
+      "pct_open_interest_approx": 29.0,
+      "recent_3w": [
+        {
+          "date": "2026-12-01",
+          "net_long": 92294
+        },
+        {
+          "date": "2026-12-08",
+          "net_long": 98851
+        },
+        {
+          "date": "2026-12-16",
+          "net_long": 106910
+        }
+      ],
+      "range_2025_2026_low": 90000,
+      "range_2025_2026_high": 160000,
+      "historical_peak_approx": 300000,
+      "status": "中性偏低（筹码不拥挤，无极端踩踏风险）"
+    }
+  }
+}

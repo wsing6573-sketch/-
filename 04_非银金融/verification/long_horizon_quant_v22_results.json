@@ -1,0 +1,383 @@
+{
+  "generated_at": "2026-12-20T21:17:56.598612",
+  "data_source": "Local MarketDataVault/backtest_panel (2016-01-01 to 2026-12-09)",
+  "tail_correlation_10y": [
+    {
+      "pair": "广发证券 vs 中国人保",
+      "start": "2018-11-19",
+      "end": "2026-12-09",
+      "n_days": 1955,
+      "n_down_days": 140,
+      "full_corr": 0.557,
+      "calm_corr": 0.393,
+      "downside_tail_corr_hs_le_m15": 0.561,
+      "upside_tail_corr_hs_ge_p15": 0.493,
+      "tail_jump": 0.168
+    },
+    {
+      "pair": "广发证券 vs 中国平安",
+      "start": "2016-01-04",
+      "end": "2026-12-09",
+      "n_days": 2656,
+      "n_down_days": 191,
+      "full_corr": 0.555,
+      "calm_corr": 0.36,
+      "downside_tail_corr_hs_le_m15": 0.366,
+      "upside_tail_corr_hs_ge_p15": 0.438,
+      "tail_jump": 0.006
+    },
+    {
+      "pair": "广发证券 vs 国泰海通",
+      "start": "2016-01-04",
+      "end": "2026-12-09",
+      "n_days": 2637,
+      "n_down_days": 190,
+      "full_corr": 0.759,
+      "calm_corr": 0.641,
+      "downside_tail_corr_hs_le_m15": 0.683,
+      "upside_tail_corr_hs_ge_p15": 0.7,
+      "tail_jump": 0.043
+    },
+    {
+      "pair": "广发证券 vs 新华保险",
+      "start": "2016-01-04",
+      "end": "2026-12-09",
+      "n_days": 2656,
+      "n_down_days": 191,
+      "full_corr": 0.614,
+      "calm_corr": 0.423,
+      "downside_tail_corr_hs_le_m15": 0.629,
+      "upside_tail_corr_hs_ge_p15": 0.457,
+      "tail_jump": 0.206
+    },
+    {
+      "pair": "中国人保 vs 中国平安",
+      "start": "2018-11-19",
+      "end": "2026-12-09",
+      "n_days": 1955,
+      "n_down_days": 140,
+      "full_corr": 0.645,
+      "calm_corr": 0.515,
+      "downside_tail_corr_hs_le_m15": 0.612,
+      "upside_tail_corr_hs_ge_p15": 0.696,
+      "tail_jump": 0.097
+    },
+    {
+      "pair": "中国平安 vs 新华保险",
+      "start": "2016-01-04",
+      "end": "2026-12-09",
+      "n_days": 2656,
+      "n_down_days": 191,
+      "full_corr": 0.78,
+      "calm_corr": 0.693,
+      "downside_tail_corr_hs_le_m15": 0.664,
+      "upside_tail_corr_hs_ge_p15": 0.762,
+      "tail_jump": -0.029
+    }
+  ],
+  "hedge_ratio_grid": {
+    "广发证券 + 中国平安 (2016–2026)": [
+      {
+        "days": 2656,
+        "start": "2016-01-04",
+        "end": "2026-12-09",
+        "cagr_pct": 2.72,
+        "ann_vol_pct": 32.27,
+        "sharpe_0rf": 0.24,
+        "max_dd_pct": -53.41,
+        "weight_broker": 1.0,
+        "weight_insurer": 0.0
+      },
+      {
+        "days": 2656,
+        "start": "2016-01-04",
+        "end": "2026-12-09",
+        "cagr_pct": 5.73,
+        "ann_vol_pct": 26.7,
+        "sharpe_0rf": 0.34,
+        "max_dd_pct": -38.27,
+        "weight_broker": 0.6,
+        "weight_insurer": 0.4
+      },
+      {
+        "days": 2656,
+        "start": "2016-01-04",
+        "end": "2026-12-09",
+        "cagr_pct": 6.29,
+        "ann_vol_pct": 25.89,
+        "sharpe_0rf": 0.36,
+        "max_dd_pct": -38.99,
+        "weight_broker": 0.5,
+        "weight_insurer": 0.5
+      },
+      {
+        "days": 2656,
+        "start": "2016-01-04",
+        "end": "2026-12-09",
+        "cagr_pct": 6.77,
+        "ann_vol_pct": 25.36,
+        "sharpe_0rf": 0.38,
+        "max_dd_pct": -43.04,
+        "weight_broker": 0.4,
+        "weight_insurer": 0.6
+      },
+      {
+        "days": 2656,
+        "start": "2016-01-04",
+        "end": "2026-12-09",
+        "cagr_pct": 7.86,
+        "ann_vol_pct": 26.35,
+        "sharpe_0rf": 0.42,
+        "max_dd_pct": -57.68,
+        "weight_broker": 0.0,
+        "weight_insurer": 1.0
+      }
+    ],
+    "广发证券 + 中国人保 (2019–2026)": [
+      {
+        "days": 1925,
+        "start": "2019-01-02",
+        "end": "2026-12-09",
+        "cagr_pct": 8.2,
+        "ann_vol_pct": 33.17,
+        "sharpe_0rf": 0.4,
+        "max_dd_pct": -53.41,
+        "weight_broker": 1.0,
+        "weight_insurer": 0.0
+      },
+      {
+        "days": 1925,
+        "start": "2019-01-02",
+        "end": "2026-12-09",
+        "cagr_pct": 8.66,
+        "ann_vol_pct": 28.7,
+        "sharpe_0rf": 0.43,
+        "max_dd_pct": -37.65,
+        "weight_broker": 0.6,
+        "weight_insurer": 0.4
+      },
+      {
+        "days": 1925,
+        "start": "2019-01-02",
+        "end": "2026-12-09",
+        "cagr_pct": 8.55,
+        "ann_vol_pct": 28.23,
+        "sharpe_0rf": 0.43,
+        "max_dd_pct": -42.92,
+        "weight_broker": 0.5,
+        "weight_insurer": 0.5
+      },
+      {
+        "days": 1925,
+        "start": "2019-01-02",
+        "end": "2026-12-09",
+        "cagr_pct": 8.36,
+        "ann_vol_pct": 28.04,
+        "sharpe_0rf": 0.43,
+        "max_dd_pct": -48.0,
+        "weight_broker": 0.4,
+        "weight_insurer": 0.6
+      },
+      {
+        "days": 1925,
+        "start": "2019-01-02",
+        "end": "2026-12-09",
+        "cagr_pct": 6.7,
+        "ann_vol_pct": 30.21,
+        "sharpe_0rf": 0.36,
+        "max_dd_pct": -65.16,
+        "weight_broker": 0.0,
+        "weight_insurer": 1.0
+      }
+    ]
+  },
+  "oos_ma20_validation": {
+    "2016-2020 (前5年样本外)": {
+      "sweet_0_12": {
+        "n": 987,
+        "win_rate_pct": 44.3,
+        "mean_exc60_pct": -0.82,
+        "median_exc60_pct": -1.1
+      },
+      "below_m15": {
+        "n": 686,
+        "win_rate_pct": 50.7,
+        "mean_exc60_pct": 0.97,
+        "median_exc60_pct": 0.09
+      },
+      "over_p15": {
+        "n": 31,
+        "win_rate_pct": 32.3,
+        "mean_exc60_pct": -4.23,
+        "median_exc60_pct": -8.84
+      }
+    },
+    "2021-2026 (后5年样本内)": {
+      "sweet_0_12": {
+        "n": 1141,
+        "win_rate_pct": 55.1,
+        "mean_exc60_pct": 2.04,
+        "median_exc60_pct": 1.17
+      },
+      "below_m15": {
+        "n": 940,
+        "win_rate_pct": 57.8,
+        "mean_exc60_pct": 2.53,
+        "median_exc60_pct": 2.21
+      },
+      "over_p15": {
+        "n": 19,
+        "win_rate_pct": 36.8,
+        "mean_exc60_pct": 0.21,
+        "median_exc60_pct": -2.08
+      }
+    },
+    "2016-2026 (全10年合并)": {
+      "sweet_0_12": {
+        "n": 2133,
+        "win_rate_pct": 49.1,
+        "mean_exc60_pct": 0.62,
+        "median_exc60_pct": -0.2
+      },
+      "below_m15": {
+        "n": 1612,
+        "win_rate_pct": 54.3,
+        "mean_exc60_pct": 1.94,
+        "median_exc60_pct": 1.06
+      },
+      "over_p15": {
+        "n": 53,
+        "win_rate_pct": 39.6,
+        "mean_exc60_pct": -1.74,
+        "median_exc60_pct": -2.9
+      }
+    }
+  },
+  "oos_adt_broker_validation": {
+    "2016-2020 (前5年样本外)": {
+      "adt_surge_ge_115": {
+        "n": 220,
+        "win_rate_pct": 26.4,
+        "mean_exc60_pct": -4.02
+      },
+      "adt_compress_le_085": {
+        "n": 200,
+        "win_rate_pct": 36.0,
+        "mean_exc60_pct": -2.49
+      }
+    },
+    "2021-2026 (后5年样本内)": {
+      "adt_surge_ge_115": {
+        "n": 223,
+        "win_rate_pct": 48.4,
+        "mean_exc60_pct": -0.68
+      },
+      "adt_compress_le_085": {
+        "n": 164,
+        "win_rate_pct": 61.6,
+        "mean_exc60_pct": 3.27
+      }
+    },
+    "2016-2026 (全10年合并)": {
+      "adt_surge_ge_115": {
+        "n": 451,
+        "win_rate_pct": 38.4,
+        "mean_exc60_pct": -2.14
+      },
+      "adt_compress_le_085": {
+        "n": 355,
+        "win_rate_pct": 45.9,
+        "mean_exc60_pct": -0.18
+      }
+    }
+  },
+  "ev_cut_event_study": [
+    {
+      "event": "2017年3月 (2016年报: 5.5%→5.0%)",
+      "anchor_date": "2017-03-31",
+      "avg_pre20d_exc_pct": -0.46,
+      "avg_post20d_exc_pct": 4.29,
+      "avg_post60d_exc_pct": 15.66,
+      "per_stock": {
+        "中国平安": {
+          "pre20d_exc": 2.42,
+          "post20d_exc": 3.92,
+          "post60d_exc": 27.95
+        },
+        "中国太保": {
+          "pre20d_exc": 1.46,
+          "post20d_exc": 1.09,
+          "post60d_exc": 17.43
+        },
+        "中国人寿": {
+          "pre20d_exc": -0.79,
+          "post20d_exc": 2.94,
+          "post60d_exc": 1.49
+        },
+        "新华保险": {
+          "pre20d_exc": -4.91,
+          "post20d_exc": 9.22,
+          "post60d_exc": 15.75
+        }
+      }
+    },
+    {
+      "event": "2024年3月 (2023年报: 5.0%→4.5%)",
+      "anchor_date": "2024-03-29",
+      "avg_pre20d_exc_pct": -7.22,
+      "avg_post20d_exc_pct": 4.79,
+      "avg_post60d_exc_pct": 11.52,
+      "per_stock": {
+        "中国平安": {
+          "pre20d_exc": -5.06,
+          "post20d_exc": -0.54,
+          "post60d_exc": 3.66
+        },
+        "中国太保": {
+          "pre20d_exc": -8.96,
+          "post20d_exc": 10.26,
+          "post60d_exc": 25.75
+        },
+        "中国人寿": {
+          "pre20d_exc": -4.82,
+          "post20d_exc": 5.67,
+          "post60d_exc": 11.67
+        },
+        "新华保险": {
+          "pre20d_exc": -10.04,
+          "post20d_exc": 3.75,
+          "post60d_exc": 5.02
+        }
+      }
+    },
+    {
+      "event": "2025年3月 (2024年报: 4.5%→4.0%)",
+      "anchor_date": "2025-03-28",
+      "avg_pre20d_exc_pct": 2.46,
+      "avg_post20d_exc_pct": -0.94,
+      "avg_post60d_exc_pct": 11.37,
+      "per_stock": {
+        "中国平安": {
+          "pre20d_exc": 2.5,
+          "post20d_exc": 1.97,
+          "post60d_exc": 9.45
+        },
+        "中国太保": {
+          "pre20d_exc": 3.46,
+          "post20d_exc": -1.78,
+          "post60d_exc": 14.83
+        },
+        "中国人寿": {
+          "pre20d_exc": -3.54,
+          "post20d_exc": -0.27,
+          "post60d_exc": 8.78
+        },
+        "新华保险": {
+          "pre20d_exc": 7.44,
+          "post20d_exc": -3.66,
+          "post60d_exc": 12.44
+        }
+      }
+    }
+  ]
+}

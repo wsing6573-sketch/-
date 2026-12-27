@@ -1,0 +1,774 @@
+{
+  "generated_at": "2026-12-20T11:21:54.915449",
+  "claims_count": 33,
+  "bonds": {
+    "cn10_2026_12_16": 1.5018,
+    "cn10_2026_12_01": 1.5626,
+    "cn10_2026_09_30": 1.6822,
+    "cn10_2025_mean": 1.7437,
+    "cn10_2026_1_11m_mean": 1.735,
+    "cn10_latest": {
+      "date": "2026-12-18",
+      "val": 1.5054
+    },
+    "cn30_latest": {
+      "date": "2026-12-18",
+      "val": 1.9665
+    },
+    "us10_latest": {
+      "date": "2026-12-18",
+      "val": 4.98
+    }
+  },
+  "ashare_adt": {
+    "error": "index_sh_em failed: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); index_sz_em failed: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "exchange_recent_daily_yi": {
+      "2026-12-16": {
+        "sh_yi": 6630.1,
+        "sz_yi": 7405.86,
+        "total_yi": 14035.96
+      },
+      "2026-12-17": {
+        "sh_yi": 6249.94,
+        "sz_yi": 7279.66,
+        "total_yi": 13529.6
+      },
+      "2026-12-18": {
+        "sh_yi": 6211.12,
+        "sz_yi": 7270.6,
+        "total_yi": 13481.72
+      }
+    }
+  },
+  "margin": {
+    "avg_26h1_tot_yi": 27380.7,
+    "avg_26h1_yoy_pct": 50.18,
+    "peak_2606_tot_yi": 30237.37,
+    "latest": {
+      "date": "2026-11-05",
+      "rz_yi": 22709.78,
+      "tot_yi": 22997.88
+    },
+    "recent": {}
+  },
+  "hk_indices_fx": {
+    "hsi": {
+      "date": "2026-12-18",
+      "close": 22006.64063,
+      "source": "AKShare Sina"
+    },
+    "hsahp": {
+      "date": "2026-12-18",
+      "close": 135.4,
+      "source": "AKShare Sina"
+    },
+    "hkd_cny": {
+      "rate": 0.85591,
+      "date": "2026-12-18",
+      "source": "AKShare currency_boc_sina (央行中间价)"
+    }
+  },
+  "hk_stocks": {
+    "02328": {
+      "name": "中国财险",
+      "latest_date": "2026-12-18",
+      "latest_close": 16.69,
+      "oct_end_close": 16.28,
+      "source": "AKShare Sina"
+    },
+    "02318": {
+      "name": "中国平安H",
+      "latest_date": "2026-12-18",
+      "latest_close": 49.62,
+      "oct_end_close": 49.74,
+      "source": "AKShare Sina"
+    },
+    "02601": {
+      "name": "中国太保H",
+      "latest_date": "2026-12-18",
+      "latest_close": 25.98,
+      "oct_end_close": 26.22,
+      "source": "AKShare Sina"
+    },
+    "02628": {
+      "name": "中国人寿H",
+      "latest_date": "2026-12-18",
+      "latest_close": 22.02,
+      "oct_end_close": 23.88,
+      "source": "AKShare Sina"
+    },
+    "01336": {
+      "name": "新华保险H",
+      "latest_date": "2026-12-18",
+      "latest_close": 34.26,
+      "oct_end_close": 38.84,
+      "source": "AKShare Sina"
+    },
+    "06030": {
+      "name": "中信证券H",
+      "latest_date": "2026-12-18",
+      "latest_close": 20.18,
+      "oct_end_close": 19.88,
+      "source": "AKShare Sina"
+    },
+    "02611": {
+      "name": "国泰海通H",
+      "latest_date": "2026-12-18",
+      "latest_close": 11.26,
+      "oct_end_close": 13.02,
+      "source": "AKShare Sina"
+    },
+    "01776": {
+      "name": "广发证券H",
+      "latest_date": "2026-12-18",
+      "latest_close": 15.26,
+      "oct_end_close": 15.64,
+      "source": "AKShare Sina"
+    }
+  },
+  "ah_premiums_dual_fx": [
+    {
+      "name": "中国人寿",
+      "a_code": "601628.SH",
+      "h_code": "02628",
+      "a_close_2026_12_18": 34.5,
+      "h_close_latest": 22.02,
+      "h_date": "2026-12-18",
+      "claimed_premium_pct": 84.6,
+      "calc_premium_report_fx_08531_pct": 83.65,
+      "calc_premium_actual_fx_pct": 83.05,
+      "diff_vs_actual_fx_pct": -1.55
+    },
+    {
+      "name": "新华保险",
+      "a_code": "601336.SH",
+      "h_code": "01336",
+      "a_close_2026_12_18": 52.14,
+      "h_close_latest": 34.26,
+      "h_date": "2026-12-18",
+      "claimed_premium_pct": 74.8,
+      "calc_premium_report_fx_08531_pct": 78.4,
+      "calc_premium_actual_fx_pct": 77.81,
+      "diff_vs_actual_fx_pct": 3.01
+    },
+    {
+      "name": "国泰海通",
+      "a_code": "601211.SH",
+      "h_code": "02611",
+      "a_close_2026_12_18": 14.91,
+      "h_close_latest": 11.26,
+      "h_date": "2026-12-18",
+      "claimed_premium_pct": 51.9,
+      "calc_premium_report_fx_08531_pct": 55.22,
+      "calc_premium_actual_fx_pct": 54.71,
+      "diff_vs_actual_fx_pct": 2.81
+    },
+    {
+      "name": "广发证券",
+      "a_code": "000776.SZ",
+      "h_code": "01776",
+      "a_close_2026_12_18": 19.05,
+      "h_close_latest": 15.26,
+      "h_date": "2026-12-18",
+      "claimed_premium_pct": 47.4,
+      "calc_premium_report_fx_08531_pct": 46.33,
+      "calc_premium_actual_fx_pct": 45.85,
+      "diff_vs_actual_fx_pct": -1.55
+    },
+    {
+      "name": "中信证券",
+      "a_code": "600030.SH",
+      "h_code": "06030",
+      "a_close_2026_12_18": 25.15,
+      "h_close_latest": 20.18,
+      "h_date": "2026-12-18",
+      "claimed_premium_pct": 45.2,
+      "calc_premium_report_fx_08531_pct": 46.09,
+      "calc_premium_actual_fx_pct": 45.61,
+      "diff_vs_actual_fx_pct": 0.41
+    },
+    {
+      "name": "中国平安",
+      "a_code": "601318.SH",
+      "h_code": "02318",
+      "a_close_2026_12_18": 53.69,
+      "h_close_latest": 49.62,
+      "h_date": "2026-12-18",
+      "claimed_premium_pct": 25.7,
+      "calc_premium_report_fx_08531_pct": 26.83,
+      "calc_premium_actual_fx_pct": 26.42,
+      "diff_vs_actual_fx_pct": 0.72
+    },
+    {
+      "name": "中国太保(补充)",
+      "a_code": "601601.SH",
+      "h_code": "02601",
+      "a_close_2026_12_18": 31.03,
+      "h_close_latest": 25.98,
+      "h_date": "2026-12-18",
+      "claimed_premium_pct": null,
+      "calc_premium_report_fx_08531_pct": 40.0,
+      "calc_premium_actual_fx_pct": 39.55,
+      "diff_vs_actual_fx_pct": null
+    }
+  ],
+  "eastmoney_and_reports": {
+    "300059_price": {
+      "close_2026_12_17": 17.88,
+      "latest_date": "2026-12-18",
+      "latest_close": 17.94,
+      "source": "AKShare Sina"
+    },
+    "yjbb_9m26": {
+      "601688": {
+        "name": "华泰证券",
+        "rev_yi": 317.48,
+        "rev_yoy": 17.03,
+        "np_yi": 150.41,
+        "np_yoy": 18.13,
+        "bvps": 20.0531,
+        "roe": 8.08
+      },
+      "601628": {
+        "name": "中国人寿",
+        "rev_yi": 3678.12,
+        "rev_yoy": -31.62,
+        "np_yi": 894.3,
+        "np_yoy": -46.7,
+        "bvps": 23.0605,
+        "roe": 14.16
+      },
+      "601336": {
+        "name": "新华保险",
+        "rev_yi": 851.74,
+        "rev_yoy": -37.94,
+        "np_yi": 222.82,
+        "np_yoy": -32.2,
+        "bvps": 41.3042,
+        "roe": 18.37
+      },
+      "601319": {
+        "name": "中国人保",
+        "rev_yi": 5119.95,
+        "rev_yoy": -1.7,
+        "np_yi": 318.17,
+        "np_yoy": -32.0,
+        "bvps": 7.5971,
+        "roe": 9.8
+      },
+      "601211": {
+        "name": "国泰海通",
+        "rev_yi": 589.76,
+        "rev_yoy": 28.51,
+        "np_yi": 248.85,
+        "np_yoy": 12.73,
+        "bvps": 18.6702,
+        "roe": 7.47
+      },
+      "000776": {
+        "name": "广发证券",
+        "rev_yi": 370.56,
+        "rev_yoy": 41.63,
+        "np_yi": 160.27,
+        "np_yoy": 46.58,
+        "bvps": 18.0325,
+        "roe": 10.95
+      },
+      "601601": {
+        "name": "中国太保",
+        "rev_yi": 2915.64,
+        "rev_yoy": -15.47,
+        "np_yi": 364.03,
+        "np_yoy": -20.3,
+        "bvps": 34.3187,
+        "roe": 11.4
+      },
+      "601318": {
+        "name": "中国平安",
+        "rev_yi": 7281.34,
+        "rev_yoy": -12.58,
+        "np_yi": 966.45,
+        "np_yoy": -27.3,
+        "bvps": 57.6743,
+        "roe": 9.4
+      },
+      "600030": {
+        "name": "中信证券",
+        "rev_yi": 665.9,
+        "rev_yoy": 18.6,
+        "np_yi": 310.22,
+        "np_yoy": 32.66,
+        "bvps": 20.3923,
+        "roe": 10.21
+      },
+      "300059": {
+        "name": "东方财富",
+        "rev_yi": 155.6,
+        "rev_yoy": 34.26,
+        "np_yi": 119.07,
+        "np_yoy": 30.89,
+        "bvps": 6.4718,
+        "roe": 12.28
+      }
+    },
+    "brokers_9m26_agg": {
+      "count": 48,
+      "rev_sum_yi": 5280.41,
+      "np_sum_yi": 2226.18
+    },
+    "yjbb_26h1": {
+      "601688": {
+        "name": "华泰证券",
+        "rev_yi": 236.58,
+        "rev_yoy": 45.86,
+        "np_yi": 116.92,
+        "np_yoy": 54.87,
+        "bvps": 19.8125,
+        "roe": 6.3
+      },
+      "601319": {
+        "name": "中国人保",
+        "rev_yi": 3551.15,
+        "rev_yoy": 9.6,
+        "np_yi": 367.45,
+        "np_yoy": 38.5,
+        "bvps": 7.6913,
+        "roe": 11.2
+      },
+      "000776": {
+        "name": "广发证券",
+        "rev_yi": 268.83,
+        "rev_yoy": 74.59,
+        "np_yi": 116.52,
+        "np_yoy": 80.1,
+        "bvps": 17.655,
+        "roe": 8.08
+      },
+      "601628": {
+        "name": "中国人寿",
+        "rev_yi": 4343.07,
+        "rev_yoy": 81.54,
+        "np_yi": 1344.89,
+        "np_yoy": 228.6,
+        "bvps": 23.4991,
+        "roe": 21.07
+      },
+      "601601": {
+        "name": "中国太保",
+        "rev_yi": 2121.36,
+        "rev_yoy": 5.81,
+        "np_yi": 307.75,
+        "np_yoy": 10.4,
+        "bvps": 33.1805,
+        "roe": 9.7
+      },
+      "601336": {
+        "name": "新华保险",
+        "rev_yi": 832.58,
+        "rev_yoy": 18.87,
+        "np_yi": 227.93,
+        "np_yoy": 54.0,
+        "bvps": 39.6083,
+        "roe": 18.87
+      },
+      "300059": {
+        "name": "东方财富",
+        "rev_yi": 105.05,
+        "rev_yoy": 53.22,
+        "np_yi": 80.64,
+        "np_yoy": 44.85,
+        "bvps": 6.2195,
+        "roe": 8.46
+      },
+      "601318": {
+        "name": "中国平安",
+        "rev_yi": 5751.38,
+        "rev_yoy": 15.01,
+        "np_yi": 925.85,
+        "np_yoy": 36.1,
+        "bvps": 56.7751,
+        "roe": 9.0
+      },
+      "600030": {
+        "name": "中信证券",
+        "rev_yi": 496.92,
+        "rev_yoy": 50.0,
+        "np_yi": 233.43,
+        "np_yoy": 69.6,
+        "bvps": 19.9368,
+        "roe": 7.81
+      },
+      "601211": {
+        "name": "国泰海通",
+        "rev_yi": 471.63,
+        "rev_yoy": 97.56,
+        "np_yi": 202.6,
+        "np_yoy": 28.74,
+        "bvps": 18.7787,
+        "roe": 6.12
+      }
+    },
+    "300059_info_error": "300059_info failed: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  "insurers_5_profit_check": {
+    "601318": {
+      "np_26h1_yi": 925.85,
+      "np_9m26_yi": 966.45,
+      "implied_q3_yi": 40.6
+    },
+    "601319": {
+      "np_26h1_yi": 367.45,
+      "np_9m26_yi": 318.17,
+      "implied_q3_yi": -49.28
+    },
+    "601601": {
+      "np_26h1_yi": 307.75,
+      "np_9m26_yi": 364.03,
+      "implied_q3_yi": 56.28
+    },
+    "601628": {
+      "np_26h1_yi": 1344.89,
+      "np_9m26_yi": 894.3,
+      "implied_q3_yi": -450.59
+    },
+    "601336": {
+      "np_26h1_yi": 227.93,
+      "np_9m26_yi": 222.82,
+      "implied_q3_yi": -5.11
+    },
+    "SUM_5": {
+      "np_26h1_yi": 3173.87,
+      "np_9m26_yi": 2765.77,
+      "implied_q3_yi": -408.1
+    }
+  },
+  "local_vault_9_stocks": {
+    "601318.SH": {
+      "daily_price_2026_12_18": {
+        "as_of_date": "2026-12-18",
+        "close": 53.69,
+        "pct_chg": 0.43,
+        "ma5": 53.75,
+        "ma20": 54.83,
+        "ma60": 53.72,
+        "ma20_dev_pct": -2.08,
+        "20d_chg": -3.19
+      },
+      "fundamentals_wind_2026_12_16": {
+        "code": "601318.SH",
+        "name": "中国平安",
+        "pool_name": "保险与非银金融",
+        "sub_sector": "保险",
+        "_v": 2,
+        "rev_yoy": -12.5827,
+        "deduct_yoy": -35.5,
+        "np_26q3_yi": 966.45,
+        "roe_26q3": 9.4528,
+        "ocf_26q3_yi": 5668.72,
+        "capex_26q3_yi": 52.43,
+        "contract_liab_26q3_yi": 58573.31,
+        "contract_liab_yoy": 9.8158,
+        "pb_lf": 0.9533,
+        "div_yield_ttm": 4.9654,
+        "pe_ttm": 10.1003,
+        "est_np_yoy_2026": -9.9123,
+        "debt_ratio": 89.938,
+        "est_np_yoy_2027": -9.9123,
+        "ocf_to_np": 5.87,
+        "fcf_26q3_yi": 5616.29
+      }
+    },
+    "601319.SH": {
+      "daily_price_2026_12_18": {
+        "as_of_date": "2026-12-18",
+        "close": 6.93,
+        "pct_chg": -0.43,
+        "ma5": 7.04,
+        "ma20": 7.22,
+        "ma60": 7.37,
+        "ma20_dev_pct": -4.02,
+        "20d_chg": -3.35
+      },
+      "fundamentals_wind_2026_12_16": {
+        "code": "601319.SH",
+        "name": "中国人保",
+        "pool_name": "保险与非银金融",
+        "sub_sector": "保险",
+        "_v": 2,
+        "rev_yoy": -1.7265,
+        "deduct_yoy": -31.2,
+        "np_26q3_yi": 318.17,
+        "roe_26q3": 9.8663,
+        "ocf_26q3_yi": 986.08,
+        "capex_26q3_yi": 12.29,
+        "contract_liab_26q3_yi": 13589.68,
+        "contract_liab_yoy": 12.0289,
+        "pb_lf": 0.9657,
+        "div_yield_ttm": 3.527,
+        "pe_ttm": 10.1052,
+        "est_np_yoy_2026": -15.7494,
+        "debt_ratio": 77.981,
+        "est_np_yoy_2027": -15.7494,
+        "ocf_to_np": 3.1,
+        "fcf_26q3_yi": 973.79
+      }
+    },
+    "601601.SH": {
+      "daily_price_2026_12_18": {
+        "as_of_date": "2026-12-18",
+        "close": 31.03,
+        "pct_chg": -1.49,
+        "ma5": 31.64,
+        "ma20": 32.68,
+        "ma60": 31.36,
+        "ma20_dev_pct": -5.05,
+        "20d_chg": -5.91
+      },
+      "fundamentals_wind_2026_12_16": {
+        "code": "601601.SH",
+        "name": "中国太保",
+        "pool_name": "保险与非银金融",
+        "sub_sector": "保险",
+        "_v": 2,
+        "rev_yoy": -15.4652,
+        "deduct_yoy": -19.6,
+        "np_26q3_yi": 364.03,
+        "roe_26q3": 11.5147,
+        "ocf_26q3_yi": 1663.93,
+        "capex_26q3_yi": 15.87,
+        "cip_26q3_yi": 14.86,
+        "contract_liab_26q3_yi": 27126.53,
+        "cip_yoy": -29.2381,
+        "contract_liab_yoy": 10.107,
+        "pb_lf": 0.9753,
+        "div_yield_ttm": 4.7489,
+        "pe_ttm": 7.1944,
+        "est_np_yoy_2026": -9.6117,
+        "debt_ratio": 89.7417,
+        "est_np_yoy_2027": -9.6117,
+        "ocf_to_np": 4.57,
+        "fcf_26q3_yi": 1648.06
+      }
+    },
+    "601628.SH": {
+      "daily_price_2026_12_18": {
+        "as_of_date": "2026-12-18",
+        "close": 34.5,
+        "pct_chg": 0.23,
+        "ma5": 34.67,
+        "ma20": 35.62,
+        "ma60": 35.48,
+        "ma20_dev_pct": -3.14,
+        "20d_chg": -2.65
+      },
+      "fundamentals_wind_2026_12_16": {
+        "code": "601628.SH",
+        "name": "中国人寿",
+        "pool_name": "保险与非银金融",
+        "sub_sector": "保险",
+        "_v": 2,
+        "rev_yoy": -31.6201,
+        "deduct_yoy": -46.7,
+        "np_26q3_yi": 894.3,
+        "roe_26q3": 14.3431,
+        "ocf_26q3_yi": 3949.9,
+        "capex_26q3_yi": 43.29,
+        "cip_26q3_yi": 32.97,
+        "contract_liab_26q3_yi": 70139.35,
+        "cip_yoy": -27.8871,
+        "contract_liab_yoy": 10.9385,
+        "pb_lf": 1.5637,
+        "div_yield_ttm": 2.7493,
+        "pe_ttm": 13.2542,
+        "est_np_yoy_2026": -30.2067,
+        "debt_ratio": 91.3901,
+        "est_np_yoy_2027": -30.2067,
+        "ocf_to_np": 4.42,
+        "fcf_26q3_yi": 3906.61
+      }
+    },
+    "601336.SH": {
+      "daily_price_2026_12_18": {
+        "as_of_date": "2026-12-18",
+        "close": 52.14,
+        "pct_chg": -0.48,
+        "ma5": 52.07,
+        "ma20": 52.06,
+        "ma60": 52.81,
+        "ma20_dev_pct": 0.15,
+        "20d_chg": 3.15
+      },
+      "fundamentals_wind_2026_12_16": {
+        "code": "601336.SH",
+        "name": "新华保险",
+        "pool_name": "保险与非银金融",
+        "sub_sector": "保险",
+        "_v": 2,
+        "rev_yoy": -37.9433,
+        "deduct_yoy": -29.6,
+        "np_26q3_yi": 222.82,
+        "roe_26q3": 17.7962,
+        "ocf_26q3_yi": 870.0,
+        "capex_26q3_yi": 5.83,
+        "cip_26q3_yi": 17.39,
+        "contract_liab_26q3_yi": 16589.57,
+        "cip_yoy": -35.3532,
+        "contract_liab_yoy": 8.8159,
+        "pb_lf": 1.273,
+        "div_yield_ttm": 5.4007,
+        "pe_ttm": 6.2685,
+        "est_np_yoy_2026": -22.1347,
+        "debt_ratio": 94.5164,
+        "est_np_yoy_2027": -22.1347,
+        "ocf_to_np": 3.9,
+        "fcf_26q3_yi": 864.17
+      }
+    },
+    "600030.SH": {
+      "daily_price_2026_12_18": {
+        "as_of_date": "2026-12-18",
+        "close": 25.15,
+        "pct_chg": -0.16,
+        "ma5": 25.24,
+        "ma20": 25.39,
+        "ma60": 25.57,
+        "ma20_dev_pct": -0.95,
+        "20d_chg": -0.95
+      },
+      "fundamentals_wind_2026_12_16": {
+        "code": "600030.SH",
+        "name": "中信证券",
+        "pool_name": "保险与非银金融",
+        "sub_sector": "券商与金融科技",
+        "_v": 2,
+        "rev_yoy": 18.601,
+        "deduct_yoy": 34.47,
+        "np_26q3_yi": 310.2199,
+        "roe_26q3": 9.0267,
+        "ocf_26q3_yi": 1267.7936,
+        "capex_26q3_yi": 9.1443,
+        "cip_26q3_yi": 32.5866,
+        "cip_yoy": 19.8276,
+        "pb_lf": 1.2407,
+        "div_yield_ttm": 3.3083,
+        "pe_ttm": 10.4192,
+        "est_np_yoy_2026": 30.3392,
+        "debt_ratio": 84.1686,
+        "est_np_yoy_2027": 30.3392,
+        "ocf_to_np": 4.09,
+        "fcf_26q3_yi": 1258.6493
+      }
+    },
+    "601211.SH": {
+      "daily_price_2026_12_18": {
+        "as_of_date": "2026-12-18",
+        "close": 14.91,
+        "pct_chg": -0.4,
+        "ma5": 15.02,
+        "ma20": 15.67,
+        "ma60": 16.2,
+        "ma20_dev_pct": -4.85,
+        "20d_chg": -10.18
+      },
+      "fundamentals_wind_2026_12_16": {
+        "code": "601211.SH",
+        "name": "国泰海通",
+        "pool_name": "保险与非银金融",
+        "sub_sector": "券商与金融科技",
+        "_v": 2,
+        "rev_yoy": 28.5116,
+        "deduct_yoy": 46.87,
+        "np_26q3_yi": 248.8493,
+        "roe_26q3": 7.0733,
+        "ocf_26q3_yi": 1094.4082,
+        "capex_26q3_yi": 12.9196,
+        "cip_26q3_yi": 3.3954,
+        "contract_liab_26q3_yi": 0.5456,
+        "cip_yoy": -45.309,
+        "contract_liab_yoy": -75.7657,
+        "pb_lf": 0.8328,
+        "div_yield_ttm": 4.2336,
+        "pe_ttm": 8.7848,
+        "est_np_yoy_2026": 13.3815,
+        "debt_ratio": 83.1295,
+        "est_np_yoy_2027": 13.3815,
+        "ocf_to_np": 4.4,
+        "fcf_26q3_yi": 1081.4886
+      }
+    },
+    "000776.SZ": {
+      "daily_price_2026_12_18": {
+        "as_of_date": "2026-12-18",
+        "close": 19.05,
+        "pct_chg": 0.42,
+        "ma5": 19.12,
+        "ma20": 19.01,
+        "ma60": 19.12,
+        "ma20_dev_pct": 0.21,
+        "20d_chg": 3.2
+      },
+      "fundamentals_wind_2026_12_16": {
+        "code": "000776.SZ",
+        "name": "广发证券",
+        "pool_name": "保险与非银金融",
+        "sub_sector": "券商与金融科技",
+        "_v": 2,
+        "rev_yoy": 41.6263,
+        "deduct_yoy": 50.32,
+        "np_26q3_yi": 160.2746,
+        "roe_26q3": 9.5728,
+        "ocf_26q3_yi": -81.3782,
+        "capex_26q3_yi": 6.0508,
+        "cip_26q3_yi": 2.5186,
+        "contract_liab_26q3_yi": 1.513,
+        "cip_yoy": 0.3153,
+        "contract_liab_yoy": 4.917,
+        "pb_lf": 1.0724,
+        "div_yield_ttm": 3.9329,
+        "pe_ttm": 7.9394,
+        "est_np_yoy_2026": 40.8144,
+        "debt_ratio": 83.2664,
+        "est_np_yoy_2027": 40.8144,
+        "ocf_to_np": -0.51,
+        "fcf_26q3_yi": -87.429
+      }
+    },
+    "601688.SH": {
+      "daily_price_2026_12_18": {
+        "as_of_date": "2026-12-18",
+        "close": 16.85,
+        "pct_chg": 0.42,
+        "ma5": 16.86,
+        "ma20": 17.12,
+        "ma60": 17.4,
+        "ma20_dev_pct": -1.58,
+        "20d_chg": -3.93
+      },
+      "fundamentals_wind_2026_12_16": {
+        "code": "601688.SH",
+        "name": "华泰证券",
+        "pool_name": "保险与非银金融",
+        "sub_sector": "券商与金融科技",
+        "_v": 2,
+        "np_26q3_yi": 150.408,
+        "rev_yoy": 17.0268,
+        "deduct_yoy": 19.0,
+        "roe_26q3": 7.0921,
+        "ocf_26q3_yi": 757.4606,
+        "capex_26q3_yi": 9.6223,
+        "cip_26q3_yi": 22.8049,
+        "contract_liab_26q3_yi": 3.0706,
+        "pe_ttm": 8.1955,
+        "pb_lf": 0.8539,
+        "div_yield_ttm": 3.4178,
+        "cip_yoy": 45.6164,
+        "contract_liab_yoy": 86.4715,
+        "debt_ratio": 79.9712,
+        "est_np_yoy_2026": 191.9137,
+        "est_np_yoy_2027": 210.3583,
+        "ocf_to_np": 5.04,
+        "fcf_26q3_yi": 747.8383
+      }
+    }
+  }
+}

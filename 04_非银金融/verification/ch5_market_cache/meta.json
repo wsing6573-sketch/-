@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-22T04:47:08.496638",
+  "source": "AKShare (public exchange/Eastmoney)",
+  "items": {
+    "stock_qfq_300033": {
+      "ok": true,
+      "rows": 2663,
+      "last_date": "2026-12-21"
+    },
+    "stock_qfq_300059": {
+      "ok": true,
+      "rows": 2659,
+      "last_date": "2026-12-21"
+    },
+    "stock_qfq_600570": {
+      "ok": true,
+      "rows": 2662,
+      "last_date": "2026-12-21"
+    },
+    "stock_qfq_300803": {
+      "ok": true,
+      "rows": 1721,
+      "last_date": "2026-12-21"
+    },
+    "stock_qfq_000776": {
+      "ok": true,
+      "rows": 2664,
+      "last_date": "2026-12-21"
+    },
+    "stock_qfq_601211": {
+      "ok": true,
+      "rows": 2645,
+      "last_date": "2026-12-21"
+    },
+    "stock_qfq_601688": {
+      "ok": true,
+      "rows": 2664,
+      "last_date": "2026-12-21"
+    },
+    "stock_qfq_600030": {
+      "ok": true,
+      "rows": 2647,
+      "last_date": "2026-12-21"
+    },
+    "stock_qfq_601318": {
+      "ok": true,
+      "rows": 2664,
+      "last_date": "2026-12-21"
+    },
+    "stock_qfq_601319": {
+      "ok": true,
+      "rows": 1964,
+      "last_date": "2026-12-21"
+    },
+    "stock_qfq_601601": {
+      "ok": true,
+      "rows": 2664,
+      "last_date": "2026-12-21"
+    },
+    "stock_qfq_601336": {
+      "ok": true,
+      "rows": 2664,
+      "last_date": "2026-12-21"
+    },
+    "stock_qfq_601628": {
+      "ok": true,
+      "rows": 2664,
+      "last_date": "2026-12-21"
+    },
+    "etf_qfq_159851": {
+      "ok": false,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    "etf_holdings_159851_2026": {
+      "ok": true,
+      "rows": 214
+    },
+    "index_sh000300": {
+      "ok": true,
+      "rows": 2664,
+      "last_date": "2026-12-21"
+    },
+    "index_sh000001": {
+      "ok": false,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    "index_sz399001": {
+      "ok": false,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    "bond_zh_us_rate_2016_2026": {
+      "ok": true,
+      "rows": 2923,
+      "last_date": "2026-12-21"
+    },
+    "pe_ttm_baidu_300059": {
+      "ok": true,
+      "rows": 681
+    },
+    "pe_ttm_baidu_300033": {
+      "ok": true,
+      "rows": 621
+    },
+    "pe_ttm_baidu_600570": {
+      "ok": true,
+      "rows": 601
+    },
+    "pe_ttm_baidu_300803": {
+      "ok": true,
+      "rows": 864
+    }
+  }
+}

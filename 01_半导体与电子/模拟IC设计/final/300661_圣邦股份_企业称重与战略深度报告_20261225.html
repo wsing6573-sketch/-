@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>圣邦股份（300661.SZ / 03661.HK）企业称重、战略解剖与多情景深度报告</title>
+<style>
+/*
+  Tier 3 · Utilitarian (Finance & Deep Research) · Offline Mac Self-Contained
+  Hero: Compact answer-first tear-sheet with inline emphasis valuation metric
+  Section order: Verdict & Weighing Scale SVG -> Industry & 7-Peer Matrix -> Global 4-Peer Path -> 5 Strategic Battles -> Financial Leverage SVG & Red-Team Audit -> 4D Valuation & 4 Scenarios -> 1-Page A-Share Battle Card
+  Fonts: System Chinese sans + monospace stack (zero external requests for offline Mac)
+  Palette: Crisp Gallery White (#FFFFFF), Ink (#111827), Muted (#4B5563), Hairline (#D1D5DB), Cobalt Accent (#0F4C81 / #0B3A63), Teal Accent-2 (#0F766E / #115E59), Risk Crimson (#991B1B)
+  Image radius: 0px · Emphasis moment: 66.13元 vs 63.45元 三部SOTP · Signature visual: 4D Enterprise Weighing Horizontal Range SVG · Chart types: Horizontal Valuation Range SVG + 9-Year Operating Leverage Multi-Line SVG
+*/
+
+:root {
+  --paper: #FFFFFF;
+  --ink: #111827;
+  --ink2: #374151;
+  --mute: #4B5563;
+  --hair: #D1D5DB;
+  --accent: #0F4C81;
+  --accent-text: #0B3A63;
+  --accent-2: #0F766E;
+  --accent-2-text: #115E59;
+  --risk-text: #991B1B;
+  --band-bg: #F4F6F8;
+  --pad-x: clamp(24px, 8.5vw, 108px);
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  padding: 56px var(--pad-x) 84px;
+}
+
+main {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+h1, h2, h3 {
+  color: var(--ink);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-wrap: pretty;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(32px, 4.2vw, 48px);
+  line-height: 1.18;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: clamp(22px, 2.5vw, 28px);
+  line-height: 1.28;
+  margin-bottom: 18px;
+  padding-top: 14px;
+  border-top: 2px solid var(--ink);
+}
+
+h3 {
+  font-size: 18px;
+  line-height: 1.38;
+  margin-top: 24px;
+  margin-bottom: 10px;
+  color: var(--accent-text);
+}
+
+p {
+  margin: 0 0 14px;
+  color: var(--ink2);
+  max-width: 68ch;
+}
+
+p.wide { max-width: none; }
+
+strong { color: var(--ink); font-weight: 600; }
+
+.deck {
+  font-size: 18px;
+  line-height: 1.62;
+  color: var(--ink2);
+  max-width: 72ch;
+  margin-bottom: 24px;
+}
+
+.meta-line {
+  font-size: 13px;
+  color: var(--mute);
+  padding: 12px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  margin-bottom: 28px;
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.accent-val { color: var(--accent-text); font-weight: 700; }
+.teal-val { color: var(--accent-2-text); font-weight: 700; }
+.risk-val { color: var(--risk-text); font-weight: 700; }
+
+.sec { margin-top: 64px; }
+
+.metric-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  padding: 20px 0 24px;
+  border-bottom: 1px solid var(--hair);
+  margin-bottom: 28px;
+}
+
+.metric-item {
+  border-left: 2px solid var(--hair);
+  padding-left: 16px;
+}
+
+.metric-item.primary { border-left-color: var(--accent); }
+.metric-item.teal { border-left-color: var(--accent-2); }
+.metric-item.risk { border-left-color: var(--risk-text); }
+
+.metric-label {
+  font-size: 13px;
+  color: var(--mute);
+  margin-bottom: 6px;
+}
+
+.metric-big {
+  font-family: var(--font-mono);
+  font-size: clamp(24px, 2.8vw, 34px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.metric-sub {
+  font-size: 13px;
+  color: var(--mute);
+  margin-top: 6px;
+  line-height: 1.45;
+}
+
+.full-band {
+  margin-inline: calc(-1 * var(--pad-x));
+  padding: 40px var(--pad-x);
+  background: var(--band-bg);
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+
+.full-band-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px 36px;
+  margin-top: 18px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px 32px;
+  margin-top: 18px;
+}
+
+.col-block {
+  border-top: 1px solid var(--hair);
+  padding-top: 14px;
+}
+
+.col-block h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.col-block p {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.split-row {
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: 32px;
+  padding: 18px 0;
+  border-top: 1px solid var(--hair);
+}
+
+.split-left {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  line-height: 1.45;
+}
+
+.split-left span {
+  display: block;
+  font-weight: 400;
+  font-size: 13px;
+  color: var(--mute);
+  margin-top: 4px;
+}
+
+.split-right p {
+  max-width: none;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 18px 0 24px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+thead th {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink);
+  text-align: left;
+  padding: 10px 10px 10px 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+  vertical-align: bottom;
+}
+
+tbody td {
+  padding: 10px 10px 10px 0;
+  border-bottom: 1px solid var(--hair);
+  color: var(--ink2);
+  vertical-align: top;
+}
+
+tbody tr.highlight td {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom: 1.5px solid var(--accent);
+}
+
+th.r, td.r { text-align: right; }
+
+figure {
+  margin: 28px 0 32px;
+  padding: 0;
+}
+
+.fig-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+
+figcaption {
+  font-size: 13px;
+  color: var(--mute);
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+svg text {
+  font-family: var(--font-sans);
+}
+
+svg .mono {
+  font-family: var(--font-mono);
+}
+
+svg .mark {
+  transition: opacity 0.15s ease;
+  cursor: default;
+}
+
+svg:hover .mark { opacity: 0.72; }
+svg .mark:hover { opacity: 1; }
+
+blockquote {
+  margin: 28px 0;
+  padding: 4px 0 4px 20px;
+  border-left: 3px solid var(--accent);
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--ink);
+  font-weight: 600;
+  max-width: 66ch;
+}
+
+ul, ol {
+  margin: 8px 0 18px;
+  padding-left: 20px;
+  max-width: 68ch;
+}
+
+li {
+  margin-bottom: 8px;
+  color: var(--ink2);
+}
+
+.code-contract {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--ink);
+  padding: 14px 0 14px 18px;
+  border-left: 2px solid var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  margin: 18px 0;
+}
+
+@media screen and (max-width: 820px) {
+  .metric-strip { grid-template-columns: repeat(2, 1fr); }
+  .grid-2, .grid-3, .split-row { grid-template-columns: 1fr; }
+}
+
+@media print {
+  @page { size: A4; margin: 12mm 8mm; background: var(--paper, #fff); }
+  :root { --pad-x: 4mm; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0 !important; padding: 0 var(--pad-x) !important; }
+  *:not(.img-wrap) { overflow: visible !important; }
+  * { white-space: normal !important; }
+  section, .sec, .sec-s { margin-top: 32px !important; }
+  table { display: table !important; width: 100% !important; max-width: 100% !important; table-layout: auto !important; border-collapse: collapse; font-size: 12px; }
+  thead { display: table-header-group; }
+  tfoot { display: table-row-group; }
+  th, td { overflow-wrap: break-word; padding: 6px 8px !important; }
+  img, svg { max-width: 100% !important; max-height: 185mm; height: auto; }
+  pre, code { white-space: pre-wrap !important; overflow-wrap: break-word; }
+  tr, li, dt, dd, img, svg, figure, blockquote, pre, article, section > div > div, section > div:has(> h2:last-child, > h3:last-child), .metric-strip, .split-row { break-inside: avoid; }
+  h1, h2, h3, h4, h5, h6, dt, :first-child:has(+ h2, + h3, + h4) { break-after: avoid; break-inside: avoid; }
+  p { orphans: 3; widows: 3; }
+  main > :last-child, section:last-child, ol:last-child, ul:last-child, li:last-child { margin-bottom: 0 !important; }
+}
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <h1>计入 26% 光模块地缘封顶后，圣邦三部 SOTP 下移至 63.45 元，空仓应等 55–57.5 元</h1>
+    <p class="deck">同步 2026Q3 业绩交流会纪要后，圣邦网络与计算（26% 营收，光模块主导）按北美 AI 硬件链 18x–25x 执行零双标封顶，叠加管理层主动将长期毛利率锁在 50% 附近以换取份额，三部 SOTP 中性称重下移至 63.45 元（436.69 亿元）；今日 66.13 元反而小幅高于中枢，纯 A 股空仓宜严守 55.0–57.5 元左侧狙击或 MA20 右侧确认纪律。</p>
+    <div class="meta-line">
+      报告日期：2026-12-25（同步 2026H1 &amp; Q3 交流会纪要） · 标的：圣邦股份（300661.SZ / 03661.HK） · 主范式：周期成长 · 地缘定级：混合定级（74%内循环 + 26%光模块/光交换机封顶） · 操作约束：纯 A 股空仓首次建仓
+    </div>
+
+    <div class="metric-strip">
+      <div class="metric-item primary">
+        <div class="metric-label">A股最新收盘（12-25）</div>
+        <div class="metric-big">66.13 元</div>
+        <div class="metric-sub">单日 -4.52% · 全A折算 455.16 亿元<br>高于三部 SOTP 中枢 +4.2%</div>
+      </div>
+      <div class="metric-item teal">
+        <div class="metric-label">三部 SOTP 中性称重</div>
+        <div class="metric-big">63.45 元</div>
+        <div class="metric-sub">对应 436.69 亿元（区间 56.5–69.9 元）<br>DCF 基准 66.93 元（460.7 亿）</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-label">备考净现金安全垫</div>
+        <div class="metric-big">61.57 亿元</div>
+        <div class="metric-sub">26Q3 净现金 69.90 亿（占市值 15.1%）<br>扣申矽凌 8.33 亿现金对价后</div>
+      </div>
+      <div class="metric-item risk">
+        <div class="metric-label">空仓左侧第 1 枪狙击区</div>
+        <div class="metric-big">55–57.5 元</div>
+        <div class="metric-sub">对应 378.6–395.8 亿元<br>预警线 58.50 元 · 绝不打第 3 枪</div>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <figure>
+      <div class="fig-title">纳入 26% 光模块封顶后三部 SOTP 收敛于 63.45 元，55–57.5 元才具赔率优势</div>
+      <svg viewBox="0 0 720 420" width="100%" role="img" aria-label="圣邦股份四维企业称重与现价、建仓区水平对比图">
+        <line x1="210" y1="32" x2="210" y2="368" stroke="#D1D5DB" stroke-width="1"/>
+        <line x1="322.5" y1="32" x2="322.5" y2="368" stroke="#E5E7EB" stroke-width="1"/>
+        <line x1="435" y1="32" x2="435" y2="368" stroke="#E5E7EB" stroke-width="1"/>
+        <line x1="547.5" y1="32" x2="547.5" y2="368" stroke="#E5E7EB" stroke-width="1"/>
+        <line x1="660" y1="32" x2="660" y2="368" stroke="#E5E7EB" stroke-width="1"/>
+
+        <line x1="469.5" y1="24" x2="469.5" y2="372" stroke="#991B1B" stroke-width="1.8" stroke-dasharray="5,4"/>
+        <text x="469.5" y="16" text-anchor="middle" fill="#991B1B" font-size="13" font-weight="700">12-25 A股现价 66.13元</text>
+
+        <text x="210" y="392" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">20元</text>
+        <text x="322.5" y="392" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">40元</text>
+        <text x="435" y="392" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">60元</text>
+        <text x="547.5" y="392" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">80元</text>
+        <text x="660" y="392" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">100元</text>
+        <text x="435" y="412" text-anchor="middle" fill="#4B5563" font-size="12">每股价格（人民币元，按 6.8827 亿合并总股本折算）</text>
+
+        <g class="mark">
+          <title>不扩张稳态盈利底：39.31–54.02元（271–372亿元），中枢44.81元</title>
+          <text x="196" y="65" text-anchor="end" fill="#111827" font-size="14" font-weight="600">稳态盈利底（无成长）</text>
+          <rect x="318.6" y="51" width="82.8" height="18" fill="#9CA3AF" rx="2"/>
+          <circle cx="349.6" cy="60" r="4.5" fill="#111827"/>
+          <text x="410" y="65" fill="#374151" font-size="13" class="mono">39.3–54.0元</text>
+        </g>
+
+        <g class="mark">
+          <title>H股 03661.HK 折算人民币：46.18元（54.20港元，全H折算317.8亿元）</title>
+          <text x="196" y="117" text-anchor="end" fill="#111827" font-size="14" font-weight="600">H股折算（03661.HK）</text>
+          <circle cx="357.3" cy="112" r="6" fill="#4B5563"/>
+          <text x="372" y="117" fill="#374151" font-size="13" class="mono">46.18元（隐含5Y CAGR 7–9%）</text>
+        </g>
+
+        <g class="mark">
+          <title>空仓左侧狙击双枪区：第2枪50–52元，第1枪55–57.5元（344–396亿元）</title>
+          <text x="196" y="169" text-anchor="end" fill="#0F766E" font-size="14" font-weight="700">空仓左侧双枪狙击区</text>
+          <rect x="378.8" y="155" width="42.2" height="18" fill="#0F766E" rx="2"/>
+          <text x="430" y="169" fill="#115E59" font-size="13" font-weight="700" class="mono">50.0–57.5元</text>
+        </g>
+
+        <g class="mark">
+          <title>两阶段 DCF（WACC 8.5%-9.5%）：62.35–76.86元，基准66.93元（460.7亿元）</title>
+          <text x="196" y="221" text-anchor="end" fill="#0F4C81" font-size="14" font-weight="700">两阶段 DCF（WACC 9%）</text>
+          <rect x="448.2" y="207" width="81.6" height="18" fill="#0F4C81" rx="2"/>
+          <circle cx="474.0" cy="216" r="4.5" fill="#FFFFFF" stroke="#0B3A63" stroke-width="2"/>
+          <text x="539" y="221" fill="#0B3A63" font-size="13" font-weight="700" class="mono">62.4–76.9元（中枢66.9）</text>
+        </g>
+
+        <g class="mark">
+          <title>修正三部 SOTP（含26%光模块封顶+61.57亿备考净现金）：56.50–69.86元，中性63.45元（436.7亿元）</title>
+          <text x="196" y="273" text-anchor="end" fill="#0F4C81" font-size="14" font-weight="700">三部 SOTP（光模块封顶）</text>
+          <rect x="415.3" y="259" width="75.2" height="18" fill="#3B82F6" rx="2"/>
+          <circle cx="454.4" cy="268" r="4.5" fill="#FFFFFF" stroke="#0B3A63" stroke-width="2"/>
+          <text x="499" y="273" fill="#0B3A63" font-size="13" font-weight="700" class="mono">56.5–69.9元（中枢63.5）</text>
+        </g>
+
+        <g class="mark">
+          <title>2027E 情景推演（悲观42.38元 / 基准65.37元 / 乐观双击95.31元）</title>
+          <text x="196" y="325" text-anchor="end" fill="#111827" font-size="14" font-weight="600">2027E 情景推演带宽</text>
+          <line x1="335.9" y1="320" x2="633.6" y2="320" stroke="#6B7280" stroke-width="3"/>
+          <circle cx="335.9" cy="320" r="4.5" fill="#991B1B"/>
+          <circle cx="465.2" cy="320" r="5" fill="#111827"/>
+          <circle cx="633.6" cy="320" r="5" fill="#0F766E"/>
+          <text x="335.9" y="346" text-anchor="middle" fill="#991B1B" font-size="12" class="mono">悲观42.4</text>
+          <text x="465.2" y="346" text-anchor="middle" fill="#111827" font-size="12" class="mono">基准65.4</text>
+          <text x="633.6" y="346" text-anchor="middle" fill="#115E59" font-size="12" class="mono">乐观95.3</text>
+        </g>
+      </svg>
+      <figcaption>来源：Wind Alice、Python 估值模型与 2026Q3 交流会纪要，三部 SOTP 已按 2027E 基准净利 14.06 亿元（26% 光模块封顶 18x–25x）与备考净现金 61.57 亿元修正。</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec">
+    <h2>中国模拟 IC 呈 50% 毛利率断层，圣邦是唯一盾矛兼备的平台龙头</h2>
+    <p class="wide">中国模拟芯片整体国产化率仅约 <strong>16%–22%</strong>，所谓“超 50% 红海”仅存在于消费电子通用料号；工业能源（10%–15%）与汽车电子（5%–10%）仍处替代极早期。但因 TI 与 ADI 未被全面禁售，且 TI 逆周期扩建 12 英寸晶圆厂压低成本 30%–40%，本土厂商每抢 1% 份额都要在价格战中硬啃。2023–2025 年下行期过后，国产七大核心标的在 50% 毛利率处彻底分化：仅圣邦股份与思瑞浦守住高壁垒护城河。</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>标的（代码）</th>
+            <th class="r">9M26营收(亿)</th>
+            <th class="r">毛利率 / 净利率</th>
+            <th class="r">研发费率</th>
+            <th class="r">存货(天)</th>
+            <th class="r">商誉(亿)</th>
+            <th class="r">27E净利(亿)</th>
+            <th class="r">次年PE</th>
+            <th>买方定位与硬伤审计</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="highlight">
+            <td>圣邦股份 (300661)</td>
+            <td class="r num">43.04 (+53.7%)</td>
+            <td class="r num">51.8% / 17.3%</td>
+            <td class="r num">22.5%</td>
+            <td class="r num">211.9</td>
+            <td class="r num">3.52*</td>
+            <td class="r num">16.09</td>
+            <td class="r num">29.9x</td>
+            <td>唯一谷底不亏、现金最厚、次年 PE 最低的全能平台龙头</td>
+          </tr>
+          <tr>
+            <td>思瑞浦 (688536)</td>
+            <td class="r num">26.92</td>
+            <td class="r num">50.3% / 22.7%</td>
+            <td class="r num">20.8%</td>
+            <td class="r num">111.9</td>
+            <td class="r num">6.85</td>
+            <td class="r num">8.08</td>
+            <td class="r num">38.4x</td>
+            <td>上行弹性与周转极强，但 23–24 连亏两年，且受北美光模块封顶约束</td>
+          </tr>
+          <tr>
+            <td>晶丰明源 (688368)</td>
+            <td class="r num">24.58 (+120.0%)</td>
+            <td class="r num">38.8% / 10.2%</td>
+            <td class="r num">22.0%</td>
+            <td class="r num">92.5</td>
+            <td class="r num">18.89</td>
+            <td class="r num">2.78</td>
+            <td class="r num">62.7x</td>
+            <td>并购见效但商誉占市值 10.8%、OCF/扣非仅 0.28x、偏贵</td>
+          </tr>
+          <tr>
+            <td>纳芯微 (688052)</td>
+            <td class="r num">42.26 (+78.7%)</td>
+            <td class="r num">31.4% / 1.9%</td>
+            <td class="r num">17.5%</td>
+            <td class="r num">149.7</td>
+            <td class="r num">5.45</td>
+            <td class="r num">1.24</td>
+            <td class="r num">186.0x</td>
+            <td>营收追平圣邦但深陷 TI 车规价格战，待毛利跨 35%–40% 拐点</td>
+          </tr>
+          <tr>
+            <td>南芯科技 (688484)</td>
+            <td class="r num">24.56 (+3.2%)</td>
+            <td class="r num">35.5% / -3.9%</td>
+            <td class="r num">25.1%</td>
+            <td class="r num">177.4</td>
+            <td class="r num">1.74</td>
+            <td class="r num">-0.07</td>
+            <td class="r num">—</td>
+            <td>消费快充红海失速，强攻车规处于转型阵痛亏损期</td>
+          </tr>
+          <tr>
+            <td>艾为电子 (688798)</td>
+            <td class="r num">21.17 (-2.8%)</td>
+            <td class="r num">30.4% / 5.1%</td>
+            <td class="r num">21.3%</td>
+            <td class="r num">116.3</td>
+            <td class="r num">—</td>
+            <td class="r num">2.10</td>
+            <td class="r num">67.8x</td>
+            <td>纯消费数模混合，毛利卡死在 30%，估值缺乏性价比</td>
+          </tr>
+          <tr>
+            <td>杰华特 (688141)</td>
+            <td class="r num">29.41 (+51.4%)</td>
+            <td class="r num">26.2% / -24.3%</td>
+            <td class="r num">32.2%</td>
+            <td class="r num">156.0</td>
+            <td class="r num">5.60</td>
+            <td class="r num">-6.07</td>
+            <td class="r num">—</td>
+            <td>毛利全场垫底、持续深亏且 PB 达 26.5x，直接排除</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="wide" style="font-size:13px; color:var(--mute);">*注：表 1 估值快照截止 2026-12-18；圣邦申矽凌现金收购交割后备考商誉预计升至约 9.82 亿元（占归母净资产 9.05%）。</p>
+  </section>
+
+  <section class="sec">
+    <h2>海外四巨头 10 年复盘：主动锁 50% 毛利且未追平 MPS 前，圣邦锚定 28x–35x</h2>
+    <p class="wide">把圣邦简单类比为“中国版 TI”存在结构性盲区：TI 与 ADI 依托重资产 IDM 拿到 63% 以上的 10 年毛利均值，而走轻资产 Fabless 路线的圣邦（2026E 营收约 8 亿美元），在体量上最接近 2018–2020 年的 <strong>MPS（芯源系统）</strong>。但 2026Q3 交流会明确了关键分水岭：圣邦管理层<strong>主动将长期毛利率锁在 50% 附近以抢占份额并坚守中低端</strong>，不走 MPS 56%+ 高毛利路线，且研发费率仍高达 22.5%、2025 年 FCF 率仅 5.39%。在现金转化效率与毛利天花板约束下，圣邦估值中枢必然锁在 TI（23.2x）与 ADI（37.9x）之间（光模块分部再封顶 18x–25x）。</p>
+
+    <div class="grid-2">
+      <div class="col-block">
+        <h3>TI（德州仪器 · TXN.O）</h3>
+        <p><strong>10Y PE 中枢 <span class="num">23.16x</span> · 毛利均值 <span class="num">63.31%</span> · ROIC <span class="num">30.14%</span></strong></p>
+        <p>2012–2018 年并购国半并扩建 12 英寸厂，毛利率从 49.7% 升至 65.1%、研发费率压至 9.9%、FCF 率达 38.4%，但成熟期 PE 始终锁在 19x–25x。定义了圣邦的竞争天花板与增速回落后的估值地板。</p>
+      </div>
+      <div class="col-block">
+        <h3>ADI（亚德诺 · ADI.O）</h3>
+        <p><strong>10Y PE 中枢 <span class="num">37.93x</span> · 毛利均值 <span class="num">63.33%</span> · 25年FCF率 <span class="num">38.83%</span></strong></p>
+        <p>通过 Hittite、Linear Tech、Maxim 三次高质量同源并购筑起工业/车规 66%+ 毛利堡垒。为手握 51.8 亿港元 H 股募资的圣邦提供了“内生+精品并购”双轮样板。</p>
+      </div>
+      <div class="col-block">
+        <h3>MPS（芯源系统 · MPWR.O）</h3>
+        <p><strong>10Y PE 中枢 <span class="num">71.49x</span> · 毛利均值 <span class="num">55.66%</span> · ROIC <span class="num">24.16%</span></strong></p>
+        <p>证明轻资产 Virtual-IDM 无需建厂也能突破 55% 毛利并享受高溢价，但前提是切入 AI 算力电源/车规高壁垒赛道、模组化抬高 ASP，并保持极高的研发与现金转化效率。</p>
+      </div>
+      <div class="col-block">
+        <h3>矽力杰（6415.TW · 周期警示镜）</h3>
+        <p><strong>10Y PE 中枢 <span class="num">38.45x</span> · 最新PE <span class="num">30.86x</span> · 10Y毛利 <span class="num">49.16%</span></strong></p>
+        <p>2022–2024 年遭遇消费去库与 TI 降价双重反噬，反衬出圣邦寒冬期守住 49.6% 毛利与双位数净利率的稀缺性，也警示了 Fabless 失守毛利防线后的估值杀伤力。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec full-band">
+    <div class="full-band-inner">
+      <h2 style="border-top-color:var(--accent); color:var(--accent-text);">企业战略解剖：决定未来 5 年生死的五大战略战役</h2>
+      <p class="wide">抛开空泛的行业叙事，圣邦从 40 亿迈向 150 亿人民币的跨越，实质上取决于以下 5 场已经打响的硬仗——已完整同步 2026Q3 交流会最新口径与红队审计隐患。</p>
+
+      <div class="split-row">
+        <div class="split-left">1. 资本配置与 ADI 式并购战<span>传感器+存储成型，常态化并购</span></div>
+        <div class="split-right">
+          <p>H 股净募资 51.82 亿港元（26% 用于并购）；分红率连续三年抬升（17%→19%→23%）。2025 年完成 3 笔并购（含<strong>感睿智能/微传科技 67% 磁传感器</strong>、<strong>亿存芯 77.54% 补齐 EEPROM/DDR5/DDR6</strong>）；2026-10-26 现金 <strong>8.33 亿元</strong>收购<strong>申矽凌 58.29%</strong>（差异化定价“让投资人先走、管理层未套现”，预计 10-31 并表，约 50% 营收为服务器温湿度传感器，借白名单协同 200–300 颗服务器料号），并拟剥离钰泰 25.02% 股权。</p>
+          <p><strong class="risk-val">红队警示：</strong>申矽凌 2025 与 2026H1 经营现金流连续为负（-1,495 万 / -1,464 万），交割后备考商誉跳升至约 <strong>9.82 亿元（占归母净资产 9.05%）</strong>且吃掉大半并购额度，2027 年须严盯现金流转正。</p>
+        </div>
+      </div>
+
+      <div class="split-row">
+        <div class="split-left">2. 供应链与轻资产 Virtual-IDM 战<span>绝不自建 Fab，自建特种测试厂</span></div>
+        <div class="split-right">
+          <p>2026Q3 固定资产占总资产仅 <strong>5.56%</strong>；H1 交流会明确<strong>相当长时间绝不自建 Fab</strong>，但在晶圆厂拥有<strong>自有特种工艺产线</strong>并<strong>已建成自有特种测试工厂</strong>（对标 MPS 轻资产 Virtual-IDM 雏形）。面对上游部分工艺紧张，公司明确<strong>无全面涨价计划</strong>，优先保供平滑波动。</p>
+        </div>
+      </div>
+
+      <div class="split-row">
+        <div class="split-left">3. 产品结构与 50% 毛利封顶<span>光交换机+200余颗服务器料号量产</span></div>
+        <div class="split-right">
+          <p>9M26 泛工业营收 <strong>30 亿元（占 70%，YoY +95%+）</strong>，消费电子降至 <strong>30%</strong>；2026 年末料号达 <strong>8,000 款</strong>（车规 600+ 款，单车目标从 &lt;1,000 元升至 2,000 元、3–5 年占比超 10%）。除光模块外，<strong>光交换机（OCS）已全面布局并量产交付</strong>；2U8 卡服务器覆盖一次/二次/三次全电源，<strong>已有 200–300 颗算力+存储料号量产交付（单机覆盖数百美元）</strong>。管理层明确<strong>主动锁 50% 毛利率抢份额</strong>。</p>
+        </div>
+      </div>
+
+      <div class="split-row">
+        <div class="split-left">4. 非美出海与 26% 光赛道封顶<span>光模块+光交换机加深北美链约束</span></div>
+        <div class="split-right">
+          <p>财报 55%–60% “境外”实为香港经销中转口径；网络与计算（26% → 35%）由<strong>光模块 + 光交换机</strong>双轮驱动且配合国内外主流厂商。按零双标风控，必须对该 26% 分部实施 18x–25x PE 封顶。</p>
+        </div>
+      </div>
+
+      <div class="split-row">
+        <div class="split-left">5. 组织效率与 2026–2028 路线图<span>信用验真、10亿美元提前至 2027</span></div>
+        <div class="split-right">
+          <p>H1 指引 Q3 环比 +10%+（实际 +14.1%）、全年 +45%（56.5 亿）已提前锁定；原 2028/2030/2035 年 <strong>10 亿 / 15 亿 / 50 亿美元</strong>目标全部提前 1 年，2028+ 长期增速维持 25%；管理层指引净利率阶梯 <strong>2026E 16% → 2027E 19% → 2028E+ 22%–23%</strong>（研发人员 1,547 人占 74%，费率回归 18% 释放剪刀差）；实控人持股 32%–35% 且<strong>零质押</strong>。</p>
+          <p><strong class="risk-val">红队警示：</strong>2025 年第二期股票期权<strong>只考营收不考利润</strong>（2026 门槛 43 亿，9M26 已提前达标），推高 SBC 占营收至 3.8%–4.1%，压低真实 FCF 含金量。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>专题深挖：2027E 纯光模块盈利拆解与历史并购全景账本</h2>
+    <p class="wide">在基准内生口径（2027E 营收 74.00 亿 / 归母净利 14.06 亿）下，预计<strong>纯光模块贡献营收 15.04 亿元（20.3%）与归母净利 3.31 亿元（23.5%，净利率 22.0%）</strong>；在管理层交流口径（含申矽凌并表 84.00 亿 / 15.45 亿）下，纯光模块贡献营收 16.40 亿元与净利 3.61 亿元。严守<strong>纯光模块 15x–18x 封顶</strong>（绝不混用公司整体 30x），重算四部利润 SOTP 极严底为 <strong>56.98 元（保守） / 61.65 元（管理层口径）</strong>。</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>2027E 业务分部</th>
+            <th class="r">基准营收 / 净利(亿)</th>
+            <th class="r">管理层口径营收 / 净利(亿)</th>
+            <th class="r">严格 SOTP 倍数</th>
+            <th class="r">保守估值(亿)</th>
+            <th class="r">管理层中性估值(亿)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>工业与能源 + 汽车电子（纯内循环）</td>
+            <td class="r num">32.64 / 7.04</td>
+            <td class="r num">35.40 / 7.64</td>
+            <td class="r num">30x–34x</td>
+            <td class="r num">211.20</td>
+            <td class="r num">259.76</td>
+          </tr>
+          <tr>
+            <td>消费电子（手机+非手机）</td>
+            <td class="r num">18.47 / 2.22</td>
+            <td class="r num">19.20 / 2.30</td>
+            <td class="r num">18x–20x</td>
+            <td class="r num">39.96</td>
+            <td class="r num">46.00</td>
+          </tr>
+          <tr>
+            <td>服务器/OCS/网通（+申矽凌并表）</td>
+            <td class="r num">7.85 / 1.49</td>
+            <td class="r num">13.00 / 1.90</td>
+            <td class="r num">20x–25x</td>
+            <td class="r num">29.80</td>
+            <td class="r num">47.50</td>
+          </tr>
+          <tr class="highlight">
+            <td>纯光模块（北美 AI 链严格封顶）</td>
+            <td class="r num">15.04 / 3.31</td>
+            <td class="r num">16.40 / 3.61</td>
+            <td class="r num risk-val">15x–18x</td>
+            <td class="r num">49.65</td>
+            <td class="r num">64.98</td>
+          </tr>
+          <tr class="highlight">
+            <td><strong>含 61.57 亿备考净现金总估值</strong></td>
+            <td class="r num"><strong>74.00 / 14.06</strong></td>
+            <td class="r num"><strong>84.00 / 15.45</strong></td>
+            <td class="r num">23.5x–27.1x</td>
+            <td class="r num teal-val"><strong>392.2亿 / 56.98元</strong></td>
+            <td class="r num accent-val"><strong>479.8亿 / 69.71元</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-2">
+      <div class="col-block">
+        <h3>光模块砍单边际压力测试（15x–20x 固有减损）</h3>
+        <p>因研发薪酬刚性，砍单损失约 42% 税后边际利润：<strong>轻度降速</strong>（+45%→+15%）砸净利 -1.31 亿（固有减损 19.7–26.2 亿 / 2.86–3.81 元）；<strong>中度砍单 -30%</strong> 砸净利 -1.90 亿（固有减损 28.5–38.0 亿 / 4.14–5.52 元）；<strong>极端砍单 -50%</strong> 砸净利 -3.16 亿至 10.90 亿（击穿 11.5 亿证伪红线，固有减损 47.4–63.2 亿 / 6.89–9.18 元）。</p>
+      </div>
+      <div class="col-block">
+        <h3>历史并购全景账本（2018–2026）</h3>
+        <p><strong>钰泰</strong>（2018 参股 1.15 亿 → 2020 终止控股 → 2026-11 拟转让 25.02% 回笼 3+ 亿）；<strong>感睿/微传</strong>（2025-03 控股 67.0%，磁阻传感器）；<strong>亿存芯</strong>（2025-09 控股 77.54%，0.97 亿补齐 EEPROM/DDR5/DDR6）；<strong>申矽凌</strong>（2026-10 现金 8.33 亿收 58.29%，“让投资人先走、管理层未套现”，以 50% 服务器温湿度传感器通道反哺圣邦服务器料号）。</p>
+        <p style="margin-top:8px;"><strong>申矽凌协议与 H 股招股书/中报补充核验：</strong>申矽凌 27 家卖方全为财务投资人、原员工平台保留 34.63% 未套现，<strong>无业绩对赌且未披露剩余 41.71% 强制回购</strong>（商誉减值自担）；H 股 IPO 募资净额约 45.0 亿港元（研发 60%/5 年 30%+ 自有工艺；并购 26%/11.7 亿港元已被申矽凌消耗约七八成；海外 6% 主攻<strong>欧/日/韩/新</strong>避开美国）；经销占 91.3%–92.6% 且无单一客户超 10%，但<strong>前五大供应商占 91.0%–92.4%</strong>、存货周转升至 228 天；2026H1 股份支付约 <strong>1.00 亿元</strong>（年化 1.5–2.0 亿）。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>逆周期研发压低表观利润，2026Q3 经营杠杆剪刀差已正式打开</h2>
+    <p class="wide">财务排雷确认圣邦无造假硬伤：H1 2025 至 H1 2026 <strong>研发 100% 费用化（0.00% 资本化）</strong>；H1 2026 存货余额 20.30 亿元中 <strong>52.0% 为长保质期原材料（晶圆）</strong>，且对库存商品计提了高达 <strong>32.2%</strong> 的跌价准备（9M26 减值 -1.65 亿，出清充分）。真正驱动未来 3 年盈利弹性的核心机制，是研发费用率从 2023 年 28.2% 向 18%–20% 正常区间回落释放的净利率剪刀差。</p>
+
+    <figure>
+      <div class="fig-title">毛利率死守 50% 生命线，2026Q3 研发费率回落推动净利率重返 18.9%</div>
+      <svg viewBox="0 0 720 400" width="100%" role="img" aria-label="圣邦股份2018至2026Q3毛利率、研发费用率与净利率演化折线图">
+        <line x1="65" y1="65" x2="615" y2="65" stroke="#E5E7EB" stroke-width="1"/>
+        <line x1="65" y1="115" x2="615" y2="115" stroke="#D1D5DB" stroke-width="1.2" stroke-dasharray="4,3"/>
+        <line x1="65" y1="165" x2="615" y2="165" stroke="#E5E7EB" stroke-width="1"/>
+        <line x1="65" y1="215" x2="615" y2="215" stroke="#E5E7EB" stroke-width="1"/>
+        <line x1="65" y1="265" x2="615" y2="265" stroke="#E5E7EB" stroke-width="1"/>
+        <line x1="65" y1="315" x2="615" y2="315" stroke="#E5E7EB" stroke-width="1"/>
+        <line x1="65" y1="340" x2="615" y2="340" stroke="#9CA3AF" stroke-width="1"/>
+
+        <text x="55" y="69" text-anchor="end" fill="#4B5563" font-size="13" class="mono">60%</text>
+        <text x="55" y="119" text-anchor="end" fill="#111827" font-size="13" font-weight="700" class="mono">50%</text>
+        <text x="55" y="169" text-anchor="end" fill="#4B5563" font-size="13" class="mono">40%</text>
+        <text x="55" y="219" text-anchor="end" fill="#4B5563" font-size="13" class="mono">30%</text>
+        <text x="55" y="269" text-anchor="end" fill="#4B5563" font-size="13" class="mono">20%</text>
+        <text x="55" y="319" text-anchor="end" fill="#4B5563" font-size="13" class="mono">10%</text>
+
+        <text x="75" y="362" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">2018</text>
+        <text x="141" y="362" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">2019</text>
+        <text x="207" y="362" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">2020</text>
+        <text x="273" y="362" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">2021</text>
+        <text x="339" y="362" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">2022</text>
+        <text x="405" y="362" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">2023</text>
+        <text x="471" y="362" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">2024</text>
+        <text x="537" y="362" text-anchor="middle" fill="#4B5563" font-size="13" class="mono">2025</text>
+        <text x="603" y="362" text-anchor="middle" fill="#111827" font-size="13" font-weight="700" class="mono">26Q3</text>
+
+        <polyline fill="none" stroke="#0F4C81" stroke-width="2.8"
+          points="75,135.3 141,130.6 207,121.4 273,87.5 339,70.1 405,117.0 471,107.7 537,110.3 603,106.2"/>
+        <g class="mark">
+          <title>综合毛利率：2022峰值58.98%，2023谷底49.60%，2026Q3单季51.77%</title>
+          <circle cx="339" cy="70.1" r="4" fill="#0F4C81"/>
+          <circle cx="405" cy="117.0" r="4" fill="#0F4C81"/>
+          <circle cx="603" cy="106.2" r="4.5" fill="#0F4C81"/>
+          <text x="339" y="57" text-anchor="middle" fill="#0B3A63" font-size="12" class="mono">59.0%</text>
+          <text x="615" y="110" fill="#0B3A63" font-size="14" font-weight="700">毛利率 51.8%</text>
+        </g>
+
+        <polyline fill="none" stroke="#991B1B" stroke-width="2.4" stroke-dasharray="6,3"
+          points="75,284.1 141,282.2 207,278.5 273,280.6 339,266.9 405,224.1 471,234.9 537,231.0 603,262.6"/>
+        <g class="mark">
+          <title>研发费用率（2018已重述纠偏）：2023逆周期升至28.18%，2026Q3单季回落至20.49%</title>
+          <circle cx="405" cy="224.1" r="4" fill="#991B1B"/>
+          <circle cx="603" cy="262.6" r="4.5" fill="#991B1B"/>
+          <text x="405" y="212" text-anchor="middle" fill="#991B1B" font-size="12" class="mono">28.2%</text>
+          <text x="615" y="256" fill="#991B1B" font-size="14" font-weight="700">研发费率 20.5%</text>
+        </g>
+
+        <polyline fill="none" stroke="#0F766E" stroke-width="2.8"
+          points="75,274.4 141,254.8 207,246.5 273,211.1 339,230.4 405,313.4 471,291.6 537,296.5 603,270.5"/>
+        <g class="mark">
+          <title>销售净利率：2021峰值30.78%，2023谷底10.32%，2026Q3单季修复至18.91%</title>
+          <circle cx="273" cy="211.1" r="4" fill="#0F766E"/>
+          <circle cx="405" cy="313.4" r="4" fill="#0F766E"/>
+          <circle cx="603" cy="270.5" r="4.5" fill="#0F766E"/>
+          <text x="273" y="199" text-anchor="middle" fill="#115E59" font-size="12" class="mono">30.8%</text>
+          <text x="405" y="332" text-anchor="middle" fill="#115E59" font-size="12" class="mono">10.3%</text>
+          <text x="615" y="280" fill="#115E59" font-size="14" font-weight="700">净利率 18.9%</text>
+        </g>
+      </svg>
+      <figcaption>来源：Wind Alice 与官方年报重述口径（2018 研发费率已修正为 16.19%）；2026Q3 为单季读数，毛利率 50% 虚线为行业定价权生死线。</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec">
+    <h2>2027E–2030E 四种情景推演与盈利估值边界</h2>
+    <p class="wide">将营收斜率、毛利率防线、研发摊薄与估值重力锚四维联动，推演未来 3–5 年的四种情景。在基准情景（温和复苏与杠杆释放）下，2027E 净利 14.06 亿元对应 32x PE 恰为 <strong>65.37 元 / 449.92 亿元</strong>；唯有跑通高端放量与反倾销双击情景，3 年维度才具备向百元及千亿市值跃迁的弹性。</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>情景名称</th>
+            <th>27E营收 / 毛利 / 净利率</th>
+            <th class="r">27E净利(亿)</th>
+            <th class="r">27E PE</th>
+            <th class="r">27E总市值 / 股价</th>
+            <th class="r">较现价空间</th>
+            <th class="r">30E总市值 / 股价</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>消费拖累与价格战破防情景</td>
+            <td class="num">66.0亿 / 48.0% / 17.0%</td>
+            <td class="r num">11.22</td>
+            <td class="r num">26x</td>
+            <td class="r num">291.7亿 / 42.38元</td>
+            <td class="r num risk-val">-35.9%</td>
+            <td class="r num">379.5亿 / 55.14元</td>
+          </tr>
+          <tr class="highlight">
+            <td>温和复苏与杠杆释放情景（基准）</td>
+            <td class="num">74.0亿 / 50.5% / 19.0%</td>
+            <td class="r num">14.06</td>
+            <td class="r num">32x</td>
+            <td class="r num">449.9亿 / 65.37元</td>
+            <td class="r num">-1.1%</td>
+            <td class="r num">709.0亿 / 103.02元</td>
+          </tr>
+          <tr>
+            <td>高端放量与反倾销双击情景</td>
+            <td class="num">82.0亿 / 52.0% / 20.0%</td>
+            <td class="r num">16.40</td>
+            <td class="r num">40x</td>
+            <td class="r num teal-val">656.0亿 / 95.31元</td>
+            <td class="r num teal-val">+44.1%</td>
+            <td class="r num teal-val">1,173.2亿 / 170.46元</td>
+          </tr>
+          <tr>
+            <td>重复下单砍单与港股折价固化情景</td>
+            <td class="num">60.0亿 / 46.5% / 14.5%</td>
+            <td class="r num">8.70</td>
+            <td class="r num">22x</td>
+            <td class="r num">191.4亿 / 27.81元</td>
+            <td class="r num risk-val">-57.9%</td>
+            <td class="r num">214.4亿 / 31.15元</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <blockquote>Mauboussin 反向 DCF、三部 SOTP 与 2028E 路线图共振：今日 66.13 元高于三部 SOTP 中枢（63.45 元）；若按管理层 2028E 营收 +25%（~92.5 亿）与 22% 净利率推算，2028E 净利可达 20.35 亿元（保守 25x–30x 对应 509–611 亿 / 73.9–88.7 元）。唯有回踩 55.0–57.5 元（379–396 亿，A/H 溢价 19%–25%），两年维度赔率与安全垫才真正共振。</blockquote>
+  </section>
+
+  <section class="sec">
+    <h2>1 页 A 股空仓双方案作战卡与 120 天 If-Then 剧本（终版）</h2>
+    <p class="wide"><strong>创业板强制预告确认</strong>：圣邦 2025 年归母净利 5.47 亿元，9M26 已达 7.39 亿元（全年预计 9.4–10.6 亿元、同比 +72%~+94%），<strong>100% 触发“同比变动 &ge; 50%”强制披露规则</strong>（参考 2024 年度预告于 2025-01-27 发布，本次大概率落在 <strong>2027-01-20 至 01-30</strong>）。为平衡安全垫与 A 股半导体易抢跑特征，固化以下双方案（均不在 66 元下跌中继伸手）：</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>实战指令项</th>
+            <th>方案 A：左侧深坑 + 右侧 MA20 防抢跑（推荐）</th>
+            <th>方案 B：采纳管理层口径 · 浅坑轻仓占座 + 深坑重枪</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>核心前提与预警线</strong></td>
+            <td>对齐保守底（56.98 元）；预警 <span class="num accent-val">58.50 元 / 402.6 亿</span>（58–60 忍住不动）</td>
+            <td>认可管理层底（61.65 元）；预警 <span class="num accent-val">62.00 元 / 426.7 亿</span></td>
+          </tr>
+          <tr class="highlight">
+            <td><strong>左侧第 1 枪</strong></td>
+            <td><span class="num teal-val">55.00–57.50 元 / 378.6–395.8 亿</span>（<strong>50% 仓</strong>）</td>
+            <td><span class="num teal-val">59.00–61.00 元 / 406.1–419.9 亿</span>（<strong>轻仓 30% 占座</strong>）</td>
+          </tr>
+          <tr>
+            <td><strong>左侧第 2 枪</strong></td>
+            <td><span class="num teal-val">50.00–52.00 元 / 344.1–357.9 亿</span>（<strong>50% 仓</strong>）</td>
+            <td><span class="num teal-val">53.00–55.50 元 / 364.8–382.0 亿</span>（<strong>主枪 70%</strong>）</td>
+          </tr>
+          <tr>
+            <td><strong>左侧硬止损（-10%~-12%）</strong></td>
+            <td class="num risk-val">1枪：49.50–50.63元 / 2枪：47.19–48.26元</td>
+            <td class="num risk-val">1枪：52.80–54.00元 / 2枪：49.28–50.40元</td>
+          </tr>
+          <tr>
+            <td><strong>右侧防踏空通道</strong></td>
+            <td>若在 60–64 元抢跑，等放量（&ge; 1.3x）收复动态下移至 <strong>67–69 元（461–475 亿）的 MA20 连站 2 日</strong>追进</td>
+            <td>若未破 61 元即放量站稳 MA20 连站 2 日，同步切换右侧确认</td>
+          </tr>
+          <tr>
+            <td><strong>共同硬纪律</strong></td>
+            <td colspan="2"><strong>最多 2 枪封顶（禁第 3 枪）</strong> · 浮盈超 +15% 止损上移至成本/MA20 · <strong>D-5 静默门</strong>：<strong>12 月 28–31 日港股 43.38% 基石解禁首周禁左侧接刀</strong> · 避开 1 月 6–9 日 CES · <strong>1 月 20 日后预告盲盒期禁开新仓</strong> · 唯二生死红线：<strong>单季毛利连 2 季不破 48.0%</strong> + <strong>存货向 180 天收敛</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-3">
+      <div class="col-block">
+        <h3>12/28–1/19 · 解禁与砸坑</h3>
+        <p><strong>12/28–31 港股 2,694 万股（43.38%）基石解禁首周</strong>严禁接刀（发行价 85.20 HKD 破发 36%）；承接测完后，<strong>58–60 元</strong>方案 A 忍住、方案 B 可 30% 占座，砸入 <strong>55–57.5 元</strong>打主枪；若长线惜售放量收复实时 MA20 则走右侧。</p>
+      </div>
+      <div class="col-block">
+        <h3>1 月 20–30 日 · 预告落地</h3>
+        <p><strong>If 兑现 Q4 持平/微降指引</strong>：全年净利 10+ 亿、放量站稳 MA20 连站 2 日，右侧进场拿 2027E 15.45 亿→2028E 22.35 亿主升浪。</p>
+      </div>
+      <div class="col-block">
+        <h3>4 月底 · 年报与 27Q1 季报</h3>
+        <p><strong>核心验真项</strong>：核对 27Q1 淡季跌幅、申矽凌并表 5 个月后现金流转正、光模块国产 vs 北美出海口径与 2026 全年 SBC。</p>
+      </div>
+    </div>
+
+    <div class="code-contract">primary_paradigm: "cycle_10_100"
+action_light: "YELLOW"
+conviction_0_100: 74.5
+raw_suggested_cap_pct: 10
+defense_line: "方案A(推荐)：左侧第1枪55.0-57.5元(50%)/第2枪50.0-52.0元(50%)或放量收复MA20右侧；方案B(管理层口径)：第1枪59.0-61.0元(30%占座)/第2枪53.0-55.5元(70%)；均禁第3枪，硬底-10%~-12%，12/28-31港股基石解禁与1月20日后D-5静默"
+invalidation_trigger: "单季毛利率连续2季跌破48.0%、2027E净利下修破11.5亿、光模块北美链制裁冲击、或申矽凌现金流持续失血引发大额商誉减值"</div>
+  </section>
+
+</main>
+</body>
+</html>

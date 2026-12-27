@@ -1,0 +1,215 @@
+{
+  "data": {
+    "data": [
+      {
+        "columns": [
+          {
+            "name": "Wind代码",
+            "type": "string"
+          },
+          {
+            "name": "证券简称",
+            "type": "string"
+          },
+          {
+            "name": "2025年报交易性金融资产",
+            "type": "number",
+            "unit": "百万元"
+          },
+          {
+            "name": "记账本位币",
+            "type": "string"
+          },
+          {
+            "name": "2025年报货币资金",
+            "type": "number",
+            "unit": "亿元"
+          },
+          {
+            "name": "2025年报应收账款",
+            "type": "number",
+            "unit": "亿元"
+          },
+          {
+            "name": "2025年报存货",
+            "type": "number",
+            "unit": "亿元"
+          },
+          {
+            "name": "2025年报合同负债",
+            "type": "number",
+            "unit": "百万元"
+          },
+          {
+            "name": "2025年报固定资产",
+            "type": "number",
+            "unit": "亿元"
+          },
+          {
+            "name": "2025年报在建工程",
+            "type": "number",
+            "unit": "万元"
+          },
+          {
+            "name": "2025年报商誉",
+            "type": "number",
+            "unit": "亿元"
+          },
+          {
+            "name": "2025年报开发支出",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2025年报短期借款",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2025年报长期借款",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2025年报一年内到期的非流动负债",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2025年报应付债券",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2025年报总股本",
+            "type": "number",
+            "unit": "股"
+          },
+          {
+            "name": "2025年报资产负债率",
+            "type": "number",
+            "unit": "%"
+          },
+          {
+            "name": "2026年三季报交易性金融资产",
+            "type": "number",
+            "unit": "亿元"
+          },
+          {
+            "name": "记账本位币_2",
+            "type": "string"
+          },
+          {
+            "name": "2026年三季报短期借款",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2026年三季报合同负债",
+            "type": "number",
+            "unit": "百万元"
+          },
+          {
+            "name": "2026年三季报资产负债率",
+            "type": "number",
+            "unit": "%"
+          },
+          {
+            "name": "2026年三季报一年内到期的非流动负债",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2026年三季报存货",
+            "type": "number",
+            "unit": "亿元"
+          },
+          {
+            "name": "2026年三季报商誉",
+            "type": "number",
+            "unit": "亿元"
+          },
+          {
+            "name": "2026年三季报开发支出",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2026年三季报固定资产",
+            "type": "number",
+            "unit": "亿元"
+          },
+          {
+            "name": "2026年三季报应收账款",
+            "type": "number",
+            "unit": "亿元"
+          },
+          {
+            "name": "2026年三季报应付债券",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2026年三季报在建工程",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2026年三季报货币资金",
+            "type": "number",
+            "unit": "亿元"
+          },
+          {
+            "name": "2026年三季报长期借款",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2026年三季报总股本",
+            "type": "number",
+            "unit": "股"
+          }
+        ],
+        "rows": [
+          [
+            "603508.SH",
+            "思维列控",
+            80.0139,
+            "CNY",
+            10.6516,
+            8.1124,
+            4.0904,
+            22.0575,
+            2.613,
+            69.3416,
+            13.9148,
+            null,
+            null,
+            null,
+            null,
+            null,
+            381274377,
+            9.2045,
+            4.3046,
+            "CNY",
+            null,
+            18.2898,
+            6.1891,
+            null,
+            4.3386,
+            13.9148,
+            null,
+            2.5089,
+            6.2907,
+            null,
+            null,
+            9.4306,
+            null,
+            381274377
+          ]
+        ]
+      }
+    ]
+  },
+  "error": null
+}

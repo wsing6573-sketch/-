@@ -1,0 +1,162 @@
+{
+  "as_of": "2026-12-25",
+  "code_a": "000338.SZ",
+  "code_h": "2338.HK",
+  "name": "潍柴动力",
+  "price_a": 18.64,
+  "price_h": 21.2,
+  "price_h_cny": 18.14,
+  "ah_premium_pct": 2.76,
+  "shares_total_yi": 86.4022,
+  "mcap_wind_yi": 1600.74,
+  "net_cash_consol_yi": 532.92,
+  "goodwill_yi": 240.5199,
+  "minority_eq_yi": 397.7941,
+  "parent_eq_ratio_pct": 70.27,
+  "deconcept_floor": {
+    "trad_np_steady_yi": 110.0,
+    "floor_low_yi": 1210.0,
+    "floor_mid_yi": 1320.0,
+    "floor_high_yi": 1375.0,
+    "floor_mid_ps_a": 15.28,
+    "implied_ai_option_yi": 280.74,
+    "implied_ai_option_pct_mcap": 17.54
+  },
+  "sotp_2027e": {
+    "bear_eq_yi": 1256.0,
+    "bear_ps_a": 14.54,
+    "base_eq_yi": 1924.0,
+    "base_ps_a": 22.27,
+    "base_ps_h": 26.03,
+    "base_upside_a_pct": 19.46,
+    "bull_eq_yi": 2639.0,
+    "bull_ps_a": 30.54
+  },
+  "dcf_parent": {
+    "bear": {
+      "op_eq_yi": 1318.02,
+      "eq_val_yi": 1418.02,
+      "per_share_a": 16.41,
+      "per_share_h": 19.18,
+      "upside_a_pct": -11.95,
+      "np_2027": 127.5,
+      "np_2031": 132.34,
+      "np_2036": 141.87
+    },
+    "base": {
+      "op_eq_yi": 2190.38,
+      "eq_val_yi": 2340.38,
+      "per_share_a": 27.09,
+      "per_share_h": 31.66,
+      "upside_a_pct": 45.32,
+      "np_2027": 145.0,
+      "np_2031": 188.06,
+      "np_2036": 212.76
+    },
+    "bull": {
+      "op_eq_yi": 3203.68,
+      "eq_val_yi": 3383.68,
+      "per_share_a": 39.16,
+      "per_share_h": 45.77,
+      "upside_a_pct": 110.1,
+      "np_2027": 155.0,
+      "np_2031": 230.54,
+      "np_2036": 271.15
+    },
+    "sensitivity": {
+      "8.5%": {
+        "1.5%": 29.85,
+        "2.0%": 31.09,
+        "2.5%": 32.53
+      },
+      "9.0%": {
+        "1.5%": 27.92,
+        "2.0%": 28.94,
+        "2.5%": 30.13
+      },
+      "9.5%": {
+        "1.5%": 26.23,
+        "2.0%": 27.09,
+        "2.5%": 28.07
+      },
+      "10.0%": {
+        "1.5%": 24.73,
+        "2.0%": 25.46,
+        "2.5%": 26.29
+      },
+      "10.5%": {
+        "1.5%": 23.41,
+        "2.0%": 24.03,
+        "2.5%": 24.73
+      }
+    }
+  },
+  "t5_2031e": [
+    {
+      "name": "保守终局",
+      "rev_2031": 2700.0,
+      "np_2031": 135.0,
+      "exit_pe": 10.5,
+      "avg_np_5y": 130.0,
+      "payout": 0.55,
+      "term_mcap_yi": 1417.5,
+      "term_ps_a": 16.41,
+      "term_ps_h": 19.17,
+      "cum_div_5y_ps": 4.14,
+      "total_val_ps_a": 20.54,
+      "irr_price_a_pct": -2.52,
+      "irr_total_a_pct": 1.96,
+      "irr_total_h_pct": 2.52,
+      "buy_12_price_a": 9.31,
+      "buy_15_price_a": 8.16,
+      "buy_12_total_a": 11.66,
+      "buy_15_total_a": 10.21,
+      "buy_12_total_h": 13.62,
+      "buy_15_total_h": 11.94
+    },
+    {
+      "name": "中性终局",
+      "rev_2031": 3350.0,
+      "np_2031": 190.0,
+      "exit_pe": 13.0,
+      "avg_np_5y": 165.0,
+      "payout": 0.55,
+      "term_mcap_yi": 2470.0,
+      "term_ps_a": 28.59,
+      "term_ps_h": 33.41,
+      "cum_div_5y_ps": 5.25,
+      "total_val_ps_a": 33.84,
+      "irr_price_a_pct": 8.93,
+      "irr_total_a_pct": 12.67,
+      "irr_total_h_pct": 13.28,
+      "buy_12_price_a": 16.22,
+      "buy_15_price_a": 14.21,
+      "buy_12_total_a": 19.2,
+      "buy_15_total_a": 16.82,
+      "buy_12_total_h": 22.44,
+      "buy_15_total_h": 19.66
+    },
+    {
+      "name": "乐观终局",
+      "rev_2031": 3900.0,
+      "np_2031": 245.0,
+      "exit_pe": 15.5,
+      "avg_np_5y": 200.0,
+      "payout": 0.55,
+      "term_mcap_yi": 3797.5,
+      "term_ps_a": 43.95,
+      "term_ps_h": 51.37,
+      "cum_div_5y_ps": 6.37,
+      "total_val_ps_a": 50.32,
+      "irr_price_a_pct": 18.71,
+      "irr_total_a_pct": 21.97,
+      "irr_total_h_pct": 22.64,
+      "buy_12_price_a": 24.94,
+      "buy_15_price_a": 21.85,
+      "buy_12_total_a": 28.55,
+      "buy_15_total_a": 25.02,
+      "buy_12_total_h": 33.37,
+      "buy_15_total_h": 29.24
+    }
+  ]
+}

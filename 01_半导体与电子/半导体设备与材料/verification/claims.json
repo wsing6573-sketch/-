@@ -1,0 +1,128 @@
+[
+  {
+    "claim_id": "SEMI-001",
+    "priority": "P0",
+    "entity": "全市场/行业",
+    "metric": "15家A股标的与海外对标巨头最新股价、总股本、总市值及2027E Wind一致预期",
+    "reported_value": "笔记口径为2026.11（如中科飞测~900亿、北方华创~4300亿、中微~2350亿、鼎龙~583亿）；12.21对话口径中科飞测~322元/1128亿",
+    "source_status": "UNVERIFIED_STALE",
+    "verification_hint": "用 Wind / MarketDataVault 拉取最新交易日收盘价、总股本、总市值（人民币统一汇率）及2027E一致预期归母净利"
+  },
+  {
+    "claim_id": "SEMI-002",
+    "priority": "P0",
+    "entity": "中微公司 (688012.SH)",
+    "metric": "研发资本化率与开发支出历史趋势",
+    "reported_value": "2026H1官方研发资本化率33.74%(同比+13.02pct)，9M26估算~37.0%，Q3开发支出23.45亿元；9M26非经常25.11亿，OCF -1.05亿",
+    "source_status": "PDF_VERIFIED_NEEDS_DEEP_AUDIT",
+    "verification_hint": "核对2024/2025年报及2026H1在研项目资本化明细，重算扣回资本化研发后的真实扣非净利与PE"
+  },
+  {
+    "claim_id": "SEMI-003",
+    "priority": "P0",
+    "entity": "北方华创 (002371.SZ)",
+    "metric": "开发支出88.29亿元构成及资本化率",
+    "reported_value": "9M26研发投入54.27亿 vs 研发费用38.51亿（资本化~29.0%），Q3开发支出88.29亿（年初67.16亿）",
+    "source_status": "PDF_VERIFIED_NEEDS_DEEP_AUDIT",
+    "verification_hint": "核对2026H1/2025AR开发支出附注与转无形资产摊销周期，评估2027-2028摊销压力"
+  },
+  {
+    "claim_id": "SEMI-004",
+    "priority": "P0",
+    "entity": "鼎龙股份 (300054.SZ)",
+    "metric": "9M26毛利率差异及L3估值锚重算",
+    "reported_value": "PDF实测9M26毛利率60.02%(底稿记58.83%)，OCF +9.40亿，扣非7.91亿，0%研发资本化；港股申请摊薄预期",
+    "source_status": "PDF_VERIFIED_ANCHOR_CONFLICT",
+    "verification_hint": "联动00_索引与归档/202612_旧版汇总包模型核对港股IPO进度及最新L3锚位（总控账本47.45元/453亿 vs 初稿50-55元）"
+  },
+  {
+    "claim_id": "SEMI-005",
+    "priority": "P0",
+    "entity": "中科飞测 (688361.SH)",
+    "metric": "Q3单季扣非与发出商品账龄/验收节奏及L3锚位",
+    "reported_value": "PDF实测0%资本化，合同负债14.30亿(+153.0% vs年初)，H1发出商品14.34亿，Q3归母+0.32亿但扣非仍-0.13亿；总控账本低吸142-170元/500-600亿",
+    "source_status": "PDF_VERIFIED_ANCHOR_CONFLICT",
+    "verification_hint": "核验最新市值、机构持股拥挤度、创投减持公告及2026Q4/2027E扣非拐正一致预期"
+  },
+  {
+    "claim_id": "SEMI-006",
+    "priority": "P0",
+    "entity": "富创精密 (688409.SH)",
+    "metric": "H1存货跌价准备14.20%明细与Q3单季OCF转负原因",
+    "reported_value": "PDF实测9M26扣非1.89亿(+844%)，0%资本化，但H1跌价准备1.88亿/存货13.23亿=14.20%，Q3单季OCF -0.93亿",
+    "source_status": "PDF_VERIFIED_NEEDS_DEEP_AUDIT",
+    "verification_hint": "核验2026H1存货跌价是否集中于老客户/海外库存，以及2026-2027核心模组(MFC/ESC/阀门)毛利率指引"
+  },
+  {
+    "claim_id": "SEMI-007",
+    "priority": "P1",
+    "entity": "拓荆科技 (688072.SH)",
+    "metric": "2026Q3全口径财务与研发资本化率",
+    "reported_value": "笔记口径：营收52.20亿(+23.7%)，归母24.31亿，扣非9.29亿，公允价值变动16.37亿，Q3毛利率41.7%(+8.4pct)",
+    "source_status": "UNVERIFIED",
+    "verification_hint": "通过Wind/官方Q3报告核实准确营收、扣非、合同负债、存货、OCF与研发资本化率"
+  },
+  {
+    "claim_id": "SEMI-008",
+    "priority": "P1",
+    "entity": "长川科技 (300604.SZ)",
+    "metric": "2026Q3全口径财务、存货风险及定增进展",
+    "reported_value": "笔记口径：营收59.42亿(+57.3%)，归母17.65亿，扣非17.17亿，Q3毛利率56.27%，存货61.80亿，2026.3定增31.27亿",
+    "source_status": "UNVERIFIED",
+    "verification_hint": "核实官方2026Q3报表数据、研发资本化率、OCF及高端SoC/存储测试机收入占比"
+  },
+  {
+    "claim_id": "SEMI-009",
+    "priority": "P1",
+    "entity": "安集科技 (688019.SH)",
+    "metric": "2026Q3非经常性损益构成与真实扣非PE",
+    "reported_value": "笔记口径：营收24.54亿(+35.5%)，归母13.74亿，扣非7.27亿，非经常~6.47亿，毛利率~56%",
+    "source_status": "UNVERIFIED",
+    "verification_hint": "核实6.47亿非经常性损益来源，以及总控账本维持排除的理由是否变化"
+  },
+  {
+    "claim_id": "SEMI-010",
+    "priority": "P1",
+    "entity": "联瑞新材 (688300.SH)",
+    "metric": "2026Q3全口径财务与海外链间接敞口比例",
+    "reported_value": "笔记口径：Q3单季营收4.18亿(+37.2%)，归母1.11亿(+36.6%)，毛利率38.04%",
+    "source_status": "UNVERIFIED",
+    "verification_hint": "核实1-9月累计营收、扣非、OCF、毛利率、海外收入占比及Low-α球形粉体占比"
+  },
+  {
+    "claim_id": "SEMI-011",
+    "priority": "P1",
+    "entity": "华海清科 / 盛美上海 / 精测电子 / 珂玛科技",
+    "metric": "2026Q3核心财务指标与重大事件进展",
+    "reported_value": "笔记口径：盛美在手订单171亿、毛利45.8%；华海毛利42.1%；精测OCF -11.26亿/拟收上海精测少数股权；珂玛毛利42.94%、减值+45.9%",
+    "source_status": "UNVERIFIED",
+    "verification_hint": "批量核验4家公司2026Q3营收、扣非、毛利率、合同负债、存货、OCF及并购/减持最新公告"
+  },
+  {
+    "claim_id": "SEMI-012",
+    "priority": "P1",
+    "entity": "江丰电子 (300666.SZ)",
+    "metric": "凯德石英商誉减值测试与港股上市/解禁进度",
+    "reported_value": "PDF实测9M26非经常3.78亿(含资产处置2.60亿)，资产减值-1.59亿(+75.6%)，新增商誉3.49亿",
+    "source_status": "PDF_VERIFIED_NEEDS_EVENT_CHECK",
+    "verification_hint": "核实2026年12月解禁规模及港股上市最新审核进展"
+  },
+  {
+    "claim_id": "SEMI-013",
+    "priority": "P1",
+    "entity": "新凯来 (SiCarrier)",
+    "metric": "31款设备产品线与量产/验证进度公开信息",
+    "reported_value": "笔记口径：6大类31款设备（含13类量检测：明场岳麓山、暗场丹霞山等）",
+    "source_status": "UNVERIFIED",
+    "verification_hint": "交叉核验公开报道、展会信息与对中科飞测/拓荆的实际订单分流证据"
+  },
+  {
+    "claim_id": "SEMI-014",
+    "priority": "P2",
+    "entity": "行业规模与国产化率",
+    "metric": "2026大陆设备规模、各品类国产化率及2027-2029净利池测算前提",
+    "reported_value": "笔记口径：设备市场3903.5亿、整体国产化率23%-35%（量检测10-15%/高端<5%、零部件7-10%、CMP 45-50%）",
+    "source_status": "UNVERIFIED",
+    "verification_hint": "核对SEMI/国内机构2026最新数据与假设合理性，标记无公开出处数字为估算"
+  }
+]

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "built_at": "2026-12-28 21:10:47",
+  "built_at": "2026-12-28 21:20:32",
   "pilot_note": "v2.1 全库横比版（覆盖 9 大板块 45 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）（2026-12-28 起按指令：当前仅纳入 A 股口径，纯港股中国财险 02328.HK 已归档至 archived_hk_only.yaml）",
   "macro_anchors": {
     "as_of": "2026-12-18",
@@ -126,8 +126,8 @@
       "cycle_tone": "positive",
       "summary": "纯 A 股口径：广发证券 A（000776.SZ）站稳 MA20 甜蜜带且压测息差第一；国泰海通/华泰/平安静待放量收复 MA20。",
       "total_count": 5,
-      "green_count": 1,
-      "amber_count": 4
+      "green_count": 2,
+      "amber_count": 3
     },
     {
       "id": "pharma",
@@ -136,7 +136,7 @@
       "cycle_tone": "neutral",
       "summary": "九洲药业悲观 DCF 高于现价安全垫极厚；泽璟制药回调近半进入合理区间上沿，盯紧 ZG006 节点。",
       "total_count": 2,
-      "green_count": 0,
+      "green_count": 1,
       "amber_count": 1
     },
     {
@@ -2071,7 +2071,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "贴近MA20 (-3.5%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 17,
+          "bubble_rank": 18,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -2601,7 +2601,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "贴近MA20 (-4.4%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 5,
+          "bubble_rank": 4,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3394,7 +3394,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "贴近MA20 (-2.8%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 16,
+          "bubble_rank": 17,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3541,7 +3541,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-14.2%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 29,
+          "bubble_rank": 30,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -3892,10 +3892,10 @@
           "market": "A",
           "code": "601899.SH",
           "currency": "CNY",
-          "price": 25.04,
-          "ma20": 24.51,
-          "price_date": "2026-12-18",
-          "price_source": "Wind快照"
+          "price": 24.58,
+          "ma20": 24.76,
+          "price_date": "2026-12-28",
+          "price_source": "Wind实测"
         },
         {
           "market": "H",
@@ -3948,7 +3948,7 @@
       },
       "gate": {
         "macro_gate_open": true,
-        "macro_gate_note": "站稳 MA20 甜蜜带（+2.16%）；按 30%–45% 预算试仓，1/27 FOMC 后再加满",
+        "macro_gate_note": "2026-12-28 Wind实测：¥24.58 略低于 MA20（¥24.76，-0.73%），处于 20 日区间（23.82–25.48）中枢",
         "event_warning": "2027-01-27 美联储 FOMC 议息"
       },
       "portfolio_role": "T1 金铜压舱石底仓（84.0分）",
@@ -3988,34 +3988,34 @@
         "primary_market": "A",
         "currency": "CNY",
         "currency_symbol": "¥",
-        "current_price": 25.04,
-        "ma20": 24.51,
-        "ma20_dev_pct": 2.16,
-        "price_date": "2026-12-18",
-        "price_source": "Wind快照",
-        "buy_gap_pct": 0.0,
-        "downside_to_floor_pct": -18.1,
+        "current_price": 24.58,
+        "ma20": 24.76,
+        "ma20_dev_pct": -0.73,
+        "price_date": "2026-12-28",
+        "price_source": "Wind实测",
+        "buy_gap_pct": -1.8,
+        "downside_to_floor_pct": -16.6,
         "base_target_price": 33.8,
-        "base_upside_pct": 35.0,
-        "reward_risk_ratio": 1.93,
+        "base_upside_pct": 37.5,
+        "reward_risk_ratio": 2.26,
         "scenarios": {
           "bear": {
             "target_price": 20.5,
             "label": "铜金同步回撤15%",
-            "irr_pct": -3.9,
-            "upside_pct": -18.1
+            "irr_pct": -3.56,
+            "upside_pct": -16.6
           },
           "base": {
             "target_price": 33.8,
             "label": "2027E 12x PE 均值回归（+35%）",
-            "irr_pct": 6.14,
-            "upside_pct": 35.0
+            "irr_pct": 6.57,
+            "upside_pct": 37.5
           },
           "bull": {
             "target_price": 42.0,
             "label": "股铜金共振",
-            "irr_pct": 10.82,
-            "upside_pct": 67.7
+            "irr_pct": 11.29,
+            "upside_pct": 70.9
           }
         },
         "light": {
@@ -4046,13 +4046,13 @@
           "total_expected": 3,
           "all_matched_count": 4
         },
-        "price_date_lag_days": 10,
+        "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 66.7,
-          "defense_score": 47.2,
+          "total_score": 68.2,
+          "defense_score": 48.7,
           "forward_score": 19.5,
-          "odds_score": 22.0,
-          "floor_score": 5.2,
+          "odds_score": 23.1,
+          "floor_score": 5.6,
           "audit_score": 20.0,
           "leading_score": 10.3,
           "catalyst_score": 2.7,
@@ -4060,11 +4060,11 @@
           "diversify_score": 2.5,
           "has_forward_card": true,
           "forward_audit_status": "VERIFIED",
-          "price_stale": true,
+          "price_stale": false,
           "pool_name": "硬资产周期池",
-          "timing_gate": "⏳滞后10天·禁换仓 | 站上MA20 (+2.2%)",
+          "timing_gate": "贴近MA20 (-0.7%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 7,
+          "bubble_rank": 5,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4174,7 +4174,7 @@
         ]
       },
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/03_有色与资源/铜/final/603979_金诚信_深度研究报告_2027.md",
-      "report_mtime": "2026-12-27",
+      "report_mtime": "2026-12-28",
       "computed": {
         "primary_code": "603979.SH",
         "primary_market": "A",
@@ -4365,7 +4365,7 @@
         ]
       },
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/03_有色与资源/铜/final/603993_洛阳钼业_深度研究报告_2027.md",
-      "report_mtime": "2026-12-27",
+      "report_mtime": "2026-12-28",
       "computed": {
         "primary_code": "603993.SH",
         "primary_market": "A",
@@ -4628,10 +4628,10 @@
           "market": "A",
           "code": "600988.SH",
           "currency": "CNY",
-          "price": 34.36,
-          "ma20": 37.95,
-          "price_date": "2026-12-23",
-          "price_source": "Wind快照"
+          "price": 31.75,
+          "ma20": 37.31,
+          "price_date": "2026-12-28",
+          "price_source": "Wind实测"
         }
       ],
       "model_json": null,
@@ -4661,7 +4661,7 @@
       },
       "gate": {
         "macro_gate_open": false,
-        "macro_gate_note": "黄金四锚仅 2/4（DXY/GLD 压制）且破位 MA20 -9.5%，严格等待",
+        "macro_gate_note": "2026-12-28 Wind实测：¥31.75 显著低于 MA20（¥37.31，-14.90%），RSI6 超卖（13.36），左侧观察",
         "event_warning": "2026Q4 产金能否达 3.5–4.0t 为关键技改试金石"
       },
       "portfolio_role": "T2 黄金弹性观察",
@@ -4683,12 +4683,12 @@
         "primary_market": "A",
         "currency": "CNY",
         "currency_symbol": "¥",
-        "current_price": 34.36,
-        "ma20": 37.95,
-        "ma20_dev_pct": -9.46,
-        "price_date": "2026-12-23",
-        "price_source": "Wind快照",
-        "buy_gap_pct": 1.1,
+        "current_price": 31.75,
+        "ma20": 37.31,
+        "ma20_dev_pct": -14.9,
+        "price_date": "2026-12-28",
+        "price_source": "Wind实测",
+        "buy_gap_pct": -6.6,
         "downside_to_floor_pct": null,
         "base_target_price": null,
         "base_upside_pct": null,
@@ -4697,7 +4697,7 @@
         "light": {
           "code": "AMBER",
           "label": "接近建仓位",
-          "reason": "距主建仓锚仅 +1.1%，密切盯盘"
+          "reason": "距主建仓锚仅 +-6.6%，密切盯盘"
         },
         "upside_brief": "PB 5Y分位 40.0%",
         "upside_sub": "弹性金矿（不可按红利股定价）",
@@ -4722,12 +4722,12 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 5,
+        "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 50.5,
-          "defense_score": 44.3,
+          "total_score": 54.7,
+          "defense_score": 48.5,
           "forward_score": 6.2,
-          "odds_score": 21.3,
+          "odds_score": 25.5,
           "floor_score": 3.0,
           "audit_score": 20.0,
           "leading_score": 2.5,
@@ -4736,11 +4736,11 @@
           "diversify_score": 2.5,
           "has_forward_card": false,
           "forward_audit_status": "VERIFIED",
-          "price_stale": true,
+          "price_stale": false,
           "pool_name": "硬资产周期池",
-          "timing_gate": "⏳滞后5天·禁换仓 | 破MA20 (-9.5%)",
+          "timing_gate": "破MA20 (-14.9%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 18,
+          "bubble_rank": 16,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -5348,10 +5348,10 @@
           "market": "A",
           "code": "000776.SZ",
           "currency": "CNY",
-          "price": 19.05,
-          "ma20": 19.01,
-          "price_date": "2026-12-18",
-          "price_source": "Wind快照"
+          "price": 18.97,
+          "ma20": 19.08,
+          "price_date": "2026-12-28",
+          "price_source": "Wind实测"
         }
       ],
       "model_json": "04_非银金融/verification/latest_refresh_snapshot.json",
@@ -5393,7 +5393,7 @@
       },
       "gate": {
         "macro_gate_open": true,
-        "macro_gate_note": "A 股（+0.20%）站稳 MA20（¥19.01）甜蜜带，估值+趋势双放行",
+        "macro_gate_note": "2026-12-28 Wind实测：¥18.97 略低于 MA20（¥19.08，-0.58%），仍守防抖线 ¥18.73 上方",
         "event_warning": "不追高 >+15%（A ¥21.86 止盈警戒）"
       },
       "portfolio_role": "T1 券商首选底仓（76分）",
@@ -5432,34 +5432,34 @@
         "primary_market": "A",
         "currency": "CNY",
         "currency_symbol": "¥",
-        "current_price": 19.05,
-        "ma20": 19.01,
-        "ma20_dev_pct": 0.21,
-        "price_date": "2026-12-18",
-        "price_source": "Wind快照",
-        "buy_gap_pct": 0.0,
-        "downside_to_floor_pct": -6.1,
+        "current_price": 18.97,
+        "ma20": 19.08,
+        "ma20_dev_pct": -0.58,
+        "price_date": "2026-12-28",
+        "price_source": "Wind实测",
+        "buy_gap_pct": -0.4,
+        "downside_to_floor_pct": -5.7,
         "base_target_price": 22.0,
-        "base_upside_pct": 15.5,
-        "reward_risk_ratio": 2.54,
+        "base_upside_pct": 16.0,
+        "reward_risk_ratio": 2.81,
         "scenarios": {
           "bear": {
             "target_price": 17.89,
             "label": "A股20日低点支撑",
-            "irr_pct": -1.24,
-            "upside_pct": -6.1
+            "irr_pct": -1.16,
+            "upside_pct": -5.7
           },
           "base": {
             "target_price": 22.0,
             "label": "12M 1.20x 账面PB（+15.5% + 4.28%息）",
-            "irr_pct": 2.9,
-            "upside_pct": 15.5
+            "irr_pct": 3.0,
+            "upside_pct": 16.0
           },
           "bull": {
             "target_price": 25.0,
             "label": "交投放大估值抬升",
-            "irr_pct": 5.55,
-            "upside_pct": 31.2
+            "irr_pct": 5.67,
+            "upside_pct": 31.8
           }
         },
         "light": {
@@ -5490,13 +5490,13 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 10,
+        "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 59.4,
-          "defense_score": 49.4,
+          "total_score": 59.8,
+          "defense_score": 49.8,
           "forward_score": 10.0,
-          "odds_score": 22.0,
-          "floor_score": 7.4,
+          "odds_score": 22.2,
+          "floor_score": 7.6,
           "audit_score": 20.0,
           "leading_score": 5.5,
           "catalyst_score": 0.5,
@@ -5504,9 +5504,9 @@
           "diversify_score": 3.0,
           "has_forward_card": true,
           "forward_audit_status": "VERIFIED",
-          "price_stale": true,
+          "price_stale": false,
           "pool_name": "低波高息现金牛池",
-          "timing_gate": "⏳滞后10天·禁换仓 | 站上MA20 (+0.2%)",
+          "timing_gate": "贴近MA20 (-0.6%)",
           "pdf_gate_pass": true,
           "bubble_rank": 13,
           "bubble_tier": "VERIFIED_POOL"
@@ -5525,10 +5525,10 @@
           "market": "A",
           "code": "601318.SH",
           "currency": "CNY",
-          "price": 53.69,
-          "ma20": 54.83,
-          "price_date": "2026-12-18",
-          "price_source": "Wind快照"
+          "price": 55.1,
+          "ma20": 54.75,
+          "price_date": "2026-12-28",
+          "price_source": "Wind实测"
         },
         {
           "market": "H",
@@ -5579,7 +5579,7 @@
       },
       "gate": {
         "macro_gate_open": true,
-        "macro_gate_note": "破位 MA20（-2.08%）贴近 MA60（¥53.72），亮琥珀等右侧收复",
+        "macro_gate_note": "2026-12-28 Wind实测：A股 ¥55.10 重返并站稳 MA20（¥54.75，+0.64%），MACD 零轴上方金叉",
         "event_warning": "2027-03 下旬年报：核验 EV 假设（4.0%→3.5%）"
       },
       "portfolio_role": "T1 保险红利压舱候选",
@@ -5600,40 +5600,40 @@
         "primary_market": "A",
         "currency": "CNY",
         "currency_symbol": "¥",
-        "current_price": 53.69,
-        "ma20": 54.83,
-        "ma20_dev_pct": -2.08,
-        "price_date": "2026-12-18",
-        "price_source": "Wind快照",
-        "buy_gap_pct": -2.1,
-        "downside_to_floor_pct": -1.4,
+        "current_price": 55.1,
+        "ma20": 54.75,
+        "ma20_dev_pct": 0.64,
+        "price_date": "2026-12-28",
+        "price_source": "Wind实测",
+        "buy_gap_pct": 0.5,
+        "downside_to_floor_pct": -3.9,
         "base_target_price": 66.0,
-        "base_upside_pct": 22.9,
-        "reward_risk_ratio": 16.36,
+        "base_upside_pct": 19.8,
+        "reward_risk_ratio": 5.08,
         "scenarios": {
           "bear": {
             "target_price": 50.0,
             "label": "EV假设下修情绪扰动",
-            "irr_pct": -1.4,
-            "upside_pct": -6.9
+            "irr_pct": -1.92,
+            "upside_pct": -9.3
           },
           "base": {
             "target_price": 66.0,
             "label": "12M 0.70x P/EV（+23% + 5.03%息）",
-            "irr_pct": 4.19,
-            "upside_pct": 22.9
+            "irr_pct": 3.67,
+            "upside_pct": 19.8
           },
           "bull": {
             "target_price": 75.0,
             "label": "利率企稳+NBV修复",
-            "irr_pct": 6.86,
-            "upside_pct": 39.7
+            "irr_pct": 6.35,
+            "upside_pct": 36.1
           }
         },
         "light": {
-          "code": "AMBER",
-          "label": "估值便宜·等趋势/事件",
-          "reason": "估值已具安全垫，但破 MA20（-2.1%）"
+          "code": "GREEN",
+          "label": "可建仓",
+          "reason": "估值达标 + 站稳 MA20 甜蜜带 + 宏观门禁放行"
         },
         "upside_brief": "压测息 5.03%",
         "upside_sub": "0.70x 集团 P/EV（~¥66，+23%）+ 5.03% 息",
@@ -5658,13 +5658,13 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 10,
+        "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 72.0,
-          "defense_score": 55.3,
+          "total_score": 67.4,
+          "defense_score": 50.7,
           "forward_score": 16.7,
-          "odds_score": 23.3,
-          "floor_score": 12.0,
+          "odds_score": 21.7,
+          "floor_score": 9.0,
           "audit_score": 20.0,
           "leading_score": 8.0,
           "catalyst_score": 1.7,
@@ -5672,11 +5672,11 @@
           "diversify_score": 3.0,
           "has_forward_card": false,
           "forward_audit_status": "VERIFIED",
-          "price_stale": true,
+          "price_stale": false,
           "pool_name": "低波高息现金牛池",
-          "timing_gate": "⏳滞后10天·禁换仓 | 贴近MA20 (-2.1%)",
+          "timing_gate": "站上MA20 (+0.6%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 4,
+          "bubble_rank": 6,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -5693,9 +5693,9 @@
           "market": "A",
           "code": "601688.SH",
           "currency": "CNY",
-          "price": 16.68,
-          "ma20": 17.07,
-          "price_date": "2026-12-24",
+          "price": 16.66,
+          "ma20": 16.98,
+          "price_date": "2026-12-28",
           "price_source": "Wind实测"
         }
       ],
@@ -5740,7 +5740,7 @@
       },
       "gate": {
         "macro_gate_open": true,
-        "macro_gate_note": "破位 MA20（¥17.07，-2.28%），等放量收复 ¥17.07 或左侧 ≤¥16.20",
+        "macro_gate_note": "2026-12-28 Wind实测：¥16.66 贴近 MA20（¥16.98，-1.88%），静待放量收复",
         "event_warning": "缺本地 PDF 附注穿透"
       },
       "portfolio_role": "T2 稳健券商候选（74分）",
@@ -5761,43 +5761,43 @@
         "primary_market": "A",
         "currency": "CNY",
         "currency_symbol": "¥",
-        "current_price": 16.68,
-        "ma20": 17.07,
-        "ma20_dev_pct": -2.28,
-        "price_date": "2026-12-24",
+        "current_price": 16.66,
+        "ma20": 16.98,
+        "ma20_dev_pct": -1.88,
+        "price_date": "2026-12-28",
         "price_source": "Wind实测",
-        "buy_gap_pct": 3.0,
-        "downside_to_floor_pct": -12.6,
+        "buy_gap_pct": 2.8,
+        "downside_to_floor_pct": -12.5,
         "base_target_price": 25.5,
-        "base_upside_pct": 52.9,
-        "reward_risk_ratio": 4.2,
+        "base_upside_pct": 53.1,
+        "reward_risk_ratio": 4.25,
         "scenarios": {
           "bear": {
             "target_price": 19.22,
             "label": "ADT长缩（含息IRR +5.41%）",
-            "irr_pct": 2.86,
-            "upside_pct": 15.2
+            "irr_pct": 2.9,
+            "upside_pct": 15.4
           },
           "base": {
             "target_price": 25.5,
             "label": "常态交投（含息IRR +11.77%）",
-            "irr_pct": 8.83,
-            "upside_pct": 52.9
+            "irr_pct": 8.87,
+            "upside_pct": 53.1
           },
           "bull": {
             "target_price": 31.0,
             "label": "财富管理+投行共振",
-            "irr_pct": 13.14,
-            "upside_pct": 85.9
+            "irr_pct": 13.2,
+            "upside_pct": 86.1
           }
         },
         "light": {
           "code": "AMBER",
           "label": "估值便宜·等趋势/事件",
-          "reason": "估值已具安全垫，但破 MA20（-2.3%）"
+          "reason": "估值已具安全垫，但破 MA20（-1.9%）"
         },
         "upside_brief": "含息 +11.8%/年",
-        "upside_sub": "空间 +52.9%",
+        "upside_sub": "空间 +53.1%",
         "drift_warning": null,
         "assumption_stale": false,
         "filings": {
@@ -5810,12 +5810,12 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 4,
+        "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 46.6,
-          "defense_score": 29.6,
+          "total_score": 46.7,
+          "defense_score": 29.7,
           "forward_score": 17.0,
-          "odds_score": 20.2,
+          "odds_score": 20.3,
           "floor_score": 7.4,
           "audit_score": 2.0,
           "leading_score": 6.0,
@@ -5824,9 +5824,9 @@
           "diversify_score": 3.0,
           "has_forward_card": false,
           "forward_audit_status": "MISSING",
-          "price_stale": true,
+          "price_stale": false,
           "pool_name": "低波高息现金牛池",
-          "timing_gate": "⏳滞后4天·禁换仓 | 贴近MA20 (-2.3%)",
+          "timing_gate": "贴近MA20 (-1.9%)",
           "pdf_gate_pass": false,
           "bubble_rank": 20,
           "bubble_tier": "CHALLENGER_NEED_PDF"
@@ -6158,9 +6158,9 @@
           "market": "A",
           "code": "603456.SH",
           "currency": "CNY",
-          "price": 15.84,
-          "ma20": null,
-          "price_date": "2026-12-22",
+          "price": 16.23,
+          "ma20": 15.98,
+          "price_date": "2026-12-28",
           "price_source": "Wind实测"
         }
       ],
@@ -6198,7 +6198,7 @@
       },
       "gate": {
         "macro_gate_open": true,
-        "macro_gate_note": "估值已低于悲观 DCF 安全垫极厚，但缺最新 MA20 与附注 PDF，暂亮琥珀等趋势/补作业",
+        "macro_gate_note": "2026-12-28 Wind实测：A股 ¥16.23 站上 MA20（¥15.98，+1.56%），MACD 零轴上方多头红柱",
         "event_warning": "待补最新 MA20 确认与 2026 年报附注穿透"
       },
       "portfolio_role": "T2 医药现金牛深度价值",
@@ -6237,42 +6237,42 @@
         "primary_market": "A",
         "currency": "CNY",
         "currency_symbol": "¥",
-        "current_price": 15.84,
-        "ma20": null,
-        "ma20_dev_pct": null,
-        "price_date": "2026-12-22",
+        "current_price": 16.23,
+        "ma20": 15.98,
+        "ma20_dev_pct": 1.56,
+        "price_date": "2026-12-28",
         "price_source": "Wind实测",
-        "buy_gap_pct": -1.8,
-        "downside_to_floor_pct": -9.9,
+        "buy_gap_pct": 0.6,
+        "downside_to_floor_pct": -12.1,
         "base_target_price": 20.25,
-        "base_upside_pct": 27.8,
-        "reward_risk_ratio": 2.81,
+        "base_upside_pct": 24.8,
+        "reward_risk_ratio": 2.05,
         "scenarios": {
           "bear": {
             "target_price": 14.27,
             "label": "2027E SOTP保守底（悲观DCF ¥16.13）",
-            "irr_pct": -2.06,
-            "upside_pct": -9.9
+            "irr_pct": -2.54,
+            "upside_pct": -12.1
           },
           "base": {
             "target_price": 20.25,
             "label": "客观合理中枢 ¥18.5–22.0（+27.8%）",
-            "irr_pct": 5.01,
-            "upside_pct": 27.8
+            "irr_pct": 4.52,
+            "upside_pct": 24.8
           },
           "bull": {
             "target_price": 27.99,
             "label": "10年 FCFF DCF 基准（WACC 8.5%）",
-            "irr_pct": 12.0,
-            "upside_pct": 76.7
+            "irr_pct": 11.5,
+            "upside_pct": 72.5
           }
         },
         "light": {
-          "code": "AMBER",
-          "label": "估值便宜·等趋势/事件",
-          "reason": "估值已具安全垫，但待补 MA20 右侧确认"
+          "code": "GREEN",
+          "label": "可建仓",
+          "reason": "估值达标 + 站稳 MA20 甜蜜带 + 宏观门禁放行"
         },
-        "upside_brief": "空间 +27.8%",
+        "upside_brief": "空间 +24.8%",
         "upside_sub": "2027E",
         "drift_warning": null,
         "assumption_stale": false,
@@ -6295,13 +6295,13 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 6,
+        "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 58.3,
-          "defense_score": 48.1,
+          "total_score": 56.0,
+          "defense_score": 45.8,
           "forward_score": 10.2,
-          "odds_score": 23.1,
-          "floor_score": 7.0,
+          "odds_score": 21.6,
+          "floor_score": 6.2,
           "audit_score": 18.0,
           "leading_score": 4.5,
           "catalyst_score": 0.0,
@@ -6309,9 +6309,9 @@
           "diversify_score": 5.0,
           "has_forward_card": true,
           "forward_audit_status": "VERIFIED",
-          "price_stale": true,
+          "price_stale": false,
           "pool_name": "低波高息现金牛池",
-          "timing_gate": "⏳滞后6天·禁换仓 | 待补MA20",
+          "timing_gate": "站上MA20 (+1.6%)",
           "pdf_gate_pass": true,
           "bubble_rank": 15,
           "bubble_tier": "VERIFIED_POOL"
@@ -6330,9 +6330,9 @@
           "market": "A",
           "code": "688266.SH",
           "currency": "CNY",
-          "price": 82.62,
-          "ma20": null,
-          "price_date": "2026-12-22",
+          "price": 74.78,
+          "ma20": 78.84,
+          "price_date": "2026-12-28",
           "price_source": "Wind实测"
         }
       ],
@@ -6370,7 +6370,7 @@
       },
       "gate": {
         "macro_gate_open": true,
-        "macro_gate_note": "处合理区间上沿，盯紧艾伯维 ZG006 海外选择权催化与 ¥70 下方买点",
+        "macro_gate_note": "2026-12-28 Wind实测：¥74.78 低于 MA20（¥78.84，-5.15%），距建仓价 ¥70.00 显著收窄至 +6.8%",
         "event_warning": "最大单一灰犀牛：艾伯维不行使 ZG006 海外选择权"
       },
       "portfolio_role": "T2 创新药事件期权观察",
@@ -6391,42 +6391,42 @@
         "primary_market": "A",
         "currency": "CNY",
         "currency_symbol": "¥",
-        "current_price": 82.62,
-        "ma20": null,
-        "ma20_dev_pct": null,
-        "price_date": "2026-12-22",
+        "current_price": 74.78,
+        "ma20": 78.84,
+        "ma20_dev_pct": -5.15,
+        "price_date": "2026-12-28",
         "price_source": "Wind实测",
-        "buy_gap_pct": 18.0,
-        "downside_to_floor_pct": -49.2,
+        "buy_gap_pct": 6.8,
+        "downside_to_floor_pct": -43.8,
         "base_target_price": 76.65,
-        "base_upside_pct": -7.2,
-        "reward_risk_ratio": null,
+        "base_upside_pct": 2.5,
+        "reward_risk_ratio": 0.06,
         "scenarios": {
           "bear": {
             "target_price": 52.3,
             "label": "rNPV 悲观情景（-36.7%）",
-            "irr_pct": -8.7,
-            "upside_pct": -36.7
+            "irr_pct": -6.89,
+            "upside_pct": -30.1
           },
           "base": {
             "target_price": 76.65,
             "label": "全专利周期 rNPV 基准（WACC 9.5%）",
-            "irr_pct": -1.48,
-            "upside_pct": -7.2
+            "irr_pct": 0.49,
+            "upside_pct": 2.5
           },
           "bull": {
             "target_price": 107.65,
             "label": "ZG006 海外大超预期（+30.3%）",
-            "irr_pct": 5.41,
-            "upside_pct": 30.3
+            "irr_pct": 7.55,
+            "upside_pct": 44.0
           }
         },
         "light": {
-          "code": "SLATE",
-          "label": "观察等待",
-          "reason": "基本面优质但尚未到左侧击球区或右侧放量确认位"
+          "code": "AMBER",
+          "label": "接近建仓位",
+          "reason": "距主建仓锚仅 +6.8%，密切盯盘"
         },
-        "upside_brief": "空间 -7.2%",
+        "upside_brief": "空间 +2.5%",
         "upside_sub": "rNPV",
         "drift_warning": null,
         "assumption_stale": false,
@@ -6440,13 +6440,13 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 6,
+        "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 34.8,
-          "defense_score": 15.8,
+          "total_score": 39.1,
+          "defense_score": 20.1,
           "forward_score": 19.0,
-          "odds_score": 12.3,
-          "floor_score": 1.5,
+          "odds_score": 17.9,
+          "floor_score": 0.2,
           "audit_score": 2.0,
           "leading_score": 6.0,
           "catalyst_score": 3.0,
@@ -6454,11 +6454,11 @@
           "diversify_score": 5.0,
           "has_forward_card": false,
           "forward_audit_status": "MISSING",
-          "price_stale": true,
+          "price_stale": false,
           "pool_name": "低波高息现金牛池",
-          "timing_gate": "⏳滞后6天·禁换仓 | 待补MA20",
+          "timing_gate": "破MA20 (-5.2%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 30,
+          "bubble_rank": 28,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -6645,7 +6645,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "贴近MA20 (-2.1%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 6,
+          "bubble_rank": 7,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -7014,7 +7014,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "站上MA20 (+9.6%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 28,
+          "bubble_rank": 29,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -7538,7 +7538,7 @@
           "light": "AMBER"
         },
         {
-          "rank": 7,
+          "rank": 5,
           "id": "zijin",
           "name": "紫金矿业",
           "code": "601899.SH",
@@ -7547,11 +7547,11 @@
           "in_core_8": true,
           "pdf_count": 3,
           "version": "v2.0",
-          "total_score": 66.7,
-          "defense_score": 47.2,
+          "total_score": 68.2,
+          "defense_score": 48.7,
           "forward_score": 19.5,
-          "odds_score": 22.0,
-          "floor_score": 5.2,
+          "odds_score": 23.1,
+          "floor_score": 5.6,
           "audit_score": 20.0,
           "leading_score": 10.3,
           "catalyst_score": 2.7,
@@ -7559,9 +7559,9 @@
           "diversify_score": 2.5,
           "has_forward_card": true,
           "forward_audit_status": "VERIFIED",
-          "price_stale": true,
-          "timing_gate": "⏳滞后10天·禁换仓 | 站上MA20 (+2.2%)",
-          "buy_gap_pct": 0.0,
+          "price_stale": false,
+          "timing_gate": "贴近MA20 (-0.7%)",
+          "buy_gap_pct": -1.8,
           "light": "GREEN"
         },
         {
@@ -7621,7 +7621,7 @@
       ],
       "低波高息现金牛池": [
         {
-          "rank": 4,
+          "rank": 6,
           "id": "pingan",
           "name": "中国平安",
           "code": "601318.SH",
@@ -7630,11 +7630,11 @@
           "in_core_8": false,
           "pdf_count": 3,
           "version": "v2.2",
-          "total_score": 72.0,
-          "defense_score": 55.3,
+          "total_score": 67.4,
+          "defense_score": 50.7,
           "forward_score": 16.7,
-          "odds_score": 23.3,
-          "floor_score": 12.0,
+          "odds_score": 21.7,
+          "floor_score": 9.0,
           "audit_score": 20.0,
           "leading_score": 8.0,
           "catalyst_score": 1.7,
@@ -7642,13 +7642,13 @@
           "diversify_score": 3.0,
           "has_forward_card": false,
           "forward_audit_status": "VERIFIED",
-          "price_stale": true,
-          "timing_gate": "⏳滞后10天·禁换仓 | 贴近MA20 (-2.1%)",
-          "buy_gap_pct": -2.1,
-          "light": "AMBER"
+          "price_stale": false,
+          "timing_gate": "站上MA20 (+0.6%)",
+          "buy_gap_pct": 0.5,
+          "light": "GREEN"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "id": "weichai",
           "name": "潍柴动力",
           "code": "000338.SZ",
@@ -7711,11 +7711,11 @@
           "in_core_8": true,
           "pdf_count": 3,
           "version": "v2.2",
-          "total_score": 59.4,
-          "defense_score": 49.4,
+          "total_score": 59.8,
+          "defense_score": 49.8,
           "forward_score": 10.0,
-          "odds_score": 22.0,
-          "floor_score": 7.4,
+          "odds_score": 22.2,
+          "floor_score": 7.6,
           "audit_score": 20.0,
           "leading_score": 5.5,
           "catalyst_score": 0.5,
@@ -7723,9 +7723,9 @@
           "diversify_score": 3.0,
           "has_forward_card": true,
           "forward_audit_status": "VERIFIED",
-          "price_stale": true,
-          "timing_gate": "⏳滞后10天·禁换仓 | 站上MA20 (+0.2%)",
-          "buy_gap_pct": 0.0,
+          "price_stale": false,
+          "timing_gate": "贴近MA20 (-0.6%)",
+          "buy_gap_pct": -0.4,
           "light": "GREEN"
         }
       ],
@@ -7785,7 +7785,7 @@
           "light": "AMBER"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "id": "amlogic",
           "name": "晶晨股份",
           "code": "688099.SH",
@@ -7924,33 +7924,6 @@
       },
       {
         "rank": 4,
-        "id": "pingan",
-        "name": "中国平安",
-        "code": "601318.SH",
-        "sector": "非银金融",
-        "pool_name": "低波高息现金牛池",
-        "in_core_8": false,
-        "pdf_count": 3,
-        "version": "v2.2",
-        "total_score": 72.0,
-        "defense_score": 55.3,
-        "forward_score": 16.7,
-        "odds_score": 23.3,
-        "floor_score": 12.0,
-        "audit_score": 20.0,
-        "leading_score": 8.0,
-        "catalyst_score": 1.7,
-        "variant_score": 4.0,
-        "diversify_score": 3.0,
-        "has_forward_card": false,
-        "forward_audit_status": "VERIFIED",
-        "price_stale": true,
-        "timing_gate": "⏳滞后10天·禁换仓 | 贴近MA20 (-2.1%)",
-        "buy_gap_pct": -2.1,
-        "light": "AMBER"
-      },
-      {
-        "rank": 5,
         "id": "amlogic",
         "name": "晶晨股份",
         "code": "688099.SH",
@@ -7977,7 +7950,61 @@
         "light": "AMBER"
       },
       {
+        "rank": 5,
+        "id": "zijin",
+        "name": "紫金矿业",
+        "code": "601899.SH",
+        "sector": "有色与资源（铜/铝/金/稀土）",
+        "pool_name": "硬资产周期池",
+        "in_core_8": true,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 68.2,
+        "defense_score": 48.7,
+        "forward_score": 19.5,
+        "odds_score": 23.1,
+        "floor_score": 5.6,
+        "audit_score": 20.0,
+        "leading_score": 10.3,
+        "catalyst_score": 2.7,
+        "variant_score": 4.0,
+        "diversify_score": 2.5,
+        "has_forward_card": true,
+        "forward_audit_status": "VERIFIED",
+        "price_stale": false,
+        "timing_gate": "贴近MA20 (-0.7%)",
+        "buy_gap_pct": -1.8,
+        "light": "GREEN"
+      },
+      {
         "rank": 6,
+        "id": "pingan",
+        "name": "中国平安",
+        "code": "601318.SH",
+        "sector": "非银金融",
+        "pool_name": "低波高息现金牛池",
+        "in_core_8": false,
+        "pdf_count": 3,
+        "version": "v2.2",
+        "total_score": 67.4,
+        "defense_score": 50.7,
+        "forward_score": 16.7,
+        "odds_score": 21.7,
+        "floor_score": 9.0,
+        "audit_score": 20.0,
+        "leading_score": 8.0,
+        "catalyst_score": 1.7,
+        "variant_score": 4.0,
+        "diversify_score": 3.0,
+        "has_forward_card": false,
+        "forward_audit_status": "VERIFIED",
+        "price_stale": false,
+        "timing_gate": "站上MA20 (+0.6%)",
+        "buy_gap_pct": 0.5,
+        "light": "GREEN"
+      },
+      {
+        "rank": 7,
         "id": "weichai",
         "name": "潍柴动力",
         "code": "000338.SZ",
@@ -8002,33 +8029,6 @@
         "timing_gate": "贴近MA20 (-2.1%)",
         "buy_gap_pct": 0.8,
         "light": "AMBER"
-      },
-      {
-        "rank": 7,
-        "id": "zijin",
-        "name": "紫金矿业",
-        "code": "601899.SH",
-        "sector": "有色与资源（铜/铝/金/稀土）",
-        "pool_name": "硬资产周期池",
-        "in_core_8": true,
-        "pdf_count": 3,
-        "version": "v2.0",
-        "total_score": 66.7,
-        "defense_score": 47.2,
-        "forward_score": 19.5,
-        "odds_score": 22.0,
-        "floor_score": 5.2,
-        "audit_score": 20.0,
-        "leading_score": 10.3,
-        "catalyst_score": 2.7,
-        "variant_score": 4.0,
-        "diversify_score": 2.5,
-        "has_forward_card": true,
-        "forward_audit_status": "VERIFIED",
-        "price_stale": true,
-        "timing_gate": "⏳滞后10天·禁换仓 | 站上MA20 (+2.2%)",
-        "buy_gap_pct": 0.0,
-        "light": "GREEN"
       },
       {
         "rank": 8,
@@ -8123,10 +8123,10 @@
         "in_core_8": false,
         "pdf_count": 0,
         "version": "v1.0",
-        "total_score": 46.6,
-        "defense_score": 29.6,
+        "total_score": 46.7,
+        "defense_score": 29.7,
         "forward_score": 17.0,
-        "odds_score": 20.2,
+        "odds_score": 20.3,
         "floor_score": 7.4,
         "audit_score": 2.0,
         "leading_score": 6.0,
@@ -8135,9 +8135,9 @@
         "diversify_score": 3.0,
         "has_forward_card": false,
         "forward_audit_status": "MISSING",
-        "price_stale": true,
-        "timing_gate": "⏳滞后4天·禁换仓 | 贴近MA20 (-2.3%)",
-        "buy_gap_pct": 3.0,
+        "price_stale": false,
+        "timing_gate": "贴近MA20 (-1.9%)",
+        "buy_gap_pct": 2.8,
         "light": "AMBER"
       },
       {
@@ -8195,7 +8195,34 @@
         "light": "AMBER"
       },
       {
-        "rank": 29,
+        "rank": 28,
+        "id": "zelgen",
+        "name": "泽璟制药",
+        "code": "688266.SH",
+        "sector": "医药生物",
+        "pool_name": "低波高息现金牛池",
+        "in_core_8": false,
+        "pdf_count": 0,
+        "version": "v1.0",
+        "total_score": 39.1,
+        "defense_score": 20.1,
+        "forward_score": 19.0,
+        "odds_score": 17.9,
+        "floor_score": 0.2,
+        "audit_score": 2.0,
+        "leading_score": 6.0,
+        "catalyst_score": 3.0,
+        "variant_score": 5.0,
+        "diversify_score": 5.0,
+        "has_forward_card": false,
+        "forward_audit_status": "MISSING",
+        "price_stale": false,
+        "timing_gate": "破MA20 (-5.2%)",
+        "buy_gap_pct": 6.8,
+        "light": "AMBER"
+      },
+      {
+        "rank": 30,
         "id": "3peak",
         "name": "思瑞浦",
         "code": "688536.SH",
@@ -8219,33 +8246,6 @@
         "price_stale": false,
         "timing_gate": "破MA20 (-14.2%)",
         "buy_gap_pct": 19.6,
-        "light": "SLATE"
-      },
-      {
-        "rank": 30,
-        "id": "zelgen",
-        "name": "泽璟制药",
-        "code": "688266.SH",
-        "sector": "医药生物",
-        "pool_name": "低波高息现金牛池",
-        "in_core_8": false,
-        "pdf_count": 0,
-        "version": "v1.0",
-        "total_score": 34.8,
-        "defense_score": 15.8,
-        "forward_score": 19.0,
-        "odds_score": 12.3,
-        "floor_score": 1.5,
-        "audit_score": 2.0,
-        "leading_score": 6.0,
-        "catalyst_score": 3.0,
-        "variant_score": 5.0,
-        "diversify_score": 5.0,
-        "has_forward_card": false,
-        "forward_audit_status": "MISSING",
-        "price_stale": true,
-        "timing_gate": "⏳滞后6天·禁换仓 | 待补MA20",
-        "buy_gap_pct": 18.0,
         "light": "SLATE"
       },
       {
@@ -8283,8 +8283,8 @@
         "in_score": 74.6,
         "out_name": "广发证券",
         "out_code": "000776.SZ",
-        "out_score": 59.4,
-        "delta": 15.2
+        "out_score": 59.8,
+        "delta": 14.8
       },
       {
         "in_name": "晶晨股份",
@@ -8292,18 +8292,21 @@
         "in_score": 69.5,
         "out_name": "广发证券",
         "out_code": "000776.SZ",
-        "out_score": 59.4,
-        "delta": 10.1
+        "out_score": 59.8,
+        "delta": 9.7
+      },
+      {
+        "in_name": "中国平安",
+        "in_code": "601318.SH",
+        "in_score": 67.4,
+        "out_name": "广发证券",
+        "out_code": "000776.SZ",
+        "out_score": 59.8,
+        "delta": 7.6
       }
     ]
   },
-  "alerts": [
-    {
-      "type": "price_date_tear",
-      "stock": "全库基准日",
-      "msg": "价格基准日跨度 2026-12-18 ~ 2026-12-28，共 7 家标的滞后最新日 >3 天（建议在本地运行 refresh_prices.py 对齐）"
-    }
-  ],
+  "alerts": [],
   "unregistered_final_reports": [
     "01_半导体与电子/模拟IC设计/final/300661_圣邦股份_深度投研报告_20261225.md",
     "01_半导体与电子/模拟IC设计/final/中国模拟 IC 设计龙头战略对比与终局推演_20261227.md",
@@ -8324,13 +8327,13 @@
   ],
   "stats": {
     "total_issuers": 44,
-    "green_count": 3,
-    "amber_count": 16,
+    "green_count": 5,
+    "amber_count": 15,
     "t4_count": 3,
-    "alert_count": 1,
-    "price_date_span": "2026-12-18 ~ 2026-12-28",
+    "alert_count": 0,
+    "price_date_span": "2026-12-25 ~ 2026-12-28",
     "latest_price_date": "2026-12-28",
-    "price_lag_count": 7,
+    "price_lag_count": 0,
     "missing_pdf_issuers": 12
   }
 }

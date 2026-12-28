@@ -1542,10 +1542,10 @@ stocks:
   - market: A
     code: 601899.SH
     currency: CNY
-    price: 25.04
-    ma20: 24.51
-    price_date: '2026-12-18'
-    price_source: Wind快照
+    price: 24.58
+    ma20: 24.76
+    price_date: '2026-12-28'
+    price_source: Wind实测
   - market: H
     code: 02899.HK
     currency: HKD
@@ -1588,7 +1588,7 @@ stocks:
       upside_summary: 2027E PE 9.22x；铜价每涨 +10% 增厚净利 +¥55.5 亿（+7.4%）
   gate:
     macro_gate_open: true
-    macro_gate_note: 站稳 MA20 甜蜜带（+2.16%）；按 30%–45% 预算试仓，1/27 FOMC 后再加满
+    macro_gate_note: 2026-12-28 Wind实测：¥24.58 略低于 MA20（¥24.76，-0.73%），处于 20 日区间（23.82–25.48）中枢
     event_warning: 2027-01-27 美联储 FOMC 议息
   portfolio_role: T1 金铜压舱石底仓（84.0分）
   portfolio_conflict: 跨黄金+铜双线单席合并；资源总仓 ≤33.3%（Lucky 已持华锡 15.61%）
@@ -1865,10 +1865,10 @@ stocks:
   - market: A
     code: 600988.SH
     currency: CNY
-    price: 34.36
-    ma20: 37.95
-    price_date: '2026-12-23'
-    price_source: Wind快照
+    price: 31.75
+    ma20: 37.31
+    price_date: '2026-12-28'
+    price_source: Wind实测
   model_json: null
   canonical_report: 03_有色与资源/黄金/final/2027_贵金属金银_买方实战投资备忘录.md
   report_synced_date: '2026-12-28'
@@ -1894,7 +1894,7 @@ stocks:
       upside_summary: 金价弹性高，但 2026 产量指引失约须严控右侧门槛
   gate:
     macro_gate_open: false
-    macro_gate_note: 黄金四锚仅 2/4（DXY/GLD 压制）且破位 MA20 -9.5%，严格等待
+    macro_gate_note: 2026-12-28 Wind实测：¥31.75 显著低于 MA20（¥37.31，-14.90%），RSI6 超卖（13.36），左侧观察
     event_warning: 2026Q4 产金能否达 3.5–4.0t 为关键技改试金石
   portfolio_role: T2 黄金弹性观察
   portfolio_conflict: 受资源大类总仓 ≤33.3% 约束
@@ -2169,10 +2169,10 @@ stocks:
   - market: A
     code: 000776.SZ
     currency: CNY
-    price: 19.05
-    ma20: 19.01
-    price_date: '2026-12-18'
-    price_source: Wind快照
+    price: 18.97
+    ma20: 19.08
+    price_date: '2026-12-28'
+    price_source: Wind实测
   model_json: 04_非银金融/verification/latest_refresh_snapshot.json
   canonical_report: 04_非银金融/final/2027_非银金融_买方实战投资备忘录.md
   report_synced_date: '2026-12-28'
@@ -2207,7 +2207,8 @@ stocks:
       solvency_or_cb_note: 稳态分红率 36.1%，资管含金量高
   gate:
     macro_gate_open: true
-    macro_gate_note: A 股（+0.20%）站稳 MA20（¥19.01）甜蜜带，估值+趋势双放行
+    macro_gate_note: 2026-12-28 Wind实测：¥18.97 略低于 MA20（¥19.08，-0.58%），仍守防抖线 ¥18.73
+      上方
     event_warning: 不追高 >+15%（A ¥21.86 止盈警戒）
   portfolio_role: T1 券商首选底仓（76分）
   portfolio_conflict: 与国泰海通相关性 0.668（>0.65 合并计仓红线）
@@ -2243,10 +2244,10 @@ stocks:
   - market: A
     code: 601318.SH
     currency: CNY
-    price: 53.69
-    ma20: 54.83
-    price_date: '2026-12-18'
-    price_source: Wind快照
+    price: 55.1
+    ma20: 54.75
+    price_date: '2026-12-28'
+    price_source: Wind实测
   - market: H
     code: 02318.HK
     currency: HKD
@@ -2287,7 +2288,7 @@ stocks:
       solvency_or_cb_note: 核心偿付 165.6%；CB 极限稀释 ~5.0%
   gate:
     macro_gate_open: true
-    macro_gate_note: 破位 MA20（-2.08%）贴近 MA60（¥53.72），亮琥珀等右侧收复
+    macro_gate_note: 2026-12-28 Wind实测：A股 ¥55.10 重返并站稳 MA20（¥54.75，+0.64%），MACD 零轴上方金叉
     event_warning: 2027-03 下旬年报：核验 EV 假设（4.0%→3.5%）
   portfolio_role: T1 保险红利压舱候选
   portfolio_conflict: 与中国人保相关性 0.771（>0.65 合并计仓红线）
@@ -2309,9 +2310,9 @@ stocks:
   - market: A
     code: 601688.SH
     currency: CNY
-    price: 16.68
-    ma20: 17.07
-    price_date: '2026-12-24'
+    price: 16.66
+    ma20: 16.98
+    price_date: '2026-12-28'
     price_source: Wind实测
   model_json: null
   canonical_report: 04_非银金融/final/601688_华泰证券_深度研究与客观定价_20261227.md
@@ -2349,7 +2350,7 @@ stocks:
       solvency_or_cb_note: 未穿透 PDF 前信念分封顶于广发（76分）之下
   gate:
     macro_gate_open: true
-    macro_gate_note: 破位 MA20（¥17.07，-2.28%），等放量收复 ¥17.07 或左侧 ≤¥16.20
+    macro_gate_note: 2026-12-28 Wind实测：¥16.66 贴近 MA20（¥16.98，-1.88%），静待放量收复
     event_warning: 缺本地 PDF 附注穿透
   portfolio_role: T2 稳健券商候选（74分）
   portfolio_conflict: null
@@ -2503,9 +2504,9 @@ stocks:
   - market: A
     code: 603456.SH
     currency: CNY
-    price: 15.84
-    ma20: null
-    price_date: '2026-12-22'
+    price: 16.23
+    ma20: 15.98
+    price_date: '2026-12-28'
     price_source: Wind实测
   model_json: null
   canonical_report: 02_医药生物/final/九洲药业_深度研究与客观定价_202612.md
@@ -2537,7 +2538,7 @@ stocks:
     chip_floor: 28.74 亿净现金 + 悲观 DCF ¥16.13 兜底
   gate:
     macro_gate_open: true
-    macro_gate_note: 估值已低于悲观 DCF 安全垫极厚，但缺最新 MA20 与附注 PDF，暂亮琥珀等趋势/补作业
+    macro_gate_note: 2026-12-28 Wind实测：A股 ¥16.23 站上 MA20（¥15.98，+1.56%），MACD 零轴上方多头红柱
     event_warning: 待补最新 MA20 确认与 2026 年报附注穿透
   portfolio_role: T2 医药现金牛深度价值
   portfolio_conflict: null
@@ -2573,9 +2574,9 @@ stocks:
   - market: A
     code: 688266.SH
     currency: CNY
-    price: 82.62
-    ma20: null
-    price_date: '2026-12-22'
+    price: 74.78
+    ma20: 78.84
+    price_date: '2026-12-28'
     price_source: Wind实测
   model_json: null
   canonical_report: 02_医药生物/final/泽璟制药_鼎龙股份_深度研究与客观定价_202612.md
@@ -2606,7 +2607,8 @@ stocks:
     chip_floor: 52周低点 ¥71.52 / 已上市4药+现金硬底 ¥42
   gate:
     macro_gate_open: true
-    macro_gate_note: 处合理区间上沿，盯紧艾伯维 ZG006 海外选择权催化与 ¥70 下方买点
+    macro_gate_note: 2026-12-28 Wind实测：¥74.78 低于 MA20（¥78.84，-5.15%），距建仓价 ¥70.00 显著收窄至
+      +6.8%
     event_warning: 最大单一灰犀牛：艾伯维不行使 ZG006 海外选择权
   portfolio_role: T2 创新药事件期权观察
   portfolio_conflict: null

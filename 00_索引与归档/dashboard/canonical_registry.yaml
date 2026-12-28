@@ -131,6 +131,7 @@ stocks:
       - "核验高纯合成石英砂及 AI 高频高速石英布大客户认证与放量节奏"
       - "监控解禁后大股东减持节奏及是否放量收复 MA20（¥64.96）"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 12
       leading_indicator_trend: "加速 ↑"
       leading_indicator_note: "AI 高频高速石英布（Q 布）切入核心算力供应链认证，半导体石英材料稳增"
@@ -412,6 +413,7 @@ stocks:
     watchpoints:
       - "跟踪晨晖股权整合与开物真空泵出货/毛利率"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 11
       leading_indicator_trend: "加速 ↑"
       leading_indicator_note: "射频电源国产替代导入加速，开物真空泵并表爬坡"
@@ -468,6 +470,7 @@ stocks:
     watchpoints:
       - "跟踪 STS8600 订单落地与战略股权池减值/变现"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 12
       leading_indicator_trend: "加速 ↑"
       leading_indicator_note: "模拟测试机基本盘稳健，STS8600 在 SoC/AI 测试领域持续客户验证与导入"
@@ -662,6 +665,7 @@ stocks:
       - "2 月下旬业绩快报核验 Q4 毛利率 ≥49.0%、全年净利 ≥7.0 亿"
       - "跟踪 ESP32-P4/S31 放量与 CES 后右侧信号"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 13
       leading_indicator_trend: "加速 ↑↑"
       leading_indicator_note: "ESP32-P4/S31 新品周期启动，全球开发者生态复利带动毛利率企稳 49%+"
@@ -717,6 +721,7 @@ stocks:
     watchpoints:
       - "2027-01 下旬核验全年归母净利是否落入 16.5–17.5 亿区间"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 13
       leading_indicator_trend: "加速 ↑↑"
       leading_indicator_note: "端侧高算力 SoC 出货量与均价双升，业绩兑现度居端侧 AIoT 第一梯队"
@@ -776,12 +781,14 @@ stocks:
       - "跟踪第二代存内计算 SoC 客户导入与毛利率企稳"
       - "观察是否回踩 ¥38.5–41.5 第1枪狙击位"
     forward_edge:
-      leading_indicator_score: 13
+      audit_status: "VERIFIED"
+      model_ref: "00_索引与归档/dashboard/forward_edge_scorer.py"
+      leading_indicator_score: 11.0
       leading_indicator_trend: "加速 ↑↑"
       leading_indicator_note: "第二代存内计算芯片（CIM）端侧 AI 音频客户导入加速，毛利率维持高位"
-      catalyst_score: 12
+      catalyst_score: 8.5
       catalyst_note: "2027-01-06 CES 开幕新品催化 + 2027H1 AI 眼镜/耳机大客户量产"
-      variant_view_score: 8
+      variant_view_score: 6.5
       variant_view_note: "市场误将其当普通低端蓝牙音频芯片，低估了低功耗端侧算力渗透率二阶导"
       flh_bets:
         - { due_date: "2027-01-31", statement: "CES 2027 期间出现搭载端侧 AI 低功耗音频芯片的头部终端新品发布", prob_pct: 65, outcome: null }
@@ -832,6 +839,7 @@ stocks:
     watchpoints:
       - "跟踪 6nm 端侧芯片与汽车电子营收占比提升"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 12
       leading_indicator_trend: "加速 ↑"
       leading_indicator_note: "6nm 端侧智能芯片与汽车电子收入占比持续抬升，平滑传统机顶盒波动"
@@ -1070,6 +1078,7 @@ stocks:
     watchpoints:
       - "跟踪工业/汽车内循环占比提升与申矽凌现金流改善"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 11
       leading_indicator_trend: "企稳 ↑"
       leading_indicator_note: "工业/汽车模拟 IC 国产替代内循环占比抬升，库存去化进入尾声"
@@ -1230,6 +1239,7 @@ stocks:
       - "跟踪云南枯水期水电供给与氧化铝价格回落节奏"
       - "盯紧放量收复 MA20（¥20.35）右侧确认"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 10
       leading_indicator_trend: "企稳 ↑"
       leading_indicator_note: "国内电解铝产能天花板硬约束，氧化铝成本回落驱动单吨利润修复"
@@ -1295,6 +1305,7 @@ stocks:
       - "2027-01-27 FOMC 与 DXY 是否跌破 MA20（104.97）"
       - "跟踪卡莫阿-卡库拉 2027 年 50–54 万吨复产指引"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 12
       leading_indicator_trend: "加速 ↑"
       leading_indicator_note: "铜金产量中枢持续上移，LME 铜现期结构偏紧与全球矿山 CapEx 不足"
@@ -1361,12 +1372,14 @@ stocks:
       - "2027-01-31 Terra 出清与放量站稳 MA20（¥47.13）转绿灯"
       - "跟踪 Lubambe 技改完工与 2027 产铜量兑现"
     forward_edge:
-      leading_indicator_score: 13
+      audit_status: "VERIFIED"
+      model_ref: "00_索引与归档/dashboard/forward_edge_scorer.py"
+      leading_indicator_score: 11.5
       leading_indicator_trend: "加速 ↑↑"
       leading_indicator_note: "矿服出海长单压舱，自有铜矿 Lubambe 技改完工带来量增二阶导拐点"
-      catalyst_score: 13
+      catalyst_score: 9.0
       catalyst_note: "2027-01-31 Terra 减持出清窗口 + 2027 铜矿放量爬坡"
-      variant_view_score: 9
+      variant_view_score: 6.0
       variant_view_note: "市场仍按传统矿山工程股低估值定价，未充分计入矿服转矿主带来的盈利跃迁"
       flh_bets:
         - { due_date: "2027-01-31", statement: "Terra 相关减持压力阶段性出清且股价未有效跌破 ¥42.80 铁底", prob_pct: 70, outcome: null }
@@ -1426,6 +1439,7 @@ stocks:
       - "紧盯 2027-01-24 12 亿美元 H 股 CB 到期兑付情况"
       - "等 2027-01-27 FOMC 后切换主攻仓"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 13
       leading_indicator_trend: "加速 ↑↑"
       leading_indicator_note: "刚果（金）世界级铜钴矿产能高负荷释放，成本曲线位于全球第一梯队"
@@ -1791,6 +1805,7 @@ stocks:
     watchpoints:
       - "2027-03 年报核验稳态分红率 ≥35% 与公募资管贡献"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 10
       leading_indicator_trend: "企稳 ↑"
       leading_indicator_note: "全市场日均成交额（ADT）与易方达/广发基金资管规模维持高韧性"
@@ -1855,6 +1870,7 @@ stocks:
       - "跟踪放量站稳 MA20（HK$16.87）确认转绿灯"
       - "2027-03 年报核验 COR 维持 ≤96.5% 与分红率 ≥42%"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 11
       leading_indicator_trend: "企稳 ↑"
       leading_indicator_note: "综合成本率（COR）保持行业领先，新能源车险定价系数持续优化"
@@ -2112,6 +2128,7 @@ stocks:
     watchpoints:
       - "补齐 2025 年报及 2026 三季报 PDF 并拉取最新 MA20 确认右侧"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 10
       leading_indicator_trend: "企稳 ↑"
       leading_indicator_note: "CDMO 订单与商业化产能利用率企稳，自由现金流充沛提供高安全垫"
@@ -2220,6 +2237,7 @@ stocks:
       - "2026 年报核验 Q4 经营现金流回笼与 AIDC 大缸径柴发盈利兑现"
       - "盯紧放量收复 MA20（¥19.04）右侧确认或回踩 ¥16.8 重仓区"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 12
       leading_indicator_trend: "加速 ↑"
       leading_indicator_note: "全球 AIDC 数据中心备用电源紧缺带动大缸径高速柴发订单放量"
@@ -2281,6 +2299,7 @@ stocks:
       - "盯防蓝信科技收入与毛利率维持稳态（商誉缓冲 +2.08 亿元）"
       - "跟踪国铁集团 LKJ-15S 与 5G-R 换代招标兑现"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 10
       leading_indicator_trend: "企稳 ↑"
       leading_indicator_note: "国铁集团高级修与列控系统存量维保刚性托底，关注 LKJ-15S 换代招标启动"
@@ -2339,6 +2358,7 @@ stocks:
       - "优先补齐 2025AR/2026H1/2026Q3 官方 PDF 穿透 128.8 亿疑似大额存单与 165 亿应收账龄"
       - "盯防 2026 年报 Q4 旺季经营现金流（OCF）能否如期大幅转正"
     forward_edge:
+      audit_status: "DRAFT"
       leading_indicator_score: 11
       leading_indicator_trend: "分化企稳 ↑"
       leading_indicator_note: "动车组高级修推动轨交毛利率创 41.3% 新高，时代半导体 9M26 增速提至 +16.4%"

@@ -362,6 +362,7 @@ def compute_bubble_leaderboard(stocks: List[Dict[str, Any]], sectors: List[Dict[
             "variant_score": round(variant_sc, 1),
             "diversify_score": div_sc,
             "has_forward_card": has_fe,
+            "forward_audit_status": fe.get("audit_status", "DRAFT") if has_fe else "MISSING",
             "timing_gate": timing_gate,
             "pdf_gate_pass": pdf_gate_pass,
             "bubble_rank": 0,
@@ -425,6 +426,7 @@ def compute_bubble_leaderboard(stocks: List[Dict[str, Any]], sectors: List[Dict[
             "variant_score": b["variant_score"],
             "diversify_score": b["diversify_score"],
             "has_forward_card": b["has_forward_card"],
+            "forward_audit_status": b.get("forward_audit_status", "MISSING"),
             "timing_gate": b["timing_gate"],
             "buy_gap_pct": s["computed"]["buy_gap_pct"],
             "light": s["computed"]["light"]["code"],
@@ -527,11 +529,12 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
         lines.append("| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |")
         for i, row in enumerate(bubble.get("verified_top10", []), 1):
             c8 = "⭐" if row["in_core_8"] else "新挑战"
-            fc = "✓" if row.get("has_forward_card") else "待补"
+            st_fe = row.get("forward_audit_status", "MISSING")
+            fc = "✓硬审计" if st_fe == "VERIFIED" else ("初稿" if st_fe == "DRAFT" else "待补")
             lines.append(
                 f"| {i} | **{row['name']}** (`{row['code']}`) | **`{row['total_score']:.1f}`** | "
                 f"{row['defense_score']:.1f} | {row['forward_score']:.1f} | "
-                f"`{row['leading_score']:.0f}/{row['catalyst_score']:.0f}/{row['variant_score']:.0f}` | {fc} | "
+                f"`{row['leading_score']:.1f}/{row['catalyst_score']:.1f}/{row['variant_score']:.1f}` | {fc} | "
                 f"{row.get('timing_gate', '—')} | {c8} |"
             )
         lines.append("")

@@ -1,0 +1,28 @@
+id: "cmoc"
+code: "603993.SH"
+name: "洛阳钼业"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "03_有色与资源/铜/final/603993_洛阳钼业_深度研究报告_2027.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 5.5, evidence: "TFM/KFM 世界级铜矿毛利率 60.45%，9M26 扣非净利 233.35 亿(+60.5%)已超 25 全年", source: "2026Q3 PDF" }
+    - { pts: 4.5, evidence: "KFM 二期已投 63%($6.86/$10.84 亿)，2027 年投产年均新增 10 万吨铜", source: "2026H1 财报" }
+    - { pts: 3.5, evidence: "巴西 4 座金矿交割 5 个月已净赚 $1.34 亿，厄瓜多尔奥丁金矿 2029 剑指 20 吨+黄金第二极", source: "2026H1 附注" }
+  penalties:
+    - { pts: -2.0, evidence: "刚果钴出口配额限制致 8.7 万吨已采钴被动囤库，9M26 OCF 同比骤降 -44.4% 至 96.1 亿", source: "2026Q3 财报" }
+    - { pts: -1.0, evidence: "短期借款升至 466.4 亿，48.51 亿刚果增值税退税长期沉淀（最长 6 年未提坏账）", source: "2026Q3 附注" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "2027-01-24 12 亿美元 H 股零息 CB 到期兑付后短期不确定性出清", source: "历史公告" }
+    - { pts: 2.5, evidence: "2027H2 KFM 二期(+10 万吨铜)试车投产 + 承诺 >40% 现金分红率", source: "公司指引" }
+  penalties:
+    - { pts: -1.5, evidence: "12 亿美元 CB 转股价 HK$27.55 远高于现价，大概率需消耗 ~80 亿 RMB 现金赎回", source: "债券条款" }
+    - { pts: -0.8, evidence: "刚果（金）2027 年度钴出口配额松动时点仍存高度政策不确定性", source: "行业跟踪" }
+variant_view:
+  positives:
+    - { pts: 4.5, evidence: "扣 $9,500-10,000/t 铜价底盘后，KFM二期+20吨金+8.7万吨囤钴仅隐含 9.2%-12.8% 市值溢价", source: "v2.0 模型" }
+    - { pts: 2.5, evidence: "PE_TTM 8.75x(5Y 0.74% 分位)、EV/EBITDA 5.35x 全场最低、股息率 3.10%", source: "Wind 实测" }
+  penalties:
+    - { pts: -1.5, evidence: "刚果（金）单一国家盈利极度集中，面临 50% 超额利润税与出口政策风险", source: "2025AR 风险" }
+    - { pts: -0.8, evidence: "9M26 少数股东损益占比达 13.26%(36.72 亿)，鸿商信用担保户持股 16.96 亿股", source: "2026Q3 PDF" }

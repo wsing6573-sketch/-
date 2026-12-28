@@ -1,0 +1,28 @@
+id: "yunlv"
+code: "000807.SZ"
+name: "云铝股份"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "03_有色与资源/铝/final/000807_云铝股份_深度研究报告_2027.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 4.5, evidence: "9M26 OCF 达 141.31 亿(+102.5%) vs CapEx 仅 2.81 亿，净现金堆至 211.79 亿（占市值 31.5%）", source: "2026Q3 PDF 附注" }
+    - { pts: 3.5, evidence: "国内 4,500 万吨电解铝产能硬红线锁死供给，88% 绿电供电享欧盟 CBAM 碳溢价优势", source: "2026H1 财报 p14-15" }
+    - { pts: 2.0, evidence: "9M26 主动支出 4.61 亿回购子公司少数股东股权，持续减少利润漏损", source: "2026Q3 财报" }
+  penalties:
+    - { pts: -2.0, evidence: "产能红线锁死长期量增空间（无成长双击），高毛利率 32.04% 属景气高位", source: "v2.0 周期定位" }
+    - { pts: -1.0, evidence: "氧化铝自给率不足 50%，盈利高度暴露于氧化铝-电解铝价差波动", source: "2026H1 财报" }
+catalyst:
+  positives:
+    - { pts: 3.0, evidence: "2026 中期已派息 30.76 亿（超 25 全年），2027-04 年报分红率有望向 45%-50%+ 抬升", source: "2026H1 公告" }
+    - { pts: 1.5, evidence: "5% 先进制造业增值税加计抵减优惠政策持续托底净利", source: "2026H1 附注" }
+  penalties:
+    - { pts: -1.2, evidence: "云南枯水期水电保供风险（88% 绿电集中单一省份），极端干旱或触发限电", source: "风险分析" }
+    - { pts: -0.8, evidence: "增值税加计抵减优惠将于 2027-12-31 到期，存在政策续期不确定性", source: "政策条款" }
+variant_view:
+  positives:
+    - { pts: 4.5, evidence: "去 211.8 亿净现金后 308 万吨绿电铝仅卖 460.7 亿，对应去周期稳态 95 亿净利仅 4.85x PE", source: "v2.0 模型" }
+    - { pts: 2.5, evidence: "短借/商誉/开发支出/衍生品全为 0，6.53% 股息率获瑞众/社保/诚通重仓锚定", source: "2026Q3 股东表" }
+  penalties:
+    - { pts: -1.0, evidence: "61.41 亿货币资金存放中铝财务公司，关联采购 99.9 亿/销售 133.3 亿集中度高", source: "2026H1 附注" }
+    - { pts: -0.5, evidence: "纯股价 5 年 IRR 仅 +6.06%，高度依赖分红兑现", source: "估值模型" }

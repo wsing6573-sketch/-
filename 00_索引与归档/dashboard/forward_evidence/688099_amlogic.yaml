@@ -1,0 +1,29 @@
+id: "amlogic"
+code: "688099.SH"
+name: "晶晨股份"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/端侧AIoT/final/688099_晶晨股份_企业称重与战略深度报告_20261227.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 5.5, evidence: "2026Q3 单季扣非 6.74 亿(+290.6%)，单季毛利率从 Q1 37.51% 飙升至 Q3 47.03%", source: "2026Q3 财报" }
+    - { pts: 4.0, evidence: "打入三星电视供应链（26Q4 批量供货）+ 运营商 AI 中屏份额超 50%（27 年行业破 1,500 万台）", source: "2026Q3 季报" }
+    - { pts: 3.0, evidence: "50.53 亿存货中库存商品反而降 -23.7%，86.7% 为原材料/在产品且已提 6.72% 跌价", source: "2026H1 PDF 附注" }
+    - { pts: 2.0, evidence: "3.16 亿现金收购芯迈微实现零商誉，补齐 Cat.1/Cat.4/5G RedCap 全栈无线连接", source: "2026H1 附注九" }
+  penalties:
+    - { pts: -2.0, evidence: "50.53 亿高位原材料锁仓令 9M26 OCF 降至 -7.71 亿；若 27 年存储价格反转将面临成本倒挂", source: "2026Q3 财报" }
+    - { pts: -1.0, evidence: "通信与连接芯片毛利率仍仅 19.54%，尚处爬坡降本期", source: "2025AR 附注" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "CES 2021-2026 统计 T0..T+20 最大涨幅 6/6(100%)、T-1->T+40 胜率 83%", source: "CES 事件 CSV" }
+    - { pts: 2.0, evidence: "官方指引全年营收力争破 100 亿，三星电视 2027 年份额持续释放", source: "2026Q3 季报" }
+  penalties:
+    - { pts: -1.2, evidence: "控股股东 Amlogic(HK) 持股由 21.97% 降至 18.77%（年内减持 3.20%）", source: "2026Q3 股东表" }
+    - { pts: -0.8, evidence: "公募重仓占比高达 21.81%（四强最高），高位抱团拥挤", source: "chip_crowding.csv" }
+variant_view:
+  positives:
+    - { pts: 5.5, evidence: "利润体量(27E 21.5 亿)与瑞芯微(22.7 亿)几乎持平，总市值却仅瑞芯微 39%（16.4x 27E PE，2.1% 极值分位）", source: "Wind 六强横比" }
+    - { pts: 2.5, evidence: "年报第 42 页纠偏名义 91% 境外实为香港交货口径，地缘恐慌被过度定价", source: "2025AR p42" }
+  penalties:
+    - { pts: -1.0, evidence: "美元净多头敞口高达 $2.47 亿，2026H1 已产生汇兑损失 7,548 万元", source: "2026H1 PDF 附注" }
+    - { pts: -0.5, evidence: "股东回报率偏低（FY25 分红+回购仅占净利 18.78%，远低瑞芯微 60.7%）", source: "2025AR" }

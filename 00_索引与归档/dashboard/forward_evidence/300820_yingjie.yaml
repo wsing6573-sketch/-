@@ -1,0 +1,29 @@
+id: "yingjie"
+code: "300820.SZ"
+name: "英杰电气"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/半导体设备与材料/final/300820_英杰电气_深度研究与客观定价_20261228.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 6.0, evidence: "1H26 半导体营收 2.43 亿(+51.77%)首超光伏成第一大主业，毛利率飙升 +12.19pct 至 52.84%", source: "2026H1 半年报 p17/19" }
+    - { pts: 5.0, evidence: "1H26 半导体新签订单 4.36 亿(+101.48%)，半年订单达 25 全年收入 1.32 倍", source: "2026H1 半年报" }
+    - { pts: 3.5, evidence: "成都英杰晨晖 1H26 净利 4,446 万(+315.2%、净利率 36.7%)，换股收购开物切入真空泵/阀", source: "2026H1 附注 p106-108" }
+    - { pts: 1.5, evidence: "光伏老发出商品去化 -1.15 亿且新增跌价为 0，海外改造新签订单 2.77 亿(+588.7%)", source: "2026H1 附注 p80" }
+  penalties:
+    - { pts: -1.5, evidence: "合并报表尚未彻底反转：9M26 营收仍 -8.6%、扣非仍 -23.8%", source: "2026Q3 财报" }
+    - { pts: -1.5, evidence: "核心平台英杰晨晖归母持股由 65.40% 摊薄至 59.364%（40.6% 利润流向少数股东）", source: "2026H1 附注" }
+catalyst:
+  positives:
+    - { pts: 3.0, evidence: "2027H1 射频电源新订单集中交付确收 + 成都半导体基地在建工程投建加速", source: "2026H1 财报" }
+    - { pts: 2.0, evidence: "开物智能干式真空泵与真空阀导入客户形成平台协同", source: "2026H1 附注" }
+  penalties:
+    - { pts: -1.0, evidence: "开物智能单体精确营收与新机台验证良率尚未披露（UNVERIFIABLE）", source: "v2.0 审计边界" }
+    - { pts: -0.8, evidence: "光伏客户仍占约 30%+ 收入，若全行业出清超预期将拖累合并利润", source: "风险分析" }
+variant_view:
+  positives:
+    - { pts: 5.5, evidence: "市场仍按光伏周期电源错杀（9M26 -23.8%），隐含半导体+真空平台仅 71.75 亿（2027E PE 27x 板块最低）", source: "Wind+v2.0 模型" }
+    - { pts: 3.0, evidence: "零银行借款、严口径净现金 16.05 亿（占市值 14.3%）、0% 研发资本化、实控人 0% 质押", source: "2026Q3 PDF 附注" }
+  penalties:
+    - { pts: -1.0, evidence: "去概念纯工业底盘仅 ¥18.13（较现价 -64%），下跌期波动弹性大于纯现金牛", source: "yingjie_v2 模型" }
+    - { pts: -0.5, evidence: "技术面 60 日回调 -29.9% 仍压制于 MA20（¥55.41）下方，右侧尚未确认", source: "Wind 技术面" }

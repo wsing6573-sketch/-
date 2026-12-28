@@ -1,0 +1,28 @@
+id: "siwei"
+code: "603508.SH"
+name: "思维列控"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "05_高端装备与机械/final/603508_思维列控_深度研究与客观定价_20261227.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 4.5, evidence: "蓝信科技高铁动车组监测系统(DMS/EOAS) 1H26 毛利率高达 75.83%，为绝对垄断级现金牛", source: "2026H1 中报" }
+    - { pts: 3.5, evidence: "现金流质变：收现比由 FY21-24 的 70%-89% 跃升至 FY25 105.19%、9M26 113.47%", source: "2025AR/2026Q3 财报" }
+    - { pts: 2.5, evidence: "轻资产零有息负债：固定资产仅 2.51 亿，CapEx 仅 0.19-0.41 亿/年，开发支出为 0", source: "2026Q3 资产负债表" }
+  penalties:
+    - { pts: -2.0, evidence: "成长弹性偏弱：9M26 营收同比仅 +2.66%、扣非仅 +0.65%，FY25 营收仅 +0.3%", source: "2025AR/2026Q3 财报" }
+    - { pts: -1.0, evidence: "下游高度依赖国铁集团单一买方，LKJ-15S 招标节奏难以自主掌控", source: "行业格局分析" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "动车组进入高级修(四/五级修)周期，叠加老旧 LKJ-2000 向 LKJ-15S 升级换代预期", source: "公司业务报告" }
+    - { pts: 1.5, evidence: "2027-04 年报核验常规分红率能否自 FY25 35.96% 回升至 50%-65%", source: "v2.0 附注穿透" }
+  penalties:
+    - { pts: -1.2, evidence: "FY25 常规分红率回落至 35.96%（此前曾发一次性特别派现），存在分红不及预期风险", source: "v2.0 附注穿透" }
+    - { pts: -0.8, evidence: "蓝信商誉高达 13.91 亿（占归母净资产 33.1%），缓冲空间仅 +2.08 亿", source: "v2.0 PDF 附注" }
+variant_view:
+  positives:
+    - { pts: 4.5, evidence: "剔除净现金后主业 PE_TTM 仅 ~12.2x，软件级 64%-67% 毛利率被轨交装备标签低估", source: "Wind+估值模型" }
+    - { pts: 2.5, evidence: "纯存量维保底盘 ¥18.21 扎实，现价仅隐含 15.8% 成长溢价", source: "siwei_valuation_model.py" }
+  penalties:
+    - { pts: -1.0, evidence: "第四大股东赵建州(蓝信原实控人) 2026Q3 减持 357.2 万股（11.41% -> 10.47%）", source: "2026Q3 前十大股东" }
+    - { pts: -0.5, evidence: "Wind 仅 1 家机构覆盖（预测 +19.5% 偏乐观），市场流动性与关注度有限", source: "Wind 一致预期" }

@@ -1,0 +1,29 @@
+id: "rockchip"
+code: "603893.SH"
+name: "瑞芯微"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/端侧AIoT/final/603893_瑞芯微_企业称重与战略深度报告_20261227.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 5.5, evidence: "9M26 营收 44.49 亿(+41.6%)、扣非 13.01 亿(+72.1%)，净利率 29.94% 居端侧六强第 1", source: "2026Q3 财报" }
+    - { pts: 4.0, evidence: "智能应用处理器毛利率自 25A 40.7% 升至 1H26 45.7%(+5pct)，且内置存储比例低", source: "2026H1/Q3 财报" }
+    - { pts: 3.5, evidence: "全球首颗 3D 架构端侧 AI 协处理器 RK182X 进入 Q4 放量 + 车载 AI BOX 超 20 个在研项目", source: "2026Q3 季报" }
+    - { pts: 1.5, evidence: "26Q3 股东户数骤降 -35.8% 至 60,072 户，公募重仓仅 4.41% 无踩踏隐患", source: "rockchip_chip_crowding.csv" }
+  penalties:
+    - { pts: -1.5, evidence: "数模混合芯片毛利率自 48.01% 下滑至 42.09%(-5.92pct)，配套赛道竞争加剧", source: "2026H1 财报" }
+    - { pts: -1.0, evidence: "经销模式占比高达 98.41%，汽车电子/机器人独立营收占比未披露(UNVERIFIABLE)", source: "2025AR 附注" }
+catalyst:
+  positives:
+    - { pts: 3.0, evidence: "2027-01 下旬主板强制年度业绩预告窗口（一致预期 17.43 亿，同比 +67.6%）", source: "Wind 一致预期" }
+    - { pts: 2.0, evidence: "RK1860 新一代协处理器及次旗舰 RK3668/旗舰 RK3688 接力发布", source: "2026Q3 季报" }
+  penalties:
+    - { pts: -1.5, evidence: "12-25 高位跌停(-10%)触发历史 48 次破位信号，60 日最大回撤中位数 -12.09%", source: "rockchip_wind_history.xlsx" }
+    - { pts: -0.8, evidence: "前共实控人/二股东历史上存在大额减持先例", source: "历史公告" }
+variant_view:
+  positives:
+    - { pts: 4.0, evidence: "estpe_FY2 39.81x 处于近 3 年 12.72% 低分位，端侧 AI 算力稀缺性显著优于海外亏损同行", source: "Wind 实测" }
+    - { pts: 2.0, evidence: "ROE 达 27.05%、质押率 0%、广义现金短债比 45.5x，财务质量极硬", source: "2026Q3 PDF" }
+  penalties:
+    - { pts: -2.0, evidence: "横向对比晶晨股份(16.4x 27E PE、利润体量几乎持平)，绝对估值溢价高达 2.4x", source: "AIoT 六强横比" }
+    - { pts: -0.8, evidence: "境外营收占 44.29%，需防关税与先进制程/出口管制扰动", source: "2025AR" }

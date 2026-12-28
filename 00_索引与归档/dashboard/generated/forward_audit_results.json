@@ -1,8 +1,438 @@
 {
   "schema_version": "2.0",
   "methodology": "高赔率复利终版：防守与赔率 60（赔率 28 + 安全垫 12 + PDF 20）+ 中长期前瞻 40（领先格局 18 + 里程碑催化 7 + 预期差 10 + 稀缺性 5）",
-  "generated_at": "2026-12-28 12:43:17",
+  "generated_at": "2026-12-28 12:47:20",
   "audits": {
+    "yunlv": {
+      "id": "yunlv",
+      "code": "000807.SZ",
+      "name": "云铝股份",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "03_有色与资源/铝/final/000807_云铝股份_深度研究报告_2027.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 15.0,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 10.0,
+        "penalty_total": -3.0,
+        "final": 7.0,
+        "positives": [
+          {
+            "pts": 4.5,
+            "evidence": "9M26 OCF 达 141.31 亿(+102.5%) vs CapEx 仅 2.81 亿，净现金堆至 211.79 亿（占市值 31.5%）",
+            "source": "2026Q3 PDF 附注"
+          },
+          {
+            "pts": 3.5,
+            "evidence": "国内 4,500 万吨电解铝产能硬红线锁死供给，88% 绿电供电享欧盟 CBAM 碳溢价优势",
+            "source": "2026H1 财报 p14-15"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "9M26 主动支出 4.61 亿回购子公司少数股东股权，持续减少利润漏损",
+            "source": "2026Q3 财报"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "产能红线锁死长期量增空间（无成长双击），高毛利率 32.04% 属景气高位",
+            "source": "v2.0 周期定位"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "氧化铝自给率不足 50%，盈利高度暴露于氧化铝-电解铝价差波动",
+            "source": "2026H1 财报"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 4.5,
+        "penalty_total": -2.0,
+        "final": 2.5,
+        "positives": [
+          {
+            "pts": 3.0,
+            "evidence": "2026 中期已派息 30.76 亿（超 25 全年），2027-04 年报分红率有望向 45%-50%+ 抬升",
+            "source": "2026H1 公告"
+          },
+          {
+            "pts": 1.5,
+            "evidence": "5% 先进制造业增值税加计抵减优惠政策持续托底净利",
+            "source": "2026H1 附注"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.2,
+            "evidence": "云南枯水期水电保供风险（88% 绿电集中单一省份），极端干旱或触发限电",
+            "source": "风险分析"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "增值税加计抵减优惠将于 2027-12-31 到期，存在政策续期不确定性",
+            "source": "政策条款"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 7.0,
+        "penalty_total": -1.5,
+        "final": 5.5,
+        "positives": [
+          {
+            "pts": 4.5,
+            "evidence": "去 211.8 亿净现金后 308 万吨绿电铝仅卖 460.7 亿，对应去周期稳态 95 亿净利仅 4.85x PE",
+            "source": "v2.0 模型"
+          },
+          {
+            "pts": 2.5,
+            "evidence": "短借/商誉/开发支出/衍生品全为 0，6.53% 股息率获瑞众/社保/诚通重仓锚定",
+            "source": "2026Q3 股东表"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.0,
+            "evidence": "61.41 亿货币资金存放中铝财务公司，关联采购 99.9 亿/销售 133.3 亿集中度高",
+            "source": "2026H1 附注"
+          },
+          {
+            "pts": -0.5,
+            "evidence": "纯股价 5 年 IRR 仅 +6.06%，高度依赖分红兑现",
+            "source": "估值模型"
+          }
+        ]
+      }
+    },
+    "yingjie": {
+      "id": "yingjie",
+      "code": "300820.SZ",
+      "name": "英杰电气",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "01_半导体与电子/半导体设备与材料/final/300820_英杰电气_深度研究与客观定价_20261228.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 23.2,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 16.0,
+        "penalty_total": -3.0,
+        "final": 13.0,
+        "positives": [
+          {
+            "pts": 6.0,
+            "evidence": "1H26 半导体营收 2.43 亿(+51.77%)首超光伏成第一大主业，毛利率飙升 +12.19pct 至 52.84%",
+            "source": "2026H1 半年报 p17/19"
+          },
+          {
+            "pts": 5.0,
+            "evidence": "1H26 半导体新签订单 4.36 亿(+101.48%)，半年订单达 25 全年收入 1.32 倍",
+            "source": "2026H1 半年报"
+          },
+          {
+            "pts": 3.5,
+            "evidence": "成都英杰晨晖 1H26 净利 4,446 万(+315.2%、净利率 36.7%)，换股收购开物切入真空泵/阀",
+            "source": "2026H1 附注 p106-108"
+          },
+          {
+            "pts": 1.5,
+            "evidence": "光伏老发出商品去化 -1.15 亿且新增跌价为 0，海外改造新签订单 2.77 亿(+588.7%)",
+            "source": "2026H1 附注 p80"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "合并报表尚未彻底反转：9M26 营收仍 -8.6%、扣非仍 -23.8%",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": -1.5,
+            "evidence": "核心平台英杰晨晖归母持股由 65.40% 摊薄至 59.364%（40.6% 利润流向少数股东）",
+            "source": "2026H1 附注"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 5.0,
+        "penalty_total": -1.8,
+        "final": 3.2,
+        "positives": [
+          {
+            "pts": 3.0,
+            "evidence": "2027H1 射频电源新订单集中交付确收 + 成都半导体基地在建工程投建加速",
+            "source": "2026H1 财报"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "开物智能干式真空泵与真空阀导入客户形成平台协同",
+            "source": "2026H1 附注"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.0,
+            "evidence": "开物智能单体精确营收与新机台验证良率尚未披露（UNVERIFIABLE）",
+            "source": "v2.0 审计边界"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "光伏客户仍占约 30%+ 收入，若全行业出清超预期将拖累合并利润",
+            "source": "风险分析"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 8.5,
+        "penalty_total": -1.5,
+        "final": 7.0,
+        "positives": [
+          {
+            "pts": 5.5,
+            "evidence": "市场仍按光伏周期电源错杀（9M26 -23.8%），隐含半导体+真空平台仅 71.75 亿（2027E PE 27x 板块最低）",
+            "source": "Wind+v2.0 模型"
+          },
+          {
+            "pts": 3.0,
+            "evidence": "零银行借款、严口径净现金 16.05 亿（占市值 14.3%）、0% 研发资本化、实控人 0% 质押",
+            "source": "2026Q3 PDF 附注"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.0,
+            "evidence": "去概念纯工业底盘仅 ¥18.13（较现价 -64%），下跌期波动弹性大于纯现金牛",
+            "source": "yingjie_v2 模型"
+          },
+          {
+            "pts": -0.5,
+            "evidence": "技术面 60 日回调 -29.9% 仍压制于 MA20（¥55.41）下方，右侧尚未确认",
+            "source": "Wind 技术面"
+          }
+        ]
+      }
+    },
+    "siwei": {
+      "id": "siwei",
+      "code": "603508.SH",
+      "name": "思维列控",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "05_高端装备与机械/final/603508_思维列控_深度研究与客观定价_20261227.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 15.0,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 10.5,
+        "penalty_total": -3.0,
+        "final": 7.5,
+        "positives": [
+          {
+            "pts": 4.5,
+            "evidence": "蓝信科技高铁动车组监测系统(DMS/EOAS) 1H26 毛利率高达 75.83%，为绝对垄断级现金牛",
+            "source": "2026H1 中报"
+          },
+          {
+            "pts": 3.5,
+            "evidence": "现金流质变：收现比由 FY21-24 的 70%-89% 跃升至 FY25 105.19%、9M26 113.47%",
+            "source": "2025AR/2026Q3 财报"
+          },
+          {
+            "pts": 2.5,
+            "evidence": "轻资产零有息负债：固定资产仅 2.51 亿，CapEx 仅 0.19-0.41 亿/年，开发支出为 0",
+            "source": "2026Q3 资产负债表"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "成长弹性偏弱：9M26 营收同比仅 +2.66%、扣非仅 +0.65%，FY25 营收仅 +0.3%",
+            "source": "2025AR/2026Q3 财报"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "下游高度依赖国铁集团单一买方，LKJ-15S 招标节奏难以自主掌控",
+            "source": "行业格局分析"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 4.0,
+        "penalty_total": -2.0,
+        "final": 2.0,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "动车组进入高级修(四/五级修)周期，叠加老旧 LKJ-2000 向 LKJ-15S 升级换代预期",
+            "source": "公司业务报告"
+          },
+          {
+            "pts": 1.5,
+            "evidence": "2027-04 年报核验常规分红率能否自 FY25 35.96% 回升至 50%-65%",
+            "source": "v2.0 附注穿透"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.2,
+            "evidence": "FY25 常规分红率回落至 35.96%（此前曾发一次性特别派现），存在分红不及预期风险",
+            "source": "v2.0 附注穿透"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "蓝信商誉高达 13.91 亿（占归母净资产 33.1%），缓冲空间仅 +2.08 亿",
+            "source": "v2.0 PDF 附注"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 7.0,
+        "penalty_total": -1.5,
+        "final": 5.5,
+        "positives": [
+          {
+            "pts": 4.5,
+            "evidence": "剔除净现金后主业 PE_TTM 仅 ~12.2x，软件级 64%-67% 毛利率被轨交装备标签低估",
+            "source": "Wind+估值模型"
+          },
+          {
+            "pts": 2.5,
+            "evidence": "纯存量维保底盘 ¥18.21 扎实，现价仅隐含 15.8% 成长溢价",
+            "source": "siwei_valuation_model.py"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.0,
+            "evidence": "第四大股东赵建州(蓝信原实控人) 2026Q3 减持 357.2 万股（11.41% -> 10.47%）",
+            "source": "2026Q3 前十大股东"
+          },
+          {
+            "pts": -0.5,
+            "evidence": "Wind 仅 1 家机构覆盖（预测 +19.5% 偏乐观），市场流动性与关注度有限",
+            "source": "Wind 一致预期"
+          }
+        ]
+      }
+    },
+    "rockchip": {
+      "id": "rockchip",
+      "code": "603893.SH",
+      "name": "瑞芯微",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "01_半导体与电子/端侧AIoT/final/603893_瑞芯微_企业称重与战略深度报告_20261227.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 17.9,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 14.5,
+        "penalty_total": -2.5,
+        "final": 12.0,
+        "positives": [
+          {
+            "pts": 5.5,
+            "evidence": "9M26 营收 44.49 亿(+41.6%)、扣非 13.01 亿(+72.1%)，净利率 29.94% 居端侧六强第 1",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": 4.0,
+            "evidence": "智能应用处理器毛利率自 25A 40.7% 升至 1H26 45.7%(+5pct)，且内置存储比例低",
+            "source": "2026H1/Q3 财报"
+          },
+          {
+            "pts": 3.5,
+            "evidence": "全球首颗 3D 架构端侧 AI 协处理器 RK182X 进入 Q4 放量 + 车载 AI BOX 超 20 个在研项目",
+            "source": "2026Q3 季报"
+          },
+          {
+            "pts": 1.5,
+            "evidence": "26Q3 股东户数骤降 -35.8% 至 60,072 户，公募重仓仅 4.41% 无踩踏隐患",
+            "source": "rockchip_chip_crowding.csv"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "数模混合芯片毛利率自 48.01% 下滑至 42.09%(-5.92pct)，配套赛道竞争加剧",
+            "source": "2026H1 财报"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "经销模式占比高达 98.41%，汽车电子/机器人独立营收占比未披露(UNVERIFIABLE)",
+            "source": "2025AR 附注"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 5.0,
+        "penalty_total": -2.3,
+        "final": 2.7,
+        "positives": [
+          {
+            "pts": 3.0,
+            "evidence": "2027-01 下旬主板强制年度业绩预告窗口（一致预期 17.43 亿，同比 +67.6%）",
+            "source": "Wind 一致预期"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "RK1860 新一代协处理器及次旗舰 RK3668/旗舰 RK3688 接力发布",
+            "source": "2026Q3 季报"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "12-25 高位跌停(-10%)触发历史 48 次破位信号，60 日最大回撤中位数 -12.09%",
+            "source": "rockchip_wind_history.xlsx"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "前共实控人/二股东历史上存在大额减持先例",
+            "source": "历史公告"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 6.0,
+        "penalty_total": -2.8,
+        "final": 3.2,
+        "positives": [
+          {
+            "pts": 4.0,
+            "evidence": "estpe_FY2 39.81x 处于近 3 年 12.72% 低分位，端侧 AI 算力稀缺性显著优于海外亏损同行",
+            "source": "Wind 实测"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "ROE 达 27.05%、质押率 0%、广义现金短债比 45.5x，财务质量极硬",
+            "source": "2026Q3 PDF"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "横向对比晶晨股份(16.4x 27E PE、利润体量几乎持平)，绝对估值溢价高达 2.4x",
+            "source": "AIoT 六强横比"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "境外营收占 44.29%，需防关税与先进制程/出口管制扰动",
+            "source": "2025AR"
+          }
+        ]
+      }
+    },
     "jchx": {
       "id": "jchx",
       "code": "603979.SH",
@@ -119,6 +549,111 @@
             "pts": -0.8,
             "evidence": "潜在 H 股筹备若低价折价增发将稀释每股收益",
             "source": "公开公告"
+          }
+        ]
+      }
+    },
+    "cmoc": {
+      "id": "cmoc",
+      "code": "603993.SH",
+      "name": "洛阳钼业",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "03_有色与资源/铜/final/603993_洛阳钼业_深度研究报告_2027.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 17.9,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 13.5,
+        "penalty_total": -3.0,
+        "final": 10.5,
+        "positives": [
+          {
+            "pts": 5.5,
+            "evidence": "TFM/KFM 世界级铜矿毛利率 60.45%，9M26 扣非净利 233.35 亿(+60.5%)已超 25 全年",
+            "source": "2026Q3 PDF"
+          },
+          {
+            "pts": 4.5,
+            "evidence": "KFM 二期已投 63%($6.86/$10.84 亿)，2027 年投产年均新增 10 万吨铜",
+            "source": "2026H1 财报"
+          },
+          {
+            "pts": 3.5,
+            "evidence": "巴西 4 座金矿交割 5 个月已净赚 $1.34 亿，厄瓜多尔奥丁金矿 2029 剑指 20 吨+黄金第二极",
+            "source": "2026H1 附注"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "刚果钴出口配额限制致 8.7 万吨已采钴被动囤库，9M26 OCF 同比骤降 -44.4% 至 96.1 亿",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "短期借款升至 466.4 亿，48.51 亿刚果增值税退税长期沉淀（最长 6 年未提坏账）",
+            "source": "2026Q3 附注"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 5.0,
+        "penalty_total": -2.3,
+        "final": 2.7,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "2027-01-24 12 亿美元 H 股零息 CB 到期兑付后短期不确定性出清",
+            "source": "历史公告"
+          },
+          {
+            "pts": 2.5,
+            "evidence": "2027H2 KFM 二期(+10 万吨铜)试车投产 + 承诺 >40% 现金分红率",
+            "source": "公司指引"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "12 亿美元 CB 转股价 HK$27.55 远高于现价，大概率需消耗 ~80 亿 RMB 现金赎回",
+            "source": "债券条款"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "刚果（金）2027 年度钴出口配额松动时点仍存高度政策不确定性",
+            "source": "行业跟踪"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 7.0,
+        "penalty_total": -2.3,
+        "final": 4.7,
+        "positives": [
+          {
+            "pts": 4.5,
+            "evidence": "扣 $9,500-10,000/t 铜价底盘后，KFM二期+20吨金+8.7万吨囤钴仅隐含 9.2%-12.8% 市值溢价",
+            "source": "v2.0 模型"
+          },
+          {
+            "pts": 2.5,
+            "evidence": "PE_TTM 8.75x(5Y 0.74% 分位)、EV/EBITDA 5.35x 全场最低、股息率 3.10%",
+            "source": "Wind 实测"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "刚果（金）单一国家盈利极度集中，面临 50% 超额利润税与出口政策风险",
+            "source": "2025AR 风险"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "9M26 少数股东损益占比达 13.26%(36.72 亿)，鸿商信用担保户持股 16.96 亿股",
+            "source": "2026Q3 PDF"
           }
         ]
       }
@@ -244,6 +779,116 @@
             "pts": -0.4,
             "evidence": "总市值仅 77.6 亿、Wind 仅 3 家机构覆盖，流动性与容量受限",
             "source": "Wind 实测"
+          }
+        ]
+      }
+    },
+    "amlogic": {
+      "id": "amlogic",
+      "code": "688099.SH",
+      "name": "晶晨股份",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "01_半导体与电子/端侧AIoT/final/688099_晶晨股份_企业称重与战略深度报告_20261227.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 20.5,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 14.5,
+        "penalty_total": -3.0,
+        "final": 11.5,
+        "positives": [
+          {
+            "pts": 5.5,
+            "evidence": "2026Q3 单季扣非 6.74 亿(+290.6%)，单季毛利率从 Q1 37.51% 飙升至 Q3 47.03%",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": 4.0,
+            "evidence": "打入三星电视供应链（26Q4 批量供货）+ 运营商 AI 中屏份额超 50%（27 年行业破 1,500 万台）",
+            "source": "2026Q3 季报"
+          },
+          {
+            "pts": 3.0,
+            "evidence": "50.53 亿存货中库存商品反而降 -23.7%，86.7% 为原材料/在产品且已提 6.72% 跌价",
+            "source": "2026H1 PDF 附注"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "3.16 亿现金收购芯迈微实现零商誉，补齐 Cat.1/Cat.4/5G RedCap 全栈无线连接",
+            "source": "2026H1 附注九"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "50.53 亿高位原材料锁仓令 9M26 OCF 降至 -7.71 亿；若 27 年存储价格反转将面临成本倒挂",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "通信与连接芯片毛利率仍仅 19.54%，尚处爬坡降本期",
+            "source": "2025AR 附注"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 4.5,
+        "penalty_total": -2.0,
+        "final": 2.5,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "CES 2021-2026 统计 T0..T+20 最大涨幅 6/6(100%)、T-1->T+40 胜率 83%",
+            "source": "CES 事件 CSV"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "官方指引全年营收力争破 100 亿，三星电视 2027 年份额持续释放",
+            "source": "2026Q3 季报"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.2,
+            "evidence": "控股股东 Amlogic(HK) 持股由 21.97% 降至 18.77%（年内减持 3.20%）",
+            "source": "2026Q3 股东表"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "公募重仓占比高达 21.81%（四强最高），高位抱团拥挤",
+            "source": "chip_crowding.csv"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 8.0,
+        "penalty_total": -1.5,
+        "final": 6.5,
+        "positives": [
+          {
+            "pts": 5.5,
+            "evidence": "利润体量(27E 21.5 亿)与瑞芯微(22.7 亿)几乎持平，总市值却仅瑞芯微 39%（16.4x 27E PE，2.1% 极值分位）",
+            "source": "Wind 六强横比"
+          },
+          {
+            "pts": 2.5,
+            "evidence": "年报第 42 页纠偏名义 91% 境外实为香港交货口径，地缘恐慌被过度定价",
+            "source": "2025AR p42"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.0,
+            "evidence": "美元净多头敞口高达 $2.47 亿，2026H1 已产生汇兑损失 7,548 万元",
+            "source": "2026H1 PDF 附注"
+          },
+          {
+            "pts": -0.5,
+            "evidence": "股东回报率偏低（FY25 分红+回购仅占净利 18.78%，远低瑞芯微 60.7%）",
+            "source": "2025AR"
           }
         ]
       }

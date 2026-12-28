@@ -1800,22 +1800,22 @@ stocks:
   - market: A
     code: 601168.SH
     currency: CNY
-    price: 25.91
-    ma20: 25.73
-    price_date: '2026-12-25'
-    price_source: Wind实测(v2.0)
+    price: 25.73
+    ma20: 25.72
+    price_date: '2026-12-28'
+    price_source: Wind实测
   model_json: null
   canonical_report: 03_有色与资源/铜/final/601168_西部矿业_深度研究报告_2027.md
   report_synced_date: '2026-12-28'
-  assumptions_as_of: '2026-12-27'
-  key_assumptions: 2031E 中性 95 亿净利 × 9.5x = ¥37.87（纯价 IRR +7.89%）；12%/15% 买价 ¥21.49/¥18.83；幂律期望
-    ¥48.21
+  assumptions_as_of: '2026-12-28'
+  key_assumptions: 2031E 双口径：原中性(未计玉龙4500万吨) 95亿×9.5x=¥37.87(IRR +7.89%)；长江翻倍情景(4500万吨+茶亭满产)
+    125亿×9.5x=¥49.83(IRR +13.97%)；2026-12-17 茶亭已正式拿采矿证
   valuation_anchor:
-    floor_price: 20.81
-    floor_note: 2031E保守终局
+    floor_price: 20.27
+    floor_note: 极限底(Cu$9k+非铜悲观×10x)
     buy_price_primary: 21.49
     buy_price_secondary: 18.83
-    buy_label: 核心击球区 ¥19.00–21.50（12% IRR ¥21.49 / 15% IRR ¥18.83）
+    buy_label: 保守底盘击球区 ¥19.00–21.50（信玉龙4,500万吨翻倍可上移 ¥22–24）
     valuation_met: false
     valuation_note: 信念分 67.5 分：纯国内低税盾资产，但现价 ¥25.91 高出 12% 买价 +20.6%，当前赔率逊于金诚信
     t5_target_date: '2031-12-31'
@@ -1843,18 +1843,79 @@ stocks:
       upside_summary: 2031E 中性 ¥37.87（+46.2% / 纯价 IRR +7.9%）；四态期望 +13.2%
   gate:
     macro_gate_open: true
-    macro_gate_note: 站稳 MA20（¥25.73，+0.7%），但距 ¥19–21.5 击球区仍偏贵 +20.6%
-    event_warning: 玉龙三期 2027Q2 试产进度
+    macro_gate_note: 2026-12-28 Wind实测：¥25.73 紧贴 MA20（¥25.72，+0.04%），MACD 零轴下方红柱多头
+    event_warning: 净负债 -151.4 亿+股息率骤降至 0.23%；关注玉龙 4,500 万吨核准与 2027 年报资产负债率口径差异（51.43%
+      vs 58.68%）
   portfolio_role: T2 国内防御候选（67.5分）
   portfolio_conflict: 与金诚信相关性 0.813（>0.65 红线，同预算优先金诚信）
   is_t4_blacklist: false
   research_stage: L3_附注穿透校准
-  research_version: v2.0
+  research_version: v2.1
   next_review_date: 2027-04（玉龙三期进展）
-  thesis: 纯国内铜矿免受海外地缘冲击，但当前赔率不及金诚信，耐心等回调至 ¥19–21.5。
+  thesis: 100% 境内零地缘风险+玉龙 9% 超低税率印钞机；茶亭已正式拿采矿证（2026-12-17），若玉龙 4,500 万吨获批则 2030–2031
+    产量翻倍、中性 IRR 跳升至 +14%–15%。
   risk_redline: 玉龙三期延期或分红率显著下调。
   watchpoints:
   - 跟踪玉龙三期 2027Q2 试产与高分红延续性
+- id: zangge
+  name: 藏格矿业
+  core_8: false
+  sector_id: resources
+  sub_sector: 铜（参股巨龙）+钾锂现金牛
+  paradigm: resources
+  preferred_market: A
+  listings:
+  - market: A
+    code: 000408.SZ
+    currency: CNY
+    price: 63.68
+    ma20: 62.53
+    price_date: '2026-12-28'
+    price_source: Wind实测
+  model_json: null
+  canonical_report: 03_有色与资源/铜/final/000408_藏格矿业_深度研究报告_2027.md
+  report_synced_date: '2026-12-28'
+  assumptions_as_of: '2026-12-28'
+  key_assumptions: 总股本 15.6891 亿股；持有巨龙铜业 30.78%（9M26 分红收现率 98.1%）；广义净现金 +42.86 亿（含应收巨龙分红
+    +58.25 亿）；2031E 中性 105 亿×13x=¥87.00（IRR +6.44%）
+  valuation_anchor:
+    floor_price: 44.62
+    floor_note: 长江同款10x基准底(Cu$10k)
+    buy_price_primary: 49.37
+    buy_price_secondary: 43.26
+    buy_label: 核心击球区 ¥43.00–50.00（收敛于10x底 ¥44.62 与 12–15% IRR 上限）
+    valuation_met: false
+    valuation_note: 极品现金奶牛（负债率 7.52%、TTM 息 3.92%），但现价 ¥63.68 期权溢价占比高达 32.9%，偏贵
+    t5_target_date: '2031-12-31'
+    target_horizon: 2031E
+    scenarios:
+      bear:
+        target_price: 44.62
+        label: 铜$9.5k+钾锂弱（IRR -6.87%）
+      base:
+        target_price: 87.0
+        label: 铜$11k+巨龙三期爬坡（IRR +6.44%）
+      bull:
+        target_price: 138.63
+        label: 铜$12.5k+钾锂全兑现（IRR +16.83%）
+    irr_override_pct: 6.44
+    chip_floor: 紫金国际控股 26.01%（零质押零冻结）；原实控人一致行动人质押 9.52%/冻结 1.26%
+  gate:
+    macro_gate_open: true
+    macro_gate_note: 2026-12-28 Wind实测：¥63.68 站上 MA20（¥62.53，+1.84%），MACD 红柱持续多头
+    event_warning: 老挝万象钾矿权证受 182 号决议影响；现价较 12% 买价上限 ¥49.37 偏贵 +29.0%
+  portfolio_role: T2 极品现金牛观察池（等回踩 ¥43–50）
+  portfolio_conflict: 与紫金矿业同享巨龙铜业核心敞口，须注意资源仓位合并上限 ≤33.3%
+  is_t4_blacklist: false
+  research_stage: L3_附注穿透验真
+  research_version: v2.0
+  next_review_date: 2027-03/04（2026年报巨龙分红与老挝权证）
+  thesis: 铜矿板块最干净的现金奶牛（负债率 7.52%、广义净现金 +42.86 亿、零商誉、巨龙分红收现率 98.1%），但现价期权溢价达 32.9%，等回踩
+    ¥43–50。
+  risk_redline: 巨龙大幅降分红或扩产延期；钾锂跌破现金成本；老挝 182 号决议永久搁浅；察尔汗锂再停产。
+  watchpoints:
+  - 跟踪回踩 ¥43.00–50.00 核心击球区
+  - 盯防老挝万象钾矿权证进展与麻米错爬坡销售兑现
 - id: chifeng
   name: 赤峰黄金
   sector_id: resources

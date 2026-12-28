@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "built_at": "2026-12-28 21:20:32",
+  "built_at": "2026-12-28 21:27:33",
   "pilot_note": "v2.1 全库横比版（覆盖 9 大板块 45 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）（2026-12-28 起按指令：当前仅纳入 A 股口径，纯港股中国财险 02328.HK 已归档至 archived_hk_only.yaml）",
   "macro_anchors": {
     "as_of": "2026-12-18",
@@ -115,7 +115,7 @@
       "cycle_stage": "铜温度 37.9 · 铝高息 · FOMC 前控仓",
       "cycle_tone": "caution",
       "summary": "铜铝核心龙头已完成 v2.0 附注穿透：云铝/金诚信/紫金/洛钼赔率突出，铜陵有色 T4 排雷隔离。",
-      "total_count": 10,
+      "total_count": 11,
       "green_count": 1,
       "amber_count": 4
     },
@@ -642,7 +642,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-9.9%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 35,
+          "bubble_rank": 36,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -797,7 +797,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "待补MA20",
           "pdf_gate_pass": true,
-          "bubble_rank": 32,
+          "bubble_rank": 33,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -943,7 +943,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "待补MA20",
           "pdf_gate_pass": false,
-          "bubble_rank": 38,
+          "bubble_rank": 39,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -1089,7 +1089,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "待补MA20",
           "pdf_gate_pass": false,
-          "bubble_rank": 39,
+          "bubble_rank": 40,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -1441,7 +1441,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-12.4%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 23,
+          "bubble_rank": 25,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -1596,7 +1596,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-13.2%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 33,
+          "bubble_rank": 34,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -1751,7 +1751,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-12.9%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 31,
+          "bubble_rank": 32,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -1897,7 +1897,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-19.5%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 37,
+          "bubble_rank": 38,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -3066,7 +3066,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-12.3%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 22,
+          "bubble_rank": 24,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3221,7 +3221,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "待补MA20",
           "pdf_gate_pass": true,
-          "bubble_rank": 24,
+          "bubble_rank": 26,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3541,7 +3541,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-14.2%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 30,
+          "bubble_rank": 31,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -4464,23 +4464,23 @@
           "market": "A",
           "code": "601168.SH",
           "currency": "CNY",
-          "price": 25.91,
-          "ma20": 25.73,
-          "price_date": "2026-12-25",
-          "price_source": "Wind实测(v2.0)"
+          "price": 25.73,
+          "ma20": 25.72,
+          "price_date": "2026-12-28",
+          "price_source": "Wind实测"
         }
       ],
       "model_json": null,
       "canonical_report": "03_有色与资源/铜/final/601168_西部矿业_深度研究报告_2027.md",
       "report_synced_date": "2026-12-28",
-      "assumptions_as_of": "2026-12-27",
-      "key_assumptions": "2031E 中性 95 亿净利 × 9.5x = ¥37.87（纯价 IRR +7.89%）；12%/15% 买价 ¥21.49/¥18.83；幂律期望 ¥48.21",
+      "assumptions_as_of": "2026-12-28",
+      "key_assumptions": "2031E 双口径：原中性(未计玉龙4500万吨) 95亿×9.5x=¥37.87(IRR +7.89%)；长江翻倍情景(4500万吨+茶亭满产) 125亿×9.5x=¥49.83(IRR +13.97%)；2026-12-17 茶亭已正式拿采矿证",
       "valuation_anchor": {
-        "floor_price": 20.81,
-        "floor_note": "2031E保守终局",
+        "floor_price": 20.27,
+        "floor_note": "极限底(Cu$9k+非铜悲观×10x)",
         "buy_price_primary": 21.49,
         "buy_price_secondary": 18.83,
-        "buy_label": "核心击球区 ¥19.00–21.50（12% IRR ¥21.49 / 15% IRR ¥18.83）",
+        "buy_label": "保守底盘击球区 ¥19.00–21.50（信玉龙4,500万吨翻倍可上移 ¥22–24）",
         "valuation_met": false,
         "valuation_note": "信念分 67.5 分：纯国内低税盾资产，但现价 ¥25.91 高出 12% 买价 +20.6%，当前赔率逊于金诚信",
         "t5_target_date": "2031-12-31",
@@ -4514,16 +4514,16 @@
       },
       "gate": {
         "macro_gate_open": true,
-        "macro_gate_note": "站稳 MA20（¥25.73，+0.7%），但距 ¥19–21.5 击球区仍偏贵 +20.6%",
-        "event_warning": "玉龙三期 2027Q2 试产进度"
+        "macro_gate_note": "2026-12-28 Wind实测：¥25.73 紧贴 MA20（¥25.72，+0.04%），MACD 零轴下方红柱多头",
+        "event_warning": "净负债 -151.4 亿+股息率骤降至 0.23%；关注玉龙 4,500 万吨核准与 2027 年报资产负债率口径差异（51.43% vs 58.68%）"
       },
       "portfolio_role": "T2 国内防御候选（67.5分）",
       "portfolio_conflict": "与金诚信相关性 0.813（>0.65 红线，同预算优先金诚信）",
       "is_t4_blacklist": false,
       "research_stage": "L3_附注穿透校准",
-      "research_version": "v2.0",
+      "research_version": "v2.1",
       "next_review_date": "2027-04（玉龙三期进展）",
-      "thesis": "纯国内铜矿免受海外地缘冲击，但当前赔率不及金诚信，耐心等回调至 ¥19–21.5。",
+      "thesis": "100% 境内零地缘风险+玉龙 9% 超低税率印钞机；茶亭已正式拿采矿证（2026-12-17），若玉龙 4,500 万吨获批则 2030–2031 产量翻倍、中性 IRR 跳升至 +14%–15%。",
       "risk_redline": "玉龙三期延期或分红率显著下调。",
       "watchpoints": [
         "跟踪玉龙三期 2027Q2 试产与高分红延续性"
@@ -4535,34 +4535,34 @@
         "primary_market": "A",
         "currency": "CNY",
         "currency_symbol": "¥",
-        "current_price": 25.91,
-        "ma20": 25.73,
-        "ma20_dev_pct": 0.7,
-        "price_date": "2026-12-25",
-        "price_source": "Wind实测(v2.0)",
-        "buy_gap_pct": 20.6,
-        "downside_to_floor_pct": -19.7,
+        "current_price": 25.73,
+        "ma20": 25.72,
+        "ma20_dev_pct": 0.04,
+        "price_date": "2026-12-28",
+        "price_source": "Wind实测",
+        "buy_gap_pct": 19.7,
+        "downside_to_floor_pct": -21.2,
         "base_target_price": 37.87,
-        "base_upside_pct": 46.2,
-        "reward_risk_ratio": 2.35,
+        "base_upside_pct": 47.2,
+        "reward_risk_ratio": 2.23,
         "scenarios": {
           "bear": {
             "target_price": 20.81,
             "label": "铜$9,500/t+茶亭爬坡慢",
-            "irr_pct": -4.28,
-            "upside_pct": -19.7
+            "irr_pct": -4.15,
+            "upside_pct": -19.1
           },
           "base": {
             "target_price": 37.87,
             "label": "铜$11,000/t+玉龙三期满产",
-            "irr_pct": 7.86,
-            "upside_pct": 46.2
+            "irr_pct": 8.02,
+            "upside_pct": 47.2
           },
           "bull": {
             "target_price": 48.21,
             "label": "四态概率加权期望（+13.22% IRR）",
-            "irr_pct": 13.18,
-            "upside_pct": 86.1
+            "irr_pct": 13.36,
+            "upside_pct": 87.4
           }
         },
         "light": {
@@ -4593,25 +4593,181 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 3,
+        "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 43.8,
-          "defense_score": 36.3,
-          "forward_score": 7.5,
-          "odds_score": 11.1,
-          "floor_score": 5.2,
+          "total_score": 46.2,
+          "defense_score": 36.4,
+          "forward_score": 9.8,
+          "odds_score": 11.5,
+          "floor_score": 4.9,
           "audit_score": 20.0,
-          "leading_score": 4.0,
-          "catalyst_score": 0.5,
+          "leading_score": 5.5,
+          "catalyst_score": 1.3,
           "variant_score": 0.5,
           "diversify_score": 2.5,
           "has_forward_card": false,
           "forward_audit_status": "VERIFIED",
           "price_stale": false,
           "pool_name": "硬资产周期池",
-          "timing_gate": "站上MA20 (+0.7%)",
+          "timing_gate": "站上MA20 (+0.0%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 25,
+          "bubble_rank": 22,
+          "bubble_tier": "VERIFIED_POOL"
+        }
+      }
+    },
+    {
+      "id": "zangge",
+      "name": "藏格矿业",
+      "core_8": false,
+      "sector_id": "resources",
+      "sub_sector": "铜（参股巨龙）+钾锂现金牛",
+      "paradigm": "resources",
+      "preferred_market": "A",
+      "listings": [
+        {
+          "market": "A",
+          "code": "000408.SZ",
+          "currency": "CNY",
+          "price": 63.68,
+          "ma20": 62.53,
+          "price_date": "2026-12-28",
+          "price_source": "Wind实测"
+        }
+      ],
+      "model_json": null,
+      "canonical_report": "03_有色与资源/铜/final/000408_藏格矿业_深度研究报告_2027.md",
+      "report_synced_date": "2026-12-28",
+      "assumptions_as_of": "2026-12-28",
+      "key_assumptions": "总股本 15.6891 亿股；持有巨龙铜业 30.78%（9M26 分红收现率 98.1%）；广义净现金 +42.86 亿（含应收巨龙分红 +58.25 亿）；2031E 中性 105 亿×13x=¥87.00（IRR +6.44%）",
+      "valuation_anchor": {
+        "floor_price": 44.62,
+        "floor_note": "长江同款10x基准底(Cu$10k)",
+        "buy_price_primary": 49.37,
+        "buy_price_secondary": 43.26,
+        "buy_label": "核心击球区 ¥43.00–50.00（收敛于10x底 ¥44.62 与 12–15% IRR 上限）",
+        "valuation_met": false,
+        "valuation_note": "极品现金奶牛（负债率 7.52%、TTM 息 3.92%），但现价 ¥63.68 期权溢价占比高达 32.9%，偏贵",
+        "t5_target_date": "2031-12-31",
+        "target_horizon": "2031E",
+        "scenarios": {
+          "bear": {
+            "target_price": 44.62,
+            "label": "铜$9.5k+钾锂弱（IRR -6.87%）"
+          },
+          "base": {
+            "target_price": 87.0,
+            "label": "铜$11k+巨龙三期爬坡（IRR +6.44%）"
+          },
+          "bull": {
+            "target_price": 138.63,
+            "label": "铜$12.5k+钾锂全兑现（IRR +16.83%）"
+          }
+        },
+        "irr_override_pct": 6.44,
+        "chip_floor": "紫金国际控股 26.01%（零质押零冻结）；原实控人一致行动人质押 9.52%/冻结 1.26%"
+      },
+      "gate": {
+        "macro_gate_open": true,
+        "macro_gate_note": "2026-12-28 Wind实测：¥63.68 站上 MA20（¥62.53，+1.84%），MACD 红柱持续多头",
+        "event_warning": "老挝万象钾矿权证受 182 号决议影响；现价较 12% 买价上限 ¥49.37 偏贵 +29.0%"
+      },
+      "portfolio_role": "T2 极品现金牛观察池（等回踩 ¥43–50）",
+      "portfolio_conflict": "与紫金矿业同享巨龙铜业核心敞口，须注意资源仓位合并上限 ≤33.3%",
+      "is_t4_blacklist": false,
+      "research_stage": "L3_附注穿透验真",
+      "research_version": "v2.0",
+      "next_review_date": "2027-03/04（2026年报巨龙分红与老挝权证）",
+      "thesis": "铜矿板块最干净的现金奶牛（负债率 7.52%、广义净现金 +42.86 亿、零商誉、巨龙分红收现率 98.1%），但现价期权溢价达 32.9%，等回踩 ¥43–50。",
+      "risk_redline": "巨龙大幅降分红或扩产延期；钾锂跌破现金成本；老挝 182 号决议永久搁浅；察尔汗锂再停产。",
+      "watchpoints": [
+        "跟踪回踩 ¥43.00–50.00 核心击球区",
+        "盯防老挝万象钾矿权证进展与麻米错爬坡销售兑现"
+      ],
+      "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/03_有色与资源/铜/final/000408_藏格矿业_深度研究报告_2027.md",
+      "report_mtime": "2026-12-28",
+      "computed": {
+        "primary_code": "000408.SZ",
+        "primary_market": "A",
+        "currency": "CNY",
+        "currency_symbol": "¥",
+        "current_price": 63.68,
+        "ma20": 62.53,
+        "ma20_dev_pct": 1.84,
+        "price_date": "2026-12-28",
+        "price_source": "Wind实测",
+        "buy_gap_pct": 29.0,
+        "downside_to_floor_pct": -29.9,
+        "base_target_price": 87.0,
+        "base_upside_pct": 36.6,
+        "reward_risk_ratio": 1.22,
+        "scenarios": {
+          "bear": {
+            "target_price": 44.62,
+            "label": "铜$9.5k+钾锂弱（IRR -6.87%）",
+            "irr_pct": -6.86,
+            "upside_pct": -29.9
+          },
+          "base": {
+            "target_price": 87.0,
+            "label": "铜$11k+巨龙三期爬坡（IRR +6.44%）",
+            "irr_pct": 6.43,
+            "upside_pct": 36.6
+          },
+          "bull": {
+            "target_price": 138.63,
+            "label": "铜$12.5k+钾锂全兑现（IRR +16.83%）",
+            "irr_pct": 16.81,
+            "upside_pct": 117.7
+          }
+        },
+        "light": {
+          "code": "RED",
+          "label": "偏贵透支",
+          "reason": "现价高出主建仓锚 +29.0%，等待估值消化"
+        },
+        "upside_brief": "含息 +6.4%/年",
+        "upside_sub": "空间 +36.6%",
+        "drift_warning": null,
+        "assumption_stale": false,
+        "filings": {
+          "periods": {
+            "fy2025": {
+              "file": "2026-03-14-000408.SZ-藏格矿业-藏格矿业2025年年度报告.pdf",
+              "rel_path": "03_有色与资源/铜/drafts/2026-03-14-000408.SZ-藏格矿业-藏格矿业2025年年度报告.pdf"
+            },
+            "h1_2026": {
+              "file": "2026-08-11-000408.SZ-藏格矿业-藏格矿业2026年半年度报告.pdf",
+              "rel_path": "03_有色与资源/铜/drafts/2026-08-11-000408.SZ-藏格矿业-藏格矿业2026年半年度报告.pdf"
+            },
+            "q3_2026": {
+              "file": "2026-10-17-000408.SZ-藏格矿业-藏格矿业2026年三季度报告.pdf",
+              "rel_path": "03_有色与资源/铜/drafts/2026-10-17-000408.SZ-藏格矿业-藏格矿业2026年三季度报告.pdf"
+            }
+          },
+          "present_count": 3,
+          "total_expected": 3,
+          "all_matched_count": 3
+        },
+        "price_date_lag_days": 0,
+        "bubble": {
+          "total_score": 45.8,
+          "defense_score": 31.0,
+          "forward_score": 14.8,
+          "odds_score": 8.0,
+          "floor_score": 3.0,
+          "audit_score": 20.0,
+          "leading_score": 9.7,
+          "catalyst_score": 2.2,
+          "variant_score": 0.4,
+          "diversify_score": 2.5,
+          "has_forward_card": false,
+          "forward_audit_status": "VERIFIED",
+          "price_stale": false,
+          "pool_name": "硬资产周期池",
+          "timing_gate": "站上MA20 (+1.8%)",
+          "pdf_gate_pass": true,
+          "bubble_rank": 23,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4894,7 +5050,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "站上MA20 (+5.4%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 36,
+          "bubble_rank": 37,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -5047,7 +5203,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "贴近MA20 (-0.6%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 40,
+          "bubble_rank": 41,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -5201,7 +5357,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "站上MA20 (+7.3%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 41,
+          "bubble_rank": 42,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -5989,7 +6145,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "贴近MA20 (-2.4%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 27,
+          "bubble_rank": 28,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -6141,7 +6297,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "贴近MA20 (-1.1%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 26,
+          "bubble_rank": 27,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -6458,7 +6614,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "破MA20 (-5.2%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 28,
+          "bubble_rank": 29,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -7014,7 +7170,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "站上MA20 (+9.6%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 29,
+          "bubble_rank": 30,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -7177,7 +7333,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "贴近MA20 (-2.8%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 34,
+          "bubble_rank": 35,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -7333,7 +7489,7 @@
   "bubble_leaderboard": {
     "mode": "odds_heavy_60_40_v2",
     "hurdle_pts": 6.0,
-    "verified_forward_cards": 29,
+    "verified_forward_cards": 30,
     "forward_cards_filled": 17,
     "brier_score": null,
     "brier_settled_count": 0,
@@ -8141,7 +8297,7 @@
         "light": "AMBER"
       },
       {
-        "rank": 26,
+        "rank": 27,
         "id": "eastmoney",
         "name": "东方财富",
         "code": "300059.SZ",
@@ -8168,7 +8324,7 @@
         "light": "AMBER"
       },
       {
-        "rank": 27,
+        "rank": 28,
         "id": "gtht",
         "name": "国泰海通",
         "code": "601211.SH",
@@ -8195,7 +8351,7 @@
         "light": "AMBER"
       },
       {
-        "rank": 28,
+        "rank": 29,
         "id": "zelgen",
         "name": "泽璟制药",
         "code": "688266.SH",
@@ -8222,7 +8378,7 @@
         "light": "AMBER"
       },
       {
-        "rank": 30,
+        "rank": 31,
         "id": "3peak",
         "name": "思瑞浦",
         "code": "688536.SH",
@@ -8249,7 +8405,7 @@
         "light": "SLATE"
       },
       {
-        "rank": 35,
+        "rank": 36,
         "id": "anji",
         "name": "安集科技",
         "code": "688019.SH",
@@ -8316,7 +8472,6 @@
     "01_半导体与电子/半导体设备与材料/final/半导体设备与材料买方投资方法论与投研框架.md",
     "01_半导体与电子/端侧AIoT/final/端侧AIoT龙头战略对比与终局推演_20261227.md",
     "03_有色与资源/铝/final/2027_中国电解铝三巨头_深度研究报告.md",
-    "03_有色与资源/铜/final/000408_藏格矿业_深度研究报告_2027.md",
     "03_有色与资源/铜/final/2027_黄金与铜联合配置切换剧本.md",
     "03_有色与资源/黄金/final/2027_黄金股历史情景回测与压力校验报告.md",
     "03_有色与资源/小金属与稀土/final/稀土行业与北方稀土深度专题_20261224.md",
@@ -8326,7 +8481,7 @@
     "04_非银金融/final/非银金融顶级买方实战手册与分析框架_v1.0.md"
   ],
   "stats": {
-    "total_issuers": 44,
+    "total_issuers": 45,
     "green_count": 5,
     "amber_count": 15,
     "t4_count": 3,

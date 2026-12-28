@@ -1,0 +1,32 @@
+id: "actions"
+code: "688049.SH"
+name: "炬芯科技"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/端侧AIoT/final/688049_炬芯科技_企业称重与战略深度报告_20261227.md (v2.0 PDF 3/3 + CES CSV)"
+leading_indicator:
+  positives:
+    - { pts: 6.0, evidence: "2026H1 搭载存内计算(CIM) NPU 的 SoC 及端侧 AI 营收占比已突破 25% 奇点", source: "2026H1 PDF 附注" }
+    - { pts: 4.5, evidence: "2025A 端侧 AI 处理器营收 1.57 亿（+92.07%，毛利率升至 48.16%）", source: "2025AR 财报" }
+    - { pts: 3.0, evidence: "9M26 营收 +30.6% 保持高增，销售收现比 103.24%，应收 100% 在 6 个月内", source: "2026H1/Q3 PDF" }
+    - { pts: 2.5, evidence: "委托加工物资较年初 +80%（占存货 53.6%），跌价率仅 0.87%（主动备货而非滞销）", source: "2026H1 PDF 附注" }
+  penalties:
+    - { pts: -1.5, evidence: "原材料涨价压制毛利率：2025A 51.18% -> 9M26 47.54%（同比 -3.42pct）", source: "2026Q3 财报" }
+    - { pts: -0.8, evidence: "100% 经销模式，主动备货周期需持续防范下游经销商库存反转", source: "2025AR 附注" }
+    - { pts: -0.7, evidence: "9M26 OCF 同比 -88.35%（虽排雷为备货，但营运资金占用客观抬升）", source: "2026Q3 财报" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "CES 2027(2027-01-06) 开幕窗口；2022–2026 CSV 实测 max_up20 胜率 4/5", source: "actions_ces_event_study.csv" }
+    - { pts: 2.5, evidence: "第二代存内计算 SoC（面向端侧 Transformer 大模型）年底前流片推进中", source: "2026H1 财报" }
+    - { pts: 1.5, evidence: "绑定哈曼/索尼/Bose/大疆/小米/INMO 等一线客户，多款终端接入云端生态", source: "2026H1 财报" }
+  penalties:
+    - { pts: -1.5, evidence: "CES 事件后脉冲回落剧烈：实测 t20 期末涨跌胜率仅 2/5（2022 -17.9%、2024 -37.6%、2026 -3.4%）", source: "actions_ces_event_study.csv" }
+    - { pts: -1.0, evidence: "二代 CIM 芯片大批量客户导入与营收兑现仍需 2027H1–H2 验证", source: "红队风险审视" }
+variant_view:
+  positives:
+    - { pts: 4.5, evidence: "广义净现金 15.49 亿（占市值 19.96%），扣现金后 2027E PE 仅 16.39x、5Y 分位 4.71%", source: "2026Q3 PDF + Wind" }
+    - { pts: 4.0, evidence: "财务洁癖极高：商誉 0、开发支出 0、SBC 仅占净利 2.37%（2026H1）", source: "2026H1 PDF 附注" }
+  penalties:
+    - { pts: -1.0, evidence: "高端直面恒玄 BES6100/高通挤压，低端直面中科蓝讯价格战", source: "端侧八强横比" }
+    - { pts: -0.6, evidence: "5,623 万美元净多头汇率敞口（2026H1 汇兑亏损 1,202 万）", source: "2026H1 PDF 附注" }
+    - { pts: -0.4, evidence: "总市值仅 77.6 亿、Wind 仅 3 家机构覆盖，流动性与容量受限", source: "Wind 实测" }

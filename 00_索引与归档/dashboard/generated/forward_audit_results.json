@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "methodology": "高赔率复利终版：防守与赔率 60（赔率 28 + 安全垫 12 + PDF 20）+ 中长期前瞻 40（领先格局 18 + 里程碑催化 7 + 预期差 10 + 稀缺性 5）",
-  "generated_at": "2026-12-28 21:27:33",
+  "generated_at": "2026-12-28 21:32:27",
   "audits": {
     "weichai": {
       "id": "weichai",
@@ -1241,7 +1241,7 @@
       "audited_at": "2026-12-28",
       "source_filing": "03_有色与资源/铜/final/601168_西部矿业_深度研究报告_2027.md (v2.1 PDF 3/3 + 茶亭拿证 + 长江同款底)",
       "penalty_items_count": 6,
-      "total_forward_35": 7.3,
+      "total_forward_35": 10.8,
       "leading_indicator": {
         "cap": 18.0,
         "positive_total": 9.5,
@@ -1309,14 +1309,19 @@
       },
       "variant_view": {
         "cap": 10.0,
-        "positive_total": 3.0,
+        "positive_total": 6.5,
         "penalty_total": -2.5,
-        "final": 0.5,
+        "final": 4.0,
         "positives": [
           {
-            "pts": 3.0,
-            "evidence": "纳入“玉龙 4,500 万吨 + 茶亭满产”翻倍情景后，2031E 归母净利 125 亿对应中性 IRR 跃升至 +13.97% ~ +15.15%",
+            "pts": 4.5,
+            "evidence": "v2.1 纳入“玉龙 4,500 万吨 + 茶亭满产”翻倍情景 A 后，2031E 净利 125 亿×9.5x=¥49.83，中性 IRR 跃升至 +13.97%（若 10x 则 +15.15%）",
             "source": "v2.1 估值模型"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "2026-12-17 茶亭矿正式拿采矿证（2056年有效，资讯摘要上修至铜 239 万吨/金 313 吨），市场仍按传统高杠杆冶炼矿企给折价",
+            "source": "2026-12-17 公告"
           }
         ],
         "penalties": [

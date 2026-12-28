@@ -1808,28 +1808,29 @@ stocks:
   canonical_report: 03_有色与资源/铜/final/601168_西部矿业_深度研究报告_2027.md
   report_synced_date: '2026-12-28'
   assumptions_as_of: '2026-12-28'
-  key_assumptions: 2031E 双口径：原中性(未计玉龙4500万吨) 95亿×9.5x=¥37.87(IRR +7.89%)；长江翻倍情景(4500万吨+茶亭满产)
-    125亿×9.5x=¥49.83(IRR +13.97%)；2026-12-17 茶亭已正式拿采矿证
+  key_assumptions: 已同步 v2.1 长江翻倍情景 A（玉龙 4,500 万吨+茶亭满产）：2031E 归母净利 125 亿×9.5x=¥49.83（IRR
+    +13.97%），12% 上限 ¥28.28 / 15% 上限 ¥24.78；原不含 4,500 万吨保守中性 IRR +7.89%（¥37.87）
   valuation_anchor:
     floor_price: 20.27
     floor_note: 极限底(Cu$9k+非铜悲观×10x)
-    buy_price_primary: 21.49
-    buy_price_secondary: 18.83
-    buy_label: 保守底盘击球区 ¥19.00–21.50（信玉龙4,500万吨翻倍可上移 ¥22–24）
-    valuation_met: false
-    valuation_note: 信念分 67.5 分：纯国内低税盾资产，但现价 ¥25.91 高出 12% 买价 +20.6%，当前赔率逊于金诚信
+    buy_price_primary: 28.28
+    buy_price_secondary: 24.78
+    buy_label: v2.1 翻倍情景 12% IRR 上限 ¥28.28（15% 线 ¥24.78；保守底盘 ¥19.0–21.5）
+    valuation_met: true
+    valuation_note: 纳入玉龙 4,500 万吨+茶亭满产翻倍情景 A（125 亿×9.5x）：现价 ¥25.73 较 12% 上限 ¥28.28
+      折价 -9.0%，中性 IRR +13.97%
     t5_target_date: '2031-12-31'
     target_horizon: 2031E
     scenarios:
       bear:
         target_price: 20.81
-        label: 铜$9,500/t+茶亭爬坡慢
+        label: 保守铜$9.5k+未扩建（IRR -4.29%）
       base:
-        target_price: 37.87
-        label: 铜$11,000/t+玉龙三期满产
+        target_price: 49.83
+        label: v2.1 长江翻倍情景A 125亿×9.5x（IRR +13.97%）
       bull:
-        target_price: 48.21
-        label: 四态概率加权期望（+13.22% IRR）
+        target_price: 71.55
+        label: 翻倍+铜$12k乐观 155亿×11x（IRR +22.53%）
     power_law_irr_pct: 13.22
     odds_ratio: 12.71
     cyclical_metrics:
@@ -1841,6 +1842,7 @@ stocks:
       cycle_temp: 37.9
       ah_routing: 纯 A 股
       upside_summary: 2031E 中性 ¥37.87（+46.2% / 纯价 IRR +7.9%）；四态期望 +13.2%
+    irr_override_pct: 13.97
   gate:
     macro_gate_open: true
     macro_gate_note: 2026-12-28 Wind实测：¥25.73 紧贴 MA20（¥25.72，+0.04%），MACD 零轴下方红柱多头
@@ -1852,8 +1854,8 @@ stocks:
   research_stage: L3_附注穿透校准
   research_version: v2.1
   next_review_date: 2027-04（玉龙三期进展）
-  thesis: 100% 境内零地缘风险+玉龙 9% 超低税率印钞机；茶亭已正式拿采矿证（2026-12-17），若玉龙 4,500 万吨获批则 2030–2031
-    产量翻倍、中性 IRR 跳升至 +14%–15%。
+  thesis: 100% 境内零地缘风险+玉龙 9% 超低税率印钞机；茶亭已正式拿采矿证（2026-12-17），按 v2.1 长江翻倍情景 A 中性 IRR
+    +13.97%，12% 买价上限 ¥28.28。
   risk_redline: 玉龙三期延期或分红率显著下调。
   watchpoints:
   - 跟踪玉龙三期 2027Q2 试产与高分红延续性

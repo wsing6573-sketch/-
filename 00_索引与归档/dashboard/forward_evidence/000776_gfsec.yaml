@@ -1,0 +1,27 @@
+id: "gfsec"
+code: "000776.SZ"
+name: "广发证券"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "04_非银金融/verification/000776_{2025AR,2026H1,2026Q3}.txt (PDF 3/3 附注穿透)"
+leading_indicator:
+  positives:
+    - { pts: 4.0, evidence: "9M26 营业总收入 370.56 亿（+41.63%）、归母净利 160.27 亿（+46.58%）、扣非 161.01 亿（+50.32%）", source: "2026Q3 PDF" }
+    - { pts: 3.5, evidence: "9M26 手续费及佣金净收入 184.08 亿（+34.99%），双公募（易方达+广发基金）压舱带来高 ROE 与低波动资管底盘", source: "2026Q3 PDF" }
+    - { pts: 2.0, evidence: "自营杠杆率 2.4x 较中信（2.9x）与国泰海通（2.6x）更克制，极端双杀情景回撤全行业最小", source: "非银备忘录压测" }
+  penalties:
+    - { pts: -2.2, evidence: "26H1 永续债由 266.0 亿激增 +45.3% 至 386.4 亿（上半年付永续债息 5.40 亿），剔除后 A 股真实 PB 升至 1.36x（非表观 1.07x）", source: "2026H1 PDF 附注" }
+    - { pts: -1.8, evidence: "附注穿透发现美尚生态特别代表人诉讼（涉诉金额不确定），期末预计负债达 10.46 亿，9M26 营业外支出暴增 +841% 至 2.82 亿", source: "2026H1/Q3 PDF 附注" }
+catalyst:
+  positives:
+    - { pts: 2.0, evidence: "稳态高分红纪律突出（2025AR 每 10 股派 5.00 元，3年稳态分红率 36.1%），A 股压测底线息 4.28% 居头部券商第一", source: "2025AR PDF & 备忘录" }
+    - { pts: 1.0, evidence: "2027-03 年报验证全年分红率 ≥35% 及公募资管板块利润贡献韧性", source: "2025AR PDF" }
+  penalties:
+    - { pts: -1.5, evidence: "9M26 投资收益暴增 +200% 至 175.78 亿但 Q3 公允价值变动转负 -1.24 亿、汇兑损失 -8.94 亿，高基数回落风险上升", source: "2026Q3 PDF" }
+    - { pts: -1.0, evidence: "若美尚生态特别代表人诉讼后续判决连带赔偿超预计负债余额（10.46 亿），将直接侵蚀当期利润", source: "2026H1 PDF 附注" }
+variant_view:
+  positives:
+    - { pts: 3.0, evidence: "市场按强贝塔通道券商定价，低估了双公募资管平台在 1.51% 低利率环境下的稳态现金分红价值", source: "非银备忘录" }
+  penalties:
+    - { pts: -1.2, evidence: "A 股真实 PB 1.36x 已显著高于国泰海通（0.94x），纯 A 股口径下估值折价优势远小于 H 股", source: "2026H1 PDF & 备忘录" }
+    - { pts: -0.8, evidence: "投行历史合规诉讼长尾（预计负债 10.46 亿）及永续债高占比抑制了估值溢价空间", source: "2026H1 PDF 附注" }

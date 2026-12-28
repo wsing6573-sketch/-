@@ -1,0 +1,28 @@
+id: "pingan"
+code: "601318.SH"
+name: "中国平安"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "04_非银金融/verification/601318_{2025AR,2026H1,2026Q3}.txt (PDF 3/3 附注穿透)"
+leading_indicator:
+  positives:
+    - { pts: 4.5, evidence: "9M26 归母营运利润（OPAT）1,259.05 亿（+8.3%）；寿险及健康险 OPAT 872.38 亿（+5.7%）；26H1 NBV 248.47 亿（+11.2%）", source: "2026H1/Q3 PDF" }
+    - { pts: 3.5, evidence: "平安产险 9M26 原保费 2,652.15 亿（新能源车险 +21.2%），综合成本率（COR）优化至 95.6%（-1.4pct）", source: "2026Q3 PDF" }
+    - { pts: 3.0, evidence: "险资规模 6.83 万亿，近 10 年平均净/综合投资收益率 4.8%/4.9%，不动产投资占比仅 3.1%（84.7% 为成本法收租物权）", source: "2026H1/Q3 PDF" }
+  penalties:
+    - { pts: -1.8, evidence: "9M26 信用减值损失升至 554.21 亿（同比 +31.4%），资产减值压力仍未完全出清", source: "2026Q3 PDF" }
+    - { pts: -1.2, evidence: "26H1 寿险核心偿付能力充足率 133.8%（虽高于监管线但明显薄于产险 179.3%），平安银行 9M26 净利增速仅 +2.2%", source: "2026H1/Q3 PDF" }
+catalyst:
+  positives:
+    - { pts: 2.2, evidence: "2026 中期股息 0.98 元/股（+3.2%，合计 177.5 亿），分红明确挂钩营运利润（OPAT）验证类债分红韧性", source: "2026H1 PDF" }
+    - { pts: 1.5, evidence: "AI 反欺诈 26H1 拦截减损 71.1 亿（+10.4%），代理人渠道长交期新业务占比提升超 10pct", source: "2026H1/Q3 PDF" }
+  penalties:
+    - { pts: -1.2, evidence: "2027-03 年报仍面临内含价值（EV）长期投资回报假设下调预期，或对表观 EV 造成一次性压制", source: "行业与年报窗口" }
+    - { pts: -0.8, evidence: "10Y 国债收益率低至 1.51%，长端利率下行持续牵制寿险估值倍数抬升节奏", source: "Wind 宏观锚" }
+variant_view:
+  positives:
+    - { pts: 4.0, evidence: "市场过度计价地产与利差损风险（实则不动产敞口仅 3.1%），真实集团 P/EV 0.57x + 压测底线股息 5.03% 具备显著错杀安全垫", source: "2026H1 PDF & 备忘录" }
+    - { pts: 2.0, evidence: "综合金融个人客户 2.56 亿（客均合同 2.95 个），3 类以上产品客户留存率高达 99%，护城河极深", source: "2026H1/Q3 PDF" }
+  penalties:
+    - { pts: -1.2, evidence: "高利率老保单存量久期较长，若宏观利率长期低于 1.3% 将实质侵蚀长期利差空间", source: "2026H1 PDF 风险" }
+    - { pts: -0.8, evidence: "银行与零售信贷周期偏弱拖累集团整体 ROE 上修弹性", source: "2026Q3 PDF" }

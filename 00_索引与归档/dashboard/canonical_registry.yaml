@@ -1615,6 +1615,7 @@ stocks:
       statement: 卡莫阿-卡库拉维持 2027 年 50–54 万吨铜产量指引且无重大扰动
       prob_pct: 65
       outcome: null
+  conviction_0_100: 84.0
 - id: jchx
   name: 金诚信
   core_8: true
@@ -1704,6 +1705,7 @@ stocks:
       statement: 2026 年报自有铜矿销量与利润贡献同比显著提升
       prob_pct: 75
       outcome: null
+  conviction_0_100: 77.0
 - id: cmoc
   name: 洛阳钼业
   sector_id: resources
@@ -1790,6 +1792,7 @@ stocks:
       statement: 12 亿美元 H 股零息可转债平稳到期兑付且未造成大幅股权稀释
       prob_pct: 75
       outcome: null
+  conviction_0_100: 78.0
 - id: westmining
   name: 西部矿业
   sector_id: resources
@@ -1859,6 +1862,7 @@ stocks:
   risk_redline: 玉龙三期延期或分红率显著下调。
   watchpoints:
   - 跟踪玉龙三期 2027Q2 试产与高分红延续性
+  conviction_0_100: 74.0
 - id: zangge
   name: 藏格矿业
   core_8: false
@@ -1918,6 +1922,7 @@ stocks:
   watchpoints:
   - 跟踪回踩 ¥43.00–50.00 核心击球区
   - 盯防老挝万象钾矿权证进展与麻米错爬坡销售兑现
+  conviction_0_100: 76.5
 - id: chifeng
   name: 赤峰黄金
   sector_id: resources

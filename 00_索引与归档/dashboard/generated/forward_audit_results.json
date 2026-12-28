@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "methodology": "高赔率复利终版：防守与赔率 60（赔率 28 + 安全垫 12 + PDF 20）+ 中长期前瞻 40（领先格局 18 + 里程碑催化 7 + 预期差 10 + 稀缺性 5）",
-  "generated_at": "2026-12-28 21:34:15",
+  "generated_at": "2026-12-28 21:58:30",
   "audits": {
     "weichai": {
       "id": "weichai",
@@ -1241,12 +1241,12 @@
       "audited_at": "2026-12-28",
       "source_filing": "03_有色与资源/铜/final/601168_西部矿业_深度研究报告_2027.md (v2.1 PDF 3/3 + 茶亭拿证 + 长江同款底)",
       "penalty_items_count": 6,
-      "total_forward_35": 10.8,
+      "total_forward_35": 12.3,
       "leading_indicator": {
         "cap": 18.0,
-        "positive_total": 9.5,
+        "positive_total": 11.0,
         "penalty_total": -4.0,
-        "final": 5.5,
+        "final": 7.0,
         "positives": [
           {
             "pts": 4.0,
@@ -1262,6 +1262,11 @@
             "pts": 2.0,
             "evidence": "“先款后货”应收余额仅 2.03 亿极干净；零商誉、零研发资本化（10.83 亿全部费用化）",
             "source": "2026H1 PDF 附注"
+          },
+          {
+            "pts": 1.5,
+            "evidence": "v2.1 法域校准（5B=0.0）：100% 境内资产零海外主权/关税/外汇风险，且 2026-12-17 茶亭采矿证落地强化长期资源确定性",
+            "source": "v2.1 报告"
           }
         ],
         "penalties": [
@@ -1451,12 +1456,12 @@
       "audited_at": "2026-12-28",
       "source_filing": "03_有色与资源/铜/verification/601899_{2025AR,2026H1,2026Q3}.txt (PDF 3/3 附注穿透)",
       "penalty_items_count": 6,
-      "total_forward_35": 17.0,
+      "total_forward_35": 18.5,
       "leading_indicator": {
         "cap": 18.0,
-        "positive_total": 13.0,
+        "positive_total": 14.5,
         "penalty_total": -2.7,
-        "final": 10.3,
+        "final": 11.8,
         "positives": [
           {
             "pts": 5.0,
@@ -1472,6 +1477,11 @@
             "pts": 3.5,
             "evidence": "26H1 巨龙铜业产铜 13.40 万吨、塞尔维亚紫金矿业 8.52 万吨、科卢韦齐 5.89 万吨、多宝山 5.26 万吨，世界级主力矿山矩阵稳固",
             "source": "2026H1 PDF 附注"
+          },
+          {
+            "pts": 1.5,
+            "evidence": "v2.7 铜产业备忘录实证：全球老矿衰退+智利 1,940 亿美元 CapEx 零增长锁定长期价格中枢，紫金作为多国分散标杆（信念分 84.0）享低成本规模溢价",
+            "source": "铜备忘录 v2.7"
           }
         ],
         "penalties": [

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "built_at": "2026-12-28 21:34:15",
+  "built_at": "2026-12-28 21:58:30",
   "pilot_note": "v2.1 全库横比版（覆盖 9 大板块 45 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）（2026-12-28 起按指令：当前仅纳入 A 股口径，纯港股中国财险 02328.HK 已归档至 archived_hk_only.yaml）",
   "macro_anchors": {
     "as_of": "2026-12-18",
@@ -2601,7 +2601,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "贴近MA20 (-4.4%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 4,
+          "bubble_rank": 5,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3981,6 +3981,7 @@
           }
         ]
       },
+      "conviction_0_100": 84.0,
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/03_有色与资源/铜/final/2027_全球铜产业_买方实战投资备忘录.md",
       "report_mtime": "2026-12-28",
       "computed": {
@@ -4048,13 +4049,13 @@
         },
         "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 68.2,
+          "total_score": 69.7,
           "defense_score": 48.7,
-          "forward_score": 19.5,
+          "forward_score": 21.0,
           "odds_score": 23.1,
           "floor_score": 5.6,
           "audit_score": 20.0,
-          "leading_score": 10.3,
+          "leading_score": 11.8,
           "catalyst_score": 2.7,
           "variant_score": 4.0,
           "diversify_score": 2.5,
@@ -4064,7 +4065,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "贴近MA20 (-0.7%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 5,
+          "bubble_rank": 4,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4174,6 +4175,7 @@
           }
         ]
       },
+      "conviction_0_100": 77.0,
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/03_有色与资源/铜/final/603979_金诚信_深度研究报告_2027.md",
       "report_mtime": "2026-12-28",
       "computed": {
@@ -4365,6 +4367,7 @@
           }
         ]
       },
+      "conviction_0_100": 78.0,
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/03_有色与资源/铜/final/603993_洛阳钼业_深度研究报告_2027.md",
       "report_mtime": "2026-12-28",
       "computed": {
@@ -4530,6 +4533,7 @@
       "watchpoints": [
         "跟踪玉龙三期 2027Q2 试产与高分红延续性"
       ],
+      "conviction_0_100": 74.0,
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/03_有色与资源/铜/final/601168_西部矿业_深度研究报告_2027.md",
       "report_mtime": "2026-12-28",
       "computed": {
@@ -4597,13 +4601,13 @@
         },
         "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 65.7,
+          "total_score": 67.2,
           "defense_score": 52.4,
-          "forward_score": 13.3,
+          "forward_score": 14.8,
           "odds_score": 26.2,
           "floor_score": 6.2,
           "audit_score": 20.0,
-          "leading_score": 5.5,
+          "leading_score": 7.0,
           "catalyst_score": 1.3,
           "variant_score": 4.0,
           "diversify_score": 2.5,
@@ -4613,7 +4617,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "站上MA20 (+0.0%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 9,
+          "bubble_rank": 7,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4686,6 +4690,7 @@
         "跟踪回踩 ¥43.00–50.00 核心击球区",
         "盯防老挝万象钾矿权证进展与麻米错爬坡销售兑现"
       ],
+      "conviction_0_100": 76.5,
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/03_有色与资源/铜/final/000408_藏格矿业_深度研究报告_2027.md",
       "report_mtime": "2026-12-28",
       "computed": {
@@ -6803,7 +6808,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "贴近MA20 (-2.1%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 7,
+          "bubble_rank": 8,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -6982,7 +6987,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "站上MA20 (+6.7%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 8,
+          "bubble_rank": 9,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -7678,6 +7683,7 @@
           "in_core_8": true,
           "pdf_count": 3,
           "version": "v2.2",
+          "conviction_0_100": 77.0,
           "total_score": 77.0,
           "defense_score": 52.0,
           "forward_score": 25.0,
@@ -7696,7 +7702,7 @@
           "light": "AMBER"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "id": "zijin",
           "name": "紫金矿业",
           "code": "601899.SH",
@@ -7705,13 +7711,14 @@
           "in_core_8": true,
           "pdf_count": 3,
           "version": "v2.0",
-          "total_score": 68.2,
+          "conviction_0_100": 84.0,
+          "total_score": 69.7,
           "defense_score": 48.7,
-          "forward_score": 19.5,
+          "forward_score": 21.0,
           "odds_score": 23.1,
           "floor_score": 5.6,
           "audit_score": 20.0,
-          "leading_score": 10.3,
+          "leading_score": 11.8,
           "catalyst_score": 2.7,
           "variant_score": 4.0,
           "diversify_score": 2.5,
@@ -7723,7 +7730,7 @@
           "light": "GREEN"
         },
         {
-          "rank": 9,
+          "rank": 7,
           "id": "westmining",
           "name": "西部矿业",
           "code": "601168.SH",
@@ -7732,13 +7739,14 @@
           "in_core_8": false,
           "pdf_count": 3,
           "version": "v2.1",
-          "total_score": 65.7,
+          "conviction_0_100": 74.0,
+          "total_score": 67.2,
           "defense_score": 52.4,
-          "forward_score": 13.3,
+          "forward_score": 14.8,
           "odds_score": 26.2,
           "floor_score": 6.2,
           "audit_score": 20.0,
-          "leading_score": 5.5,
+          "leading_score": 7.0,
           "catalyst_score": 1.3,
           "variant_score": 4.0,
           "diversify_score": 2.5,
@@ -7759,6 +7767,7 @@
           "in_core_8": true,
           "pdf_count": 3,
           "version": "v2.0",
+          "conviction_0_100": null,
           "total_score": 64.2,
           "defense_score": 46.7,
           "forward_score": 17.5,
@@ -7788,6 +7797,7 @@
           "in_core_8": false,
           "pdf_count": 3,
           "version": "v2.2",
+          "conviction_0_100": null,
           "total_score": 67.4,
           "defense_score": 50.7,
           "forward_score": 16.7,
@@ -7806,7 +7816,7 @@
           "light": "GREEN"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "id": "weichai",
           "name": "潍柴动力",
           "code": "000338.SZ",
@@ -7815,6 +7825,7 @@
           "in_core_8": true,
           "pdf_count": 3,
           "version": "v1.0",
+          "conviction_0_100": null,
           "total_score": 67.1,
           "defense_score": 45.3,
           "forward_score": 21.8,
@@ -7833,7 +7844,7 @@
           "light": "AMBER"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "id": "siwei",
           "name": "思维列控",
           "code": "603508.SH",
@@ -7842,6 +7853,7 @@
           "in_core_8": true,
           "pdf_count": 3,
           "version": "v2.0",
+          "conviction_0_100": null,
           "total_score": 66.5,
           "defense_score": 46.5,
           "forward_score": 20.0,
@@ -7869,6 +7881,7 @@
           "in_core_8": true,
           "pdf_count": 3,
           "version": "v2.2",
+          "conviction_0_100": null,
           "total_score": 59.8,
           "defense_score": 49.8,
           "forward_score": 10.0,
@@ -7898,6 +7911,7 @@
           "in_core_8": true,
           "pdf_count": 3,
           "version": "v2.0",
+          "conviction_0_100": null,
           "total_score": 76.3,
           "defense_score": 47.8,
           "forward_score": 28.5,
@@ -7925,6 +7939,7 @@
           "in_core_8": false,
           "pdf_count": 3,
           "version": "v2.0",
+          "conviction_0_100": null,
           "total_score": 74.6,
           "defense_score": 46.4,
           "forward_score": 28.2,
@@ -7943,7 +7958,7 @@
           "light": "AMBER"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "id": "amlogic",
           "name": "晶晨股份",
           "code": "688099.SH",
@@ -7952,6 +7967,7 @@
           "in_core_8": false,
           "pdf_count": 3,
           "version": "v2.0",
+          "conviction_0_100": null,
           "total_score": 69.5,
           "defense_score": 44.0,
           "forward_score": 25.5,
@@ -7979,6 +7995,7 @@
           "in_core_8": false,
           "pdf_count": 3,
           "version": "v2.0",
+          "conviction_0_100": null,
           "total_score": 64.2,
           "defense_score": 41.3,
           "forward_score": 22.9,
@@ -8009,6 +8026,7 @@
         "in_core_8": true,
         "pdf_count": 3,
         "version": "v2.2",
+        "conviction_0_100": 77.0,
         "total_score": 77.0,
         "defense_score": 52.0,
         "forward_score": 25.0,
@@ -8036,6 +8054,7 @@
         "in_core_8": true,
         "pdf_count": 3,
         "version": "v2.0",
+        "conviction_0_100": null,
         "total_score": 76.3,
         "defense_score": 47.8,
         "forward_score": 28.5,
@@ -8063,6 +8082,7 @@
         "in_core_8": false,
         "pdf_count": 3,
         "version": "v2.0",
+        "conviction_0_100": null,
         "total_score": 74.6,
         "defense_score": 46.4,
         "forward_score": 28.2,
@@ -8082,6 +8102,34 @@
       },
       {
         "rank": 4,
+        "id": "zijin",
+        "name": "紫金矿业",
+        "code": "601899.SH",
+        "sector": "有色与资源（铜/铝/金/稀土）",
+        "pool_name": "硬资产周期池",
+        "in_core_8": true,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "conviction_0_100": 84.0,
+        "total_score": 69.7,
+        "defense_score": 48.7,
+        "forward_score": 21.0,
+        "odds_score": 23.1,
+        "floor_score": 5.6,
+        "audit_score": 20.0,
+        "leading_score": 11.8,
+        "catalyst_score": 2.7,
+        "variant_score": 4.0,
+        "diversify_score": 2.5,
+        "has_forward_card": true,
+        "forward_audit_status": "VERIFIED",
+        "price_stale": false,
+        "timing_gate": "贴近MA20 (-0.7%)",
+        "buy_gap_pct": -1.8,
+        "light": "GREEN"
+      },
+      {
+        "rank": 5,
         "id": "amlogic",
         "name": "晶晨股份",
         "code": "688099.SH",
@@ -8090,6 +8138,7 @@
         "in_core_8": false,
         "pdf_count": 3,
         "version": "v2.0",
+        "conviction_0_100": null,
         "total_score": 69.5,
         "defense_score": 44.0,
         "forward_score": 25.5,
@@ -8108,33 +8157,6 @@
         "light": "AMBER"
       },
       {
-        "rank": 5,
-        "id": "zijin",
-        "name": "紫金矿业",
-        "code": "601899.SH",
-        "sector": "有色与资源（铜/铝/金/稀土）",
-        "pool_name": "硬资产周期池",
-        "in_core_8": true,
-        "pdf_count": 3,
-        "version": "v2.0",
-        "total_score": 68.2,
-        "defense_score": 48.7,
-        "forward_score": 19.5,
-        "odds_score": 23.1,
-        "floor_score": 5.6,
-        "audit_score": 20.0,
-        "leading_score": 10.3,
-        "catalyst_score": 2.7,
-        "variant_score": 4.0,
-        "diversify_score": 2.5,
-        "has_forward_card": true,
-        "forward_audit_status": "VERIFIED",
-        "price_stale": false,
-        "timing_gate": "贴近MA20 (-0.7%)",
-        "buy_gap_pct": -1.8,
-        "light": "GREEN"
-      },
-      {
         "rank": 6,
         "id": "pingan",
         "name": "中国平安",
@@ -8144,6 +8166,7 @@
         "in_core_8": false,
         "pdf_count": 3,
         "version": "v2.2",
+        "conviction_0_100": null,
         "total_score": 67.4,
         "defense_score": 50.7,
         "forward_score": 16.7,
@@ -8163,6 +8186,34 @@
       },
       {
         "rank": 7,
+        "id": "westmining",
+        "name": "西部矿业",
+        "code": "601168.SH",
+        "sector": "有色与资源（铜/铝/金/稀土）",
+        "pool_name": "硬资产周期池",
+        "in_core_8": false,
+        "pdf_count": 3,
+        "version": "v2.1",
+        "conviction_0_100": 74.0,
+        "total_score": 67.2,
+        "defense_score": 52.4,
+        "forward_score": 14.8,
+        "odds_score": 26.2,
+        "floor_score": 6.2,
+        "audit_score": 20.0,
+        "leading_score": 7.0,
+        "catalyst_score": 1.3,
+        "variant_score": 4.0,
+        "diversify_score": 2.5,
+        "has_forward_card": false,
+        "forward_audit_status": "VERIFIED",
+        "price_stale": false,
+        "timing_gate": "站上MA20 (+0.0%)",
+        "buy_gap_pct": -9.0,
+        "light": "GREEN"
+      },
+      {
+        "rank": 8,
         "id": "weichai",
         "name": "潍柴动力",
         "code": "000338.SZ",
@@ -8171,6 +8222,7 @@
         "in_core_8": true,
         "pdf_count": 3,
         "version": "v1.0",
+        "conviction_0_100": null,
         "total_score": 67.1,
         "defense_score": 45.3,
         "forward_score": 21.8,
@@ -8189,7 +8241,7 @@
         "light": "AMBER"
       },
       {
-        "rank": 8,
+        "rank": 9,
         "id": "siwei",
         "name": "思维列控",
         "code": "603508.SH",
@@ -8198,6 +8250,7 @@
         "in_core_8": true,
         "pdf_count": 3,
         "version": "v2.0",
+        "conviction_0_100": null,
         "total_score": 66.5,
         "defense_score": 46.5,
         "forward_score": 20.0,
@@ -8216,33 +8269,6 @@
         "light": "GREEN"
       },
       {
-        "rank": 9,
-        "id": "westmining",
-        "name": "西部矿业",
-        "code": "601168.SH",
-        "sector": "有色与资源（铜/铝/金/稀土）",
-        "pool_name": "硬资产周期池",
-        "in_core_8": false,
-        "pdf_count": 3,
-        "version": "v2.1",
-        "total_score": 65.7,
-        "defense_score": 52.4,
-        "forward_score": 13.3,
-        "odds_score": 26.2,
-        "floor_score": 6.2,
-        "audit_score": 20.0,
-        "leading_score": 5.5,
-        "catalyst_score": 1.3,
-        "variant_score": 4.0,
-        "diversify_score": 2.5,
-        "has_forward_card": false,
-        "forward_audit_status": "VERIFIED",
-        "price_stale": false,
-        "timing_gate": "站上MA20 (+0.0%)",
-        "buy_gap_pct": -9.0,
-        "light": "GREEN"
-      },
-      {
         "rank": 10,
         "id": "yunlv",
         "name": "云铝股份",
@@ -8252,6 +8278,7 @@
         "in_core_8": true,
         "pdf_count": 3,
         "version": "v2.0",
+        "conviction_0_100": null,
         "total_score": 64.2,
         "defense_score": 46.7,
         "forward_score": 17.5,
@@ -8281,6 +8308,7 @@
         "in_core_8": false,
         "pdf_count": 0,
         "version": "v1.0",
+        "conviction_0_100": null,
         "total_score": 46.7,
         "defense_score": 29.7,
         "forward_score": 17.0,
@@ -8308,6 +8336,7 @@
         "in_core_8": false,
         "pdf_count": 0,
         "version": "v1.0",
+        "conviction_0_100": null,
         "total_score": 42.8,
         "defense_score": 25.8,
         "forward_score": 17.0,
@@ -8335,6 +8364,7 @@
         "in_core_8": false,
         "pdf_count": 0,
         "version": "v1.0",
+        "conviction_0_100": null,
         "total_score": 41.6,
         "defense_score": 24.6,
         "forward_score": 17.0,
@@ -8362,6 +8392,7 @@
         "in_core_8": false,
         "pdf_count": 0,
         "version": "v1.0",
+        "conviction_0_100": null,
         "total_score": 39.1,
         "defense_score": 20.1,
         "forward_score": 19.0,
@@ -8389,6 +8420,7 @@
         "in_core_8": false,
         "pdf_count": 0,
         "version": "v1.0",
+        "conviction_0_100": null,
         "total_score": 36.4,
         "defense_score": 17.4,
         "forward_score": 19.0,
@@ -8416,6 +8448,7 @@
         "in_core_8": false,
         "pdf_count": 0,
         "version": "v1.0",
+        "conviction_0_100": null,
         "total_score": 25.5,
         "defense_score": 6.5,
         "forward_score": 19.0,
@@ -8461,6 +8494,15 @@
         "out_code": "000776.SZ",
         "out_score": 59.8,
         "delta": 7.6
+      },
+      {
+        "in_name": "西部矿业",
+        "in_code": "601168.SH",
+        "in_score": 67.2,
+        "out_name": "广发证券",
+        "out_code": "000776.SZ",
+        "out_score": 59.8,
+        "delta": 7.4
       }
     ]
   },

@@ -487,6 +487,7 @@ def compute_bubble_leaderboard(stocks: List[Dict[str, Any]], sectors: List[Dict[
             "in_core_8": s["id"] in CORE_8_IDS,
             "pdf_count": (s["computed"].get("filings") or {}).get("present_count", 0),
             "version": s.get("research_version", ""),
+            "conviction_0_100": s.get("conviction_0_100"),
             "total_score": b["total_score"],
             "defense_score": b["defense_score"],
             "forward_score": b["forward_score"],
@@ -607,14 +608,15 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
             lines.append(f"> 当前无非核心 `PDF 3/3` 且行情新鲜标的领先核心末位达到 `+{bubble['hurdle_pts']} 分` 替换阈值。")
         lines.append("")
         lines.append("### 1. 已穿透活水池 `Top 10`（`PDF 3/3` 正式在桌席位）")
-        lines.append("| 席位 | 标的 | 所属池 | **总分** | 防守/赔率(60) | 前瞻(40) | 赔率(28) | 前瞻卡 | 时机闸门（独立） | 核心席 |")
-        lines.append("| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |")
+        lines.append("| 席位 | 标的 | 所属池 | **实战总分** | 信念分 | 防守/赔率(60) | 前瞻(40) | 赔率(28) | 前瞻卡 | 时机闸门（独立） | 核心席 |")
+        lines.append("| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |")
         for i, row in enumerate(bubble.get("verified_top10", []), 1):
             c8 = "⭐" if row["in_core_8"] else "新挑战"
             st_fe = row.get("forward_audit_status", "MISSING")
+            cv = f"`{row['conviction_0_100']:.1f}`" if row.get("conviction_0_100") is not None else "—"
             fc = "✓硬审计" if st_fe == "VERIFIED" else ("已隔离" if st_fe == "DRAFT_ISOLATED" else "待补")
             lines.append(
-                f"| {i} | **{row['name']}** (`{row['code']}`) | {row.get('pool_name', '')} | **`{row['total_score']:.1f}`** | "
+                f"| {i} | **{row['name']}** (`{row['code']}`) | {row.get('pool_name', '')} | **`{row['total_score']:.1f}`** | {cv} | "
                 f"{row['defense_score']:.1f} | {row['forward_score']:.1f} | **`{row['odds_score']:.1f}`** | {fc} | "
                 f"{row.get('timing_gate', '—')} | {c8} |"
             )

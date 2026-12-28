@@ -1,0 +1,28 @@
+id: "huafeng"
+code: "688200.SH"
+name: "华峰测控"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/半导体设备与材料/final/688200_华峰测控_深度研究与客观定价_20261228.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 5.5, evidence: "Q3 末合同负债暴增 +142.2% 至 1.88 亿(单季 +78.4%)，Q3 扣非 2.62 亿(+54.9%)毛利率 75.12%", source: "2026Q3 PDF" }
+    - { pts: 4.0, evidence: "收现比高达 102.0%，购买商品付现 +97.1% 印证满产爆单提前锁料，存货跌价仅 0.98%", source: "2026H1/Q3 PDF" }
+    - { pts: 3.5, evidence: "STS8600(SoC 测试机)预算 12.5 亿已投 4.58 亿，处于小批量装机验证阶段，免疫新凯来前道竞争", source: "2026H1 附注" }
+  penalties:
+    - { pts: -1.5, evidence: "9M26 归母净利 6.50 亿含 22.3%(1.45 亿)非经常公允价值损益，不可按表观归母线性外推", source: "2026Q3 附注" }
+    - { pts: -1.0, evidence: "应收账款增至 8.29 亿、存货增至 5.40 亿，需持续盯防验收与回款节拍", source: "2026Q3 财报" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "传统模拟平台全球装机跨 10,000 台 + 新增 ASIC/AI 温控 SLT 测试专项", source: "2026H1 财报" }
+    - { pts: 2.0, evidence: "战略股权池核心苏州联讯仪器(688808.SH)账面 35.26 亿，2027-04-26 解禁提供期权安全垫", source: "2026H1 附注 p116" }
+  penalties:
+    - { pts: -1.5, evidence: "2026-03-01 原一致行动人解除协议变更为“无实际控制人”，治理维度小幅扣分", source: "PDF 公告" }
+    - { pts: -0.8, evidence: "STS8600 精确装机台数与收入金额未披露(UNVERIFIABLE)", source: "v2.0 审计边界" }
+variant_view:
+  positives:
+    - { pts: 3.5, evidence: "42.07 亿非经营战略权益投资池(0.60x 税后折价值 21.75 亿/¥10.70 股)提供隐藏安全垫", source: "2026Q3 PDF" }
+    - { pts: 2.0, evidence: "0% 研发资本化、零商誉、零银行借款、连续 6 年 FCF 为正，软件级 75% 毛利率复利机", source: "v2.0 财报穿透" }
+  penalties:
+    - { pts: -2.5, evidence: "现价 220.74 元较综合 SOTP ¥180.0 高 +22.6%、中性 5 年 IRR 仅 +4.33%(需跌至 ¥155 下方)", source: "huafeng_v2 模型" }
+    - { pts: -1.0, evidence: "联讯仪器属高波动次新科创股且首发限售未解，不可当作低风险现金计价", source: "2026H1 附注" }

@@ -1,0 +1,28 @@
+id: "sgmicro"
+code: "300661.SZ"
+name: "圣邦股份"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/模拟IC设计/final/300661_圣邦股份_企业称重与战略深度报告_20261225.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 5.0, evidence: "9M26 营收 43.04 亿(+53.69%)、毛利率 51.81% 站稳 50% 生死线，OCF/扣非 1.21x", source: "2026Q3 财报" }
+    - { pts: 3.5, evidence: "8,000 款料号平台广度 + 61.57 亿备考净现金垫，全行业唯一谷底不亏的压舱龙头", source: "七强横比+报告" }
+    - { pts: 2.0, evidence: "商务部对美进口模拟芯片反倾销立案构成中期政策顺风", source: "公开政策" }
+  penalties:
+    - { pts: -2.0, evidence: "管理层明确将长期综合毛利率主动锁在 50% 附近换份额，放弃 MPS 式毛利扩张", source: "2026Q3 交流会" }
+    - { pts: -1.5, evidence: "研发费率 22.47%、FCF 率仅 9.85%，显著落后 MPS(23.8%)，且 8.33 亿并购申矽凌 OCF 持续为负", source: "对标+附注" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "2027-01 下旬业绩预告检验 Q4 消费电子节奏与工业/汽车内循环占比", source: "跟踪窗口" }
+    - { pts: 1.5, evidence: "海外 ADI 确认终端订单出货比 B/B > 1，行业处温和复苏中段", source: "行业对照" }
+  penalties:
+    - { pts: -1.5, evidence: "卖方草根提示 Q4 消费走弱或环比降 10%-19%，与管理层 10 月指引存预期差风险", source: "调研交叉" }
+    - { pts: -0.8, evidence: "申矽凌收购定价偏贵(~49x PE)，备考商誉升至 9.82 亿(占净资产 9.05%)", source: "v2.0 附注" }
+variant_view:
+  positives:
+    - { pts: 3.5, evidence: "2027E PE 29.86x 为模拟 IC 七强最低，平台型龙头抗周期护城河深厚", source: "Wind 七强横比" }
+    - { pts: 2.0, evidence: "H 股折价 -33%(A/H 溢价 50%)，整体估值较二线亏损小票理性得多", source: "Wind 实测" }
+  penalties:
+    - { pts: -1.8, evidence: "26% 网络计算业务以光模块为主，触发零双标北美 AI 链 18x-25x 地缘估值封顶", source: "2026Q3 交流会" }
+    - { pts: -1.2, evidence: "现价 66.13 元略高于三部 SOTP 中枢 ¥63.45(+4.2%)，且期权考核门槛偏低致 SBC 激增", source: "sgmicro 模型" }

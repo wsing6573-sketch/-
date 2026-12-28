@@ -1,0 +1,28 @@
+id: "espressif"
+code: "688018.SH"
+name: "乐鑫科技"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/端侧AIoT/final/688018_乐鑫科技_企业称重与战略深度报告_20261227.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 5.5, evidence: "自研 RISC-V 替代免除 IP 授权费，9M26 毛利率 49.97%(Q3 单季 51.1%)居端侧六强第 1", source: "2026Q3 财报" }
+    - { pts: 4.0, evidence: "B2D2B 开发者生态全球第 1(GitHub 项目 18.3 万+)，前五应收占比仅 26.44% 五强最分散", source: "2026H1 PDF 附注" }
+    - { pts: 3.5, evidence: "ESP32-P4/S31 量产放量 + 存货 74.7% 为上游备料且 9M26 减值仅 239 万，收现比 106.3%", source: "2026H1/Q3 PDF" }
+  penalties:
+    - { pts: -1.5, evidence: "2025AR p46 实锤存储器件占总成本 21.69%（模组端 25.7%），对存储涨价敏感", source: "2025AR p46" }
+    - { pts: -1.0, evidence: "净现比 0.58 阶段性偏低，仍需 2027H1 验证主动备货能否回流至 >0.8", source: "2026Q3 财报" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "17.78 亿定增已全部解禁(无后续抛压)，投向 Wi-Fi 7 与下一代 RISC-V AI 端侧芯片", source: "历史公告" }
+    - { pts: 2.0, evidence: "2027-02 下旬业绩快报核验 Q4 毛利率 ≥49% 与全年净利 ≥7.0 亿", source: "公司节奏" }
+  penalties:
+    - { pts: -1.2, evidence: "2026-12-25 刚触发第 51 次破位急跌信号，60 日历史最大回撤中位数达 -18.12%", source: "espressif_wind_history" }
+    - { pts: -0.8, evidence: "新品 Wi-Fi 7 与 AI 端侧芯片大规模放量兑现集中在 2027–2029 年", source: "产品周期" }
+variant_view:
+  positives:
+    - { pts: 3.5, evidence: "广义净现金高达 26.72 亿(零有息借款)、0% 研发资本化、SBC 仅 7.9%、汇兑敞口五强最稳($1.09 亿)", source: "2026H1/Q3 PDF" }
+    - { pts: 2.0, evidence: "管理层 2026-08/09 耗资 2 亿在 106.5-119.7 元真金回购，提供清晰铁底锚", source: "2026Q3 季报" }
+  penalties:
+    - { pts: -2.0, evidence: "现价 156.30 元仍对应 2027E PE 39.11x(近 3 年 72.75% 高分位)，已计入偏乐观剧本", source: "Wind 估值分位" }
+    - { pts: -1.0, evidence: "较 12% 买价上限 ¥125.00 仍高 +25.0%，现价缺乏左侧安全边际", source: "v2.0 称重结论" }

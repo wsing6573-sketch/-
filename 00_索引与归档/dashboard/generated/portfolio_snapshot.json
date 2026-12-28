@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "built_at": "2026-12-28 12:47:20",
+  "built_at": "2026-12-28 15:20:28",
   "pilot_note": "v2.1 全库横比版（覆盖 9 大板块 45 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）",
   "macro_anchors": {
     "as_of": "2026-12-18",
@@ -324,23 +324,23 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 56.6,
+          "total_score": 59.1,
           "defense_score": 37.6,
-          "forward_score": 19.0,
+          "forward_score": 21.5,
           "odds_score": 12.2,
           "floor_score": 5.4,
           "audit_score": 20.0,
-          "leading_score": 6.0,
-          "catalyst_score": 3.0,
-          "variant_score": 5.0,
+          "leading_score": 9.0,
+          "catalyst_score": 2.0,
+          "variant_score": 5.5,
           "diversify_score": 5.0,
           "has_forward_card": true,
-          "forward_audit_status": "DRAFT_ISOLATED",
+          "forward_audit_status": "VERIFIED",
           "price_stale": false,
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-9.3%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 14,
+          "bubble_rank": 10,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -1425,18 +1425,18 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 43.7,
+          "total_score": 44.4,
           "defense_score": 24.7,
-          "forward_score": 19.0,
+          "forward_score": 19.7,
           "odds_score": 4.4,
           "floor_score": 0.3,
           "audit_score": 20.0,
-          "leading_score": 6.0,
-          "catalyst_score": 3.0,
-          "variant_score": 5.0,
+          "leading_score": 10.5,
+          "catalyst_score": 2.2,
+          "variant_score": 2.0,
           "diversify_score": 5.0,
           "has_forward_card": true,
-          "forward_audit_status": "DRAFT_ISOLATED",
+          "forward_audit_status": "VERIFIED",
           "price_stale": false,
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-12.4%)",
@@ -2055,23 +2055,23 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 51.7,
+          "total_score": 53.2,
           "defense_score": 32.7,
-          "forward_score": 19.0,
+          "forward_score": 20.5,
           "odds_score": 9.0,
           "floor_score": 3.7,
           "audit_score": 20.0,
-          "leading_score": 6.0,
-          "catalyst_score": 3.0,
-          "variant_score": 5.0,
+          "leading_score": 10.5,
+          "catalyst_score": 2.5,
+          "variant_score": 2.5,
           "diversify_score": 5.0,
           "has_forward_card": true,
-          "forward_audit_status": "DRAFT_ISOLATED",
+          "forward_audit_status": "VERIFIED",
           "price_stale": false,
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "贴近MA20 (-3.5%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 20,
+          "bubble_rank": 19,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -2740,18 +2740,18 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 59.4,
+          "total_score": 61.9,
           "defense_score": 40.4,
-          "forward_score": 19.0,
+          "forward_score": 21.5,
           "odds_score": 16.2,
           "floor_score": 4.2,
           "audit_score": 20.0,
-          "leading_score": 6.0,
-          "catalyst_score": 3.0,
+          "leading_score": 9.5,
+          "catalyst_score": 2.0,
           "variant_score": 5.0,
           "diversify_score": 5.0,
           "has_forward_card": false,
-          "forward_audit_status": "MISSING",
+          "forward_audit_status": "VERIFIED",
           "price_stale": false,
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-9.9%)",
@@ -2911,7 +2911,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-12.9%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 16,
+          "bubble_rank": 15,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3066,7 +3066,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-12.3%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 15,
+          "bubble_rank": 14,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3378,23 +3378,23 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 57.2,
+          "total_score": 54.4,
           "defense_score": 38.2,
-          "forward_score": 19.0,
+          "forward_score": 16.2,
           "odds_score": 13.7,
           "floor_score": 4.5,
           "audit_score": 20.0,
-          "leading_score": 6.0,
-          "catalyst_score": 3.0,
-          "variant_score": 5.0,
+          "leading_score": 7.0,
+          "catalyst_score": 1.7,
+          "variant_score": 2.5,
           "diversify_score": 5.0,
           "has_forward_card": true,
-          "forward_audit_status": "DRAFT_ISOLATED",
+          "forward_audit_status": "VERIFIED",
           "price_stale": false,
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "贴近MA20 (-2.8%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 12,
+          "bubble_rank": 17,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4061,7 +4061,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "⏳滞后10天·禁换仓 | 站上MA20 (+2.2%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 11,
+          "bubble_rank": 12,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -4608,7 +4608,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "站上MA20 (+0.7%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 19,
+          "bubble_rank": 20,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4734,7 +4734,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "⏳滞后5天·禁换仓 | 破MA20 (-9.5%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 17,
+          "bubble_rank": 16,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -5826,7 +5826,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "⏳滞后10天·禁换仓 | 贴近MA20 (-2.1%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 10,
+          "bubble_rank": 11,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -7456,7 +7456,7 @@
   "bubble_leaderboard": {
     "mode": "odds_heavy_60_40_v2",
     "hurdle_pts": 6.0,
-    "verified_forward_cards": 8,
+    "verified_forward_cards": 13,
     "forward_cards_filled": 18,
     "brier_score": null,
     "brier_settled_count": 0,
@@ -7723,7 +7723,7 @@
           "light": "AMBER"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "id": "zijin",
           "name": "紫金矿业",
           "code": "601899.SH",
@@ -7779,7 +7779,7 @@
           "light": "GREEN"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "id": "pingan",
           "name": "中国平安",
           "code": "601318.SH",
@@ -8198,54 +8198,54 @@
         "in_core_8": false,
         "pdf_count": 3,
         "version": "v2.0",
-        "total_score": 59.4,
+        "total_score": 61.9,
         "defense_score": 40.4,
-        "forward_score": 19.0,
+        "forward_score": 21.5,
         "odds_score": 16.2,
         "floor_score": 4.2,
         "audit_score": 20.0,
-        "leading_score": 6.0,
-        "catalyst_score": 3.0,
+        "leading_score": 9.5,
+        "catalyst_score": 2.0,
         "variant_score": 5.0,
         "diversify_score": 5.0,
         "has_forward_card": false,
-        "forward_audit_status": "MISSING",
+        "forward_audit_status": "VERIFIED",
         "price_stale": false,
         "timing_gate": "破MA20 (-9.9%)",
         "buy_gap_pct": 9.7,
         "light": "AMBER"
       },
       {
-        "rank": 12,
-        "id": "sgmicro",
-        "name": "圣邦股份",
-        "code": "300661.SZ",
-        "sector": "模拟 IC 设计",
+        "rank": 10,
+        "id": "feilihua",
+        "name": "菲利华",
+        "code": "300395.SZ",
+        "sector": "半导体设备与材料",
         "pool_name": "科技成长阿尔法池",
         "in_core_8": false,
         "pdf_count": 3,
-        "version": "v2.0",
-        "total_score": 57.2,
-        "defense_score": 38.2,
-        "forward_score": 19.0,
-        "odds_score": 13.7,
-        "floor_score": 4.5,
+        "version": "v2.1",
+        "total_score": 59.1,
+        "defense_score": 37.6,
+        "forward_score": 21.5,
+        "odds_score": 12.2,
+        "floor_score": 5.4,
         "audit_score": 20.0,
-        "leading_score": 6.0,
-        "catalyst_score": 3.0,
-        "variant_score": 5.0,
+        "leading_score": 9.0,
+        "catalyst_score": 2.0,
+        "variant_score": 5.5,
         "diversify_score": 5.0,
         "has_forward_card": true,
-        "forward_audit_status": "DRAFT_ISOLATED",
+        "forward_audit_status": "VERIFIED",
         "price_stale": false,
-        "timing_gate": "贴近MA20 (-2.8%)",
-        "buy_gap_pct": 15.0,
-        "light": "SLATE"
+        "timing_gate": "破MA20 (-9.3%)",
+        "buy_gap_pct": 18.2,
+        "light": "AMBER"
       }
     ],
     "challengers_need_pdf": [
       {
-        "rank": 10,
+        "rank": 11,
         "id": "pingan",
         "name": "中国平安",
         "code": "601318.SH",
@@ -8272,7 +8272,7 @@
         "light": "AMBER"
       },
       {
-        "rank": 11,
+        "rank": 12,
         "id": "zijin",
         "name": "紫金矿业",
         "code": "601899.SH",
@@ -8326,7 +8326,7 @@
         "light": "AMBER"
       },
       {
-        "rank": 17,
+        "rank": 16,
         "id": "chifeng",
         "name": "赤峰黄金",
         "code": "600988.SH",

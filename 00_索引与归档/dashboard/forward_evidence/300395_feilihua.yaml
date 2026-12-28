@@ -1,0 +1,28 @@
+id: "feilihua"
+code: "300395.SZ"
+name: "菲利华"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/半导体设备与材料/final/300395_菲利华_深度研究与客观定价_2027.md (v2.1 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 5.5, evidence: "1H26 石英玻璃制品(含AI电子布/复材)毛利率由 FY25 32.05% 暴涨 +15.8pct 至 47.83%", source: "2026H1 半年报" }
+    - { pts: 4.0, evidence: "9M26 营收 20.82 亿(+50.7%)、扣非 4.49 亿(纯度 94.3%)，全球唯一通过 TEL/AMAT/LRCX 三大原厂认证", source: "2026Q3 财报" }
+    - { pts: 3.0, evidence: "中益新材(Q布)净利率达 35.25%；同业宏和科技 9M26 营收 +131.7%/毛利 61.8% 交叉印证", source: "v2.1 PDF 附注+Wind" }
+  penalties:
+    - { pts: -2.0, evidence: "连续 6 年 FCF 为负（FY21-9M26 累计 CapEx 29.78 亿 vs OCF 17.25 亿），ROIC 跌至 7.79%", source: "2026Q3 财报" }
+    - { pts: -1.5, evidence: "营业周期拉长至 390.7 天（存货 12.31 亿+应收 10.48 亿），收现比降至 67.9%", source: "2026Q3 财报" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "AI 高频高速低介电石英电子布(Low-Dk Q布)持续放量兑现", source: "2026H1 财报" }
+    - { pts: 1.5, evidence: "上游合成高纯石英砂延伸，打通全产业链闭环", source: "公司战略报告" }
+  penalties:
+    - { pts: -1.2, evidence: "2026-12 定增刚解禁，年内高管减持超 550 万股形成筹码压制", source: "公开公告" }
+    - { pts: -0.8, evidence: "AI 石英布单项营收与稼动率尚未拆分披露(UNVERIFIABLE)，子公司上海石创仍亏 -3,128 万", source: "v2.1 PDF 附注" }
+variant_view:
+  positives:
+    - { pts: 4.5, evidence: "股价自高点 94.92 元已回撤 -38.0%，是材料板块中唯一紧贴 12% IRR 线(¥56.86)的龙头", source: "feilihua 模型" }
+    - { pts: 2.5, evidence: "广义净现金 12.55 亿、负债率 22.3%，同时卡住半导体+军工+AI 三条高壁垒赛道", source: "v2.1 PDF 附注" }
+  penalties:
+    - { pts: -1.0, evidence: "2026Q3 仍压制于 MA20(¥64.96)下方，且股权激励新增 440.6 万股轻微稀释", source: "Wind+公告" }
+    - { pts: -0.5, evidence: "现价仍高于 15% IRR 安全买价 ¥49.82 约 18.2%", source: "v2.1 模型" }

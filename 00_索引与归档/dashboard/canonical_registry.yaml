@@ -125,6 +125,16 @@ stocks:
     watchpoints:
       - "核验高纯合成石英砂及 AI 高频高速石英布大客户认证与放量节奏"
       - "监控解禁后大股东减持节奏及是否放量收复 MA20（¥64.96）"
+    forward_edge:
+      leading_indicator_score: 12
+      leading_indicator_trend: "加速 ↑"
+      leading_indicator_note: "AI 高频高速石英布（Q 布）切入核心算力供应链认证，半导体石英材料稳增"
+      catalyst_score: 11
+      catalyst_note: "2027H1 AI 石英布头部客户认证放量 + 解禁减持压力阶段出清"
+      variant_view_score: 8
+      variant_view_note: "市场过度担忧定增解禁与高管减持，低估了半导体+AI 石英布三重壁垒弹性"
+      flh_bets:
+        - { due_date: "2027-04-30", statement: "2026 年报半导体及 AI 石英布相关新材料收入持续放量且毛利率维持高位", prob_pct: 68, outcome: null }
 
   - id: "dinglong"
     name: "鼎龙股份"
@@ -452,6 +462,16 @@ stocks:
     risk_redline: "STS8600 客户验证受挫或行业价格战侵蚀毛利率。"
     watchpoints:
       - "跟踪 STS8600 订单落地与战略股权池减值/变现"
+    forward_edge:
+      leading_indicator_score: 12
+      leading_indicator_trend: "加速 ↑"
+      leading_indicator_note: "模拟测试机基本盘稳健，STS8600 在 SoC/AI 测试领域持续客户验证与导入"
+      catalyst_score: 11
+      catalyst_note: "2027H1 STS8600 批量订单落地 + 2026 年报股权投资池收益兑现"
+      variant_view_score: 7
+      variant_view_note: "国内测试机盈利质量皇冠，若情绪杀跌至 ¥155 下方则白拿 SoC 平台期权"
+      flh_bets:
+        - { due_date: "2027-04-30", statement: "2026 年报模拟测试机维持高毛利且 STS8600 实现新增客户批量交付", prob_pct: 70, outcome: null }
 
   - id: "kema"
     name: "珂玛科技"
@@ -636,6 +656,16 @@ stocks:
     watchpoints:
       - "2 月下旬业绩快报核验 Q4 毛利率 ≥49.0%、全年净利 ≥7.0 亿"
       - "跟踪 ESP32-P4/S31 放量与 CES 后右侧信号"
+    forward_edge:
+      leading_indicator_score: 13
+      leading_indicator_trend: "加速 ↑↑"
+      leading_indicator_note: "ESP32-P4/S31 新品周期启动，全球开发者生态复利带动毛利率企稳 49%+"
+      catalyst_score: 12
+      catalyst_note: "2027-01-06 CES 开幕 + 2027-02 下旬业绩快报验证 Q4 毛利 ≥49%"
+      variant_view_score: 8
+      variant_view_note: "市场仍按普通物联网模组周期看，低估了软件生态锁定的类平台高毛利复利"
+      flh_bets:
+        - { due_date: "2027-02-28", statement: "2026 年业绩快报全年净利润 ≥7.0 亿元且 Q4 毛利率维持 ≥49.0%", prob_pct: 72, outcome: null }
 
   - id: "rockchip"
     name: "瑞芯微"
@@ -681,6 +711,16 @@ stocks:
     risk_redline: "2026 业绩预告 <16.0 亿或毛利率破 43.0%。"
     watchpoints:
       - "2027-01 下旬核验全年归母净利是否落入 16.5–17.5 亿区间"
+    forward_edge:
+      leading_indicator_score: 13
+      leading_indicator_trend: "加速 ↑↑"
+      leading_indicator_note: "端侧高算力 SoC 出货量与均价双升，业绩兑现度居端侧 AIoT 第一梯队"
+      catalyst_score: 13
+      catalyst_note: "2027-01 下旬业绩预告验证全年归母净利 16.5–17.5 亿元"
+      variant_view_score: 7
+      variant_view_note: "市场对其高估值波动敏感，但端侧本地推理刚需正在带来持续盈利上修"
+      flh_bets:
+        - { due_date: "2027-01-31", statement: "2026 年业绩预告归母净利润落入 16.5–17.5 亿元区间（或更高）", prob_pct: 68, outcome: null }
 
   - id: "actions"
     name: "炬芯科技"
@@ -786,6 +826,16 @@ stocks:
     risk_redline: "海外运营商机顶盒需求大幅滑坡或 6nm 新品放量不及预期。"
     watchpoints:
       - "跟踪 6nm 端侧芯片与汽车电子营收占比提升"
+    forward_edge:
+      leading_indicator_score: 12
+      leading_indicator_trend: "加速 ↑"
+      leading_indicator_note: "6nm 端侧智能芯片与汽车电子收入占比持续抬升，平滑传统机顶盒波动"
+      catalyst_score: 11
+      catalyst_note: "2027-01 CES 端侧新品 + 2027-04 年报验证汽车/6nm 占比"
+      variant_view_score: 8
+      variant_view_note: "市场对其机顶盒旧业务折价偏重，低估了 6nm 工艺升级带来的第二曲线弹性"
+      flh_bets:
+        - { due_date: "2027-04-30", statement: "2026 年报 6nm 芯片与汽车电子合计营收占比同比显著提升", prob_pct: 70, outcome: null }
 
   - id: "asr"
     name: "翱捷科技"
@@ -1014,6 +1064,16 @@ stocks:
     risk_redline: "单季毛利率连 2 季跌破 48.0% 或 2027E 净利下修破 11.5 亿。"
     watchpoints:
       - "跟踪工业/汽车内循环占比提升与申矽凌现金流改善"
+    forward_edge:
+      leading_indicator_score: 11
+      leading_indicator_trend: "企稳 ↑"
+      leading_indicator_note: "工业/汽车模拟 IC 国产替代内循环占比抬升，库存去化进入尾声"
+      catalyst_score: 10
+      catalyst_note: "2027-04 年报验证毛利率企稳与申矽凌现金流改善"
+      variant_view_score: 7
+      variant_view_note: "全赛道标杆龙头，去周期底部阶段市场对模拟芯片盈利弹性仍显过度悲观"
+      flh_bets:
+        - { due_date: "2027-04-30", statement: "2026 年报模拟 IC 综合毛利率企稳且工业/汽车营收占比提升", prob_pct: 68, outcome: null }
 
   - id: "3peak"
     name: "思瑞浦"
@@ -1360,6 +1420,16 @@ stocks:
     watchpoints:
       - "紧盯 2027-01-24 12 亿美元 H 股 CB 到期兑付情况"
       - "等 2027-01-27 FOMC 后切换主攻仓"
+    forward_edge:
+      leading_indicator_score: 13
+      leading_indicator_trend: "加速 ↑↑"
+      leading_indicator_note: "刚果（金）世界级铜钴矿产能高负荷释放，成本曲线位于全球第一梯队"
+      catalyst_score: 13
+      catalyst_note: "2027-01-24 12 亿美元 H 股可转债到期兑付 + 2027-01-27 FOMC 议息"
+      variant_view_score: 8
+      variant_view_note: "CB 兑付与宏观利率压制创造右侧上车窗，2031E 含息 IRR 达 +13.8%"
+      flh_bets:
+        - { due_date: "2027-01-31", statement: "12 亿美元 H 股零息可转债平稳到期兑付且未造成大幅股权稀释", prob_pct: 75, outcome: null }
 
   - id: "westmining"
     name: "西部矿业"
@@ -2036,6 +2106,16 @@ stocks:
     risk_redline: "诺华等核心大客户专利悬崖后新订单衔接断档。"
     watchpoints:
       - "补齐 2025 年报及 2026 三季报 PDF 并拉取最新 MA20 确认右侧"
+    forward_edge:
+      leading_indicator_score: 10
+      leading_indicator_trend: "企稳 ↑"
+      leading_indicator_note: "CDMO 订单与商业化产能利用率企稳，自由现金流充沛提供高安全垫"
+      catalyst_score: 10
+      catalyst_note: "2027-04 年报验证 CDMO 收入拐点与海外客户商业化放量"
+      variant_view_score: 8
+      variant_view_note: "全库唯一已跌穿建仓价的低相关医药现金牛，悲观 DCF 仍高于现价（-9.9%底）"
+      flh_bets:
+        - { due_date: "2027-04-30", statement: "2026 年报全年经营现金流保持健康且 CDMO 商业化项目数量稳增", prob_pct: 70, outcome: null }
 
   - id: "zelgen"
     name: "泽璟制药"

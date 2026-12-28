@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "built_at": "2026-12-28 12:05:06",
+  "built_at": "2026-12-28 12:08:25",
   "pilot_note": "v2.1 全库横比版（覆盖 8 大板块 44 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）",
   "macro_anchors": {
     "as_of": "2026-12-18",
@@ -229,6 +229,23 @@
         "核验高纯合成石英砂及 AI 高频高速石英布大客户认证与放量节奏",
         "监控解禁后大股东减持节奏及是否放量收复 MA20（¥64.96）"
       ],
+      "forward_edge": {
+        "leading_indicator_score": 12,
+        "leading_indicator_trend": "加速 ↑",
+        "leading_indicator_note": "AI 高频高速石英布（Q 布）切入核心算力供应链认证，半导体石英材料稳增",
+        "catalyst_score": 11,
+        "catalyst_note": "2027H1 AI 石英布头部客户认证放量 + 解禁减持压力阶段出清",
+        "variant_view_score": 8,
+        "variant_view_note": "市场过度担忧定增解禁与高管减持，低估了半导体+AI 石英布三重壁垒弹性",
+        "flh_bets": [
+          {
+            "due_date": "2027-04-30",
+            "statement": "2026 年报半导体及 AI 石英布相关新材料收入持续放量且毛利率维持高位",
+            "prob_pct": 68,
+            "outcome": null
+          }
+        ]
+      },
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/01_半导体与电子/半导体设备与材料/final/300395_菲利华_深度研究与客观定价_2027.md",
       "report_mtime": "2026-12-28",
       "computed": {
@@ -296,20 +313,20 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 57.2,
+          "total_score": 72.2,
           "defense_score": 36.2,
-          "forward_score": 21.0,
+          "forward_score": 36.0,
           "odds_score": 9.5,
           "floor_score": 6.7,
           "audit_score": 20.0,
-          "leading_score": 6.0,
-          "catalyst_score": 6.0,
-          "variant_score": 4.0,
+          "leading_score": 12.0,
+          "catalyst_score": 11.0,
+          "variant_score": 8.0,
           "diversify_score": 5.0,
-          "has_forward_card": false,
+          "has_forward_card": true,
           "timing_gate": "破MA20 (-9.3%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 17,
+          "bubble_rank": 9,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -462,7 +479,7 @@
           "has_forward_card": false,
           "timing_gate": "破MA20 (-10.3%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 25,
+          "bubble_rank": 26,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -1218,7 +1235,7 @@
           "has_forward_card": true,
           "timing_gate": "破MA20 (-9.0%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 4,
+          "bubble_rank": 7,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -1290,6 +1307,23 @@
       "watchpoints": [
         "跟踪 STS8600 订单落地与战略股权池减值/变现"
       ],
+      "forward_edge": {
+        "leading_indicator_score": 12,
+        "leading_indicator_trend": "加速 ↑",
+        "leading_indicator_note": "模拟测试机基本盘稳健，STS8600 在 SoC/AI 测试领域持续客户验证与导入",
+        "catalyst_score": 11,
+        "catalyst_note": "2027H1 STS8600 批量订单落地 + 2026 年报股权投资池收益兑现",
+        "variant_view_score": 7,
+        "variant_view_note": "国内测试机盈利质量皇冠，若情绪杀跌至 ¥155 下方则白拿 SoC 平台期权",
+        "flh_bets": [
+          {
+            "due_date": "2027-04-30",
+            "statement": "2026 年报模拟测试机维持高毛利且 STS8600 实现新增客户批量交付",
+            "prob_pct": 70,
+            "outcome": null
+          }
+        ]
+      },
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/01_半导体与电子/半导体设备与材料/final/688200_华峰测控_深度研究与客观定价_20261228.md",
       "report_mtime": "2026-12-28",
       "computed": {
@@ -1357,20 +1391,20 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 44.9,
+          "total_score": 58.9,
           "defense_score": 23.9,
-          "forward_score": 21.0,
+          "forward_score": 35.0,
           "odds_score": 3.5,
           "floor_score": 0.4,
           "audit_score": 20.0,
-          "leading_score": 6.0,
-          "catalyst_score": 6.0,
-          "variant_score": 4.0,
+          "leading_score": 12.0,
+          "catalyst_score": 11.0,
+          "variant_score": 7.0,
           "diversify_score": 5.0,
-          "has_forward_card": false,
+          "has_forward_card": true,
           "timing_gate": "破MA20 (-12.4%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 27,
+          "bubble_rank": 18,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -1890,6 +1924,23 @@
         "2 月下旬业绩快报核验 Q4 毛利率 ≥49.0%、全年净利 ≥7.0 亿",
         "跟踪 ESP32-P4/S31 放量与 CES 后右侧信号"
       ],
+      "forward_edge": {
+        "leading_indicator_score": 13,
+        "leading_indicator_trend": "加速 ↑↑",
+        "leading_indicator_note": "ESP32-P4/S31 新品周期启动，全球开发者生态复利带动毛利率企稳 49%+",
+        "catalyst_score": 12,
+        "catalyst_note": "2027-01-06 CES 开幕 + 2027-02 下旬业绩快报验证 Q4 毛利 ≥49%",
+        "variant_view_score": 8,
+        "variant_view_note": "市场仍按普通物联网模组周期看，低估了软件生态锁定的类平台高毛利复利",
+        "flh_bets": [
+          {
+            "due_date": "2027-02-28",
+            "statement": "2026 年业绩快报全年净利润 ≥7.0 亿元且 Q4 毛利率维持 ≥49.0%",
+            "prob_pct": 72,
+            "outcome": null
+          }
+        ]
+      },
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/01_半导体与电子/端侧AIoT/final/688018_乐鑫科技_企业称重与战略深度报告_20261227.md",
       "report_mtime": "2026-12-28",
       "computed": {
@@ -1957,20 +2008,20 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 52.6,
+          "total_score": 69.6,
           "defense_score": 31.6,
-          "forward_score": 21.0,
+          "forward_score": 38.0,
           "odds_score": 7.0,
           "floor_score": 4.6,
           "audit_score": 20.0,
-          "leading_score": 6.0,
-          "catalyst_score": 6.0,
-          "variant_score": 4.0,
+          "leading_score": 13.0,
+          "catalyst_score": 12.0,
+          "variant_score": 8.0,
           "diversify_score": 5.0,
-          "has_forward_card": false,
+          "has_forward_card": true,
           "timing_gate": "贴近MA20 (-3.5%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 22,
+          "bubble_rank": 12,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -2042,6 +2093,23 @@
       "watchpoints": [
         "2027-01 下旬核验全年归母净利是否落入 16.5–17.5 亿区间"
       ],
+      "forward_edge": {
+        "leading_indicator_score": 13,
+        "leading_indicator_trend": "加速 ↑↑",
+        "leading_indicator_note": "端侧高算力 SoC 出货量与均价双升，业绩兑现度居端侧 AIoT 第一梯队",
+        "catalyst_score": 13,
+        "catalyst_note": "2027-01 下旬业绩预告验证全年归母净利 16.5–17.5 亿元",
+        "variant_view_score": 7,
+        "variant_view_note": "市场对其高估值波动敏感，但端侧本地推理刚需正在带来持续盈利上修",
+        "flh_bets": [
+          {
+            "due_date": "2027-01-31",
+            "statement": "2026 年业绩预告归母净利润落入 16.5–17.5 亿元区间（或更高）",
+            "prob_pct": 68,
+            "outcome": null
+          }
+        ]
+      },
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/01_半导体与电子/端侧AIoT/final/603893_瑞芯微_企业称重与战略深度报告_20261227.md",
       "report_mtime": "2026-12-28",
       "computed": {
@@ -2109,20 +2177,20 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 60.0,
+          "total_score": 77.0,
           "defense_score": 39.0,
-          "forward_score": 21.0,
+          "forward_score": 38.0,
           "odds_score": 12.8,
           "floor_score": 6.2,
           "audit_score": 20.0,
-          "leading_score": 6.0,
-          "catalyst_score": 6.0,
-          "variant_score": 4.0,
+          "leading_score": 13.0,
+          "catalyst_score": 13.0,
+          "variant_score": 7.0,
           "diversify_score": 5.0,
-          "has_forward_card": false,
+          "has_forward_card": true,
           "timing_gate": "破MA20 (-6.1%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 11,
+          "bubble_rank": 4,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -2373,6 +2441,23 @@
       "watchpoints": [
         "跟踪 6nm 端侧芯片与汽车电子营收占比提升"
       ],
+      "forward_edge": {
+        "leading_indicator_score": 12,
+        "leading_indicator_trend": "加速 ↑",
+        "leading_indicator_note": "6nm 端侧智能芯片与汽车电子收入占比持续抬升，平滑传统机顶盒波动",
+        "catalyst_score": 11,
+        "catalyst_note": "2027-01 CES 端侧新品 + 2027-04 年报验证汽车/6nm 占比",
+        "variant_view_score": 8,
+        "variant_view_note": "市场对其机顶盒旧业务折价偏重，低估了 6nm 工艺升级带来的第二曲线弹性",
+        "flh_bets": [
+          {
+            "due_date": "2027-04-30",
+            "statement": "2026 年报 6nm 芯片与汽车电子合计营收占比同比显著提升",
+            "prob_pct": 70,
+            "outcome": null
+          }
+        ]
+      },
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/01_半导体与电子/端侧AIoT/final/688099_晶晨股份_企业称重与战略深度报告_20261227.md",
       "report_mtime": "2026-12-28",
       "computed": {
@@ -2440,20 +2525,20 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 62.5,
+          "total_score": 77.5,
           "defense_score": 41.5,
-          "forward_score": 21.0,
+          "forward_score": 36.0,
           "odds_score": 13.9,
           "floor_score": 7.6,
           "audit_score": 20.0,
-          "leading_score": 6.0,
-          "catalyst_score": 6.0,
-          "variant_score": 4.0,
+          "leading_score": 12.0,
+          "catalyst_score": 11.0,
+          "variant_score": 8.0,
           "diversify_score": 5.0,
-          "has_forward_card": false,
+          "has_forward_card": true,
           "timing_gate": "贴近MA20 (-4.4%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 10,
+          "bubble_rank": 3,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -2605,7 +2690,7 @@
           "has_forward_card": false,
           "timing_gate": "破MA20 (-9.9%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 13,
+          "bubble_rank": 17,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -2757,7 +2842,7 @@
           "has_forward_card": false,
           "timing_gate": "破MA20 (-12.9%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 19,
+          "bubble_rank": 22,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -2909,7 +2994,7 @@
           "has_forward_card": false,
           "timing_gate": "破MA20 (-12.3%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 18,
+          "bubble_rank": 21,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3061,7 +3146,7 @@
           "has_forward_card": false,
           "timing_gate": "待补MA20",
           "pdf_gate_pass": true,
-          "bubble_rank": 23,
+          "bubble_rank": 25,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3133,6 +3218,23 @@
       "watchpoints": [
         "跟踪工业/汽车内循环占比提升与申矽凌现金流改善"
       ],
+      "forward_edge": {
+        "leading_indicator_score": 11,
+        "leading_indicator_trend": "企稳 ↑",
+        "leading_indicator_note": "工业/汽车模拟 IC 国产替代内循环占比抬升，库存去化进入尾声",
+        "catalyst_score": 10,
+        "catalyst_note": "2027-04 年报验证毛利率企稳与申矽凌现金流改善",
+        "variant_view_score": 7,
+        "variant_view_note": "全赛道标杆龙头，去周期底部阶段市场对模拟芯片盈利弹性仍显过度悲观",
+        "flh_bets": [
+          {
+            "due_date": "2027-04-30",
+            "statement": "2026 年报模拟 IC 综合毛利率企稳且工业/汽车营收占比提升",
+            "prob_pct": 68,
+            "outcome": null
+          }
+        ]
+      },
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/01_半导体与电子/模拟IC设计/final/300661_圣邦股份_企业称重与战略深度报告_20261225.md",
       "report_mtime": "2026-12-28",
       "computed": {
@@ -3200,20 +3302,20 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 57.4,
+          "total_score": 69.4,
           "defense_score": 36.4,
-          "forward_score": 21.0,
+          "forward_score": 33.0,
           "odds_score": 10.7,
           "floor_score": 5.7,
           "audit_score": 20.0,
-          "leading_score": 6.0,
-          "catalyst_score": 6.0,
-          "variant_score": 4.0,
+          "leading_score": 11.0,
+          "catalyst_score": 10.0,
+          "variant_score": 7.0,
           "diversify_score": 5.0,
-          "has_forward_card": false,
+          "has_forward_card": true,
           "timing_gate": "贴近MA20 (-2.8%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 16,
+          "bubble_rank": 13,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3681,7 +3783,7 @@
           "has_forward_card": true,
           "timing_gate": "贴近MA20 (-4.7%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 5,
+          "bubble_rank": 8,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3866,7 +3968,7 @@
           "has_forward_card": true,
           "timing_gate": "站上MA20 (+2.2%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 6,
+          "bubble_rank": 10,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -4143,6 +4245,23 @@
         "紧盯 2027-01-24 12 亿美元 H 股 CB 到期兑付情况",
         "等 2027-01-27 FOMC 后切换主攻仓"
       ],
+      "forward_edge": {
+        "leading_indicator_score": 13,
+        "leading_indicator_trend": "加速 ↑↑",
+        "leading_indicator_note": "刚果（金）世界级铜钴矿产能高负荷释放，成本曲线位于全球第一梯队",
+        "catalyst_score": 13,
+        "catalyst_note": "2027-01-24 12 亿美元 H 股可转债到期兑付 + 2027-01-27 FOMC 议息",
+        "variant_view_score": 8,
+        "variant_view_note": "CB 兑付与宏观利率压制创造右侧上车窗，2031E 含息 IRR 达 +13.8%",
+        "flh_bets": [
+          {
+            "due_date": "2027-01-31",
+            "statement": "12 亿美元 H 股零息可转债平稳到期兑付且未造成大幅股权稀释",
+            "prob_pct": 75,
+            "outcome": null
+          }
+        ]
+      },
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/03_有色与资源/铜/final/603993_洛阳钼业_深度研究报告_2027.md",
       "report_mtime": "2026-12-27",
       "computed": {
@@ -4210,20 +4329,20 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 58.9,
+          "total_score": 76.9,
           "defense_score": 40.4,
-          "forward_score": 18.5,
+          "forward_score": 36.5,
           "odds_score": 13.0,
           "floor_score": 7.4,
           "audit_score": 20.0,
-          "leading_score": 6.0,
-          "catalyst_score": 6.0,
-          "variant_score": 4.0,
+          "leading_score": 13.0,
+          "catalyst_score": 13.0,
+          "variant_score": 8.0,
           "diversify_score": 2.5,
-          "has_forward_card": false,
+          "has_forward_card": true,
           "timing_gate": "站上MA20 (+0.2%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 12,
+          "bubble_rank": 5,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4384,7 +4503,7 @@
           "has_forward_card": false,
           "timing_gate": "站上MA20 (+0.7%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 20,
+          "bubble_rank": 23,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4507,7 +4626,7 @@
           "has_forward_card": false,
           "timing_gate": "破MA20 (-9.5%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 21,
+          "bubble_rank": 24,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -5250,7 +5369,7 @@
           "has_forward_card": true,
           "timing_gate": "站上MA20 (+1.1%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 8,
+          "bubble_rank": 14,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -5420,7 +5539,7 @@
           "has_forward_card": true,
           "timing_gate": "贴近MA20 (-1.1%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 15,
+          "bubble_rank": 20,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -5576,7 +5695,7 @@
           "has_forward_card": false,
           "timing_gate": "贴近MA20 (-2.1%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 14,
+          "bubble_rank": 19,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -5725,7 +5844,7 @@
           "has_forward_card": false,
           "timing_gate": "贴近MA20 (-2.3%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 26,
+          "bubble_rank": 27,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -6103,6 +6222,23 @@
       "watchpoints": [
         "补齐 2025 年报及 2026 三季报 PDF 并拉取最新 MA20 确认右侧"
       ],
+      "forward_edge": {
+        "leading_indicator_score": 10,
+        "leading_indicator_trend": "企稳 ↑",
+        "leading_indicator_note": "CDMO 订单与商业化产能利用率企稳，自由现金流充沛提供高安全垫",
+        "catalyst_score": 10,
+        "catalyst_note": "2027-04 年报验证 CDMO 收入拐点与海外客户商业化放量",
+        "variant_view_score": 8,
+        "variant_view_note": "全库唯一已跌穿建仓价的低相关医药现金牛，悲观 DCF 仍高于现价（-9.9%底）",
+        "flh_bets": [
+          {
+            "due_date": "2027-04-30",
+            "statement": "2026 年报全年经营现金流保持健康且 CDMO 商业化项目数量稳增",
+            "prob_pct": 70,
+            "outcome": null
+          }
+        ]
+      },
       "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/02_医药生物/final/九洲药业_深度研究与客观定价_202612.md",
       "report_mtime": "2026-12-22",
       "computed": {
@@ -6161,20 +6297,20 @@
         },
         "price_date_lag_days": 6,
         "bubble": {
-          "total_score": 49.8,
+          "total_score": 61.8,
           "defense_score": 28.8,
-          "forward_score": 21.0,
+          "forward_score": 33.0,
           "odds_score": 18.1,
           "floor_score": 8.7,
           "audit_score": 2.0,
-          "leading_score": 6.0,
-          "catalyst_score": 6.0,
-          "variant_score": 4.0,
+          "leading_score": 10.0,
+          "catalyst_score": 10.0,
+          "variant_score": 8.0,
           "diversify_score": 5.0,
-          "has_forward_card": false,
+          "has_forward_card": true,
           "timing_gate": "待补MA20",
           "pdf_gate_pass": false,
-          "bubble_rank": 24,
+          "bubble_rank": 16,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -6490,7 +6626,7 @@
           "has_forward_card": true,
           "timing_gate": "贴近MA20 (-2.1%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 9,
+          "bubble_rank": 15,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -6665,7 +6801,7 @@
           "has_forward_card": true,
           "timing_gate": "站上MA20 (+6.7%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 3,
+          "bubble_rank": 6,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -6842,7 +6978,7 @@
           "has_forward_card": true,
           "timing_gate": "待补MA20",
           "pdf_gate_pass": false,
-          "bubble_rank": 7,
+          "bubble_rank": 11,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -7011,10 +7147,18 @@
   "bubble_leaderboard": {
     "mode": "defense_55_forward_45",
     "hurdle_pts": 6.0,
-    "forward_cards_filled": 10,
+    "forward_cards_filled": 18,
     "brier_score": null,
     "brier_settled_count": 0,
     "flh_upcoming": [
+      {
+        "name": "瑞芯微",
+        "code": "603893.SH",
+        "due_date": "2027-01-31",
+        "days_left": 34,
+        "statement": "2026 年业绩预告归母净利润落入 16.5–17.5 亿元区间（或更高）",
+        "prob_pct": 68
+      },
       {
         "name": "炬芯科技",
         "code": "688049.SH",
@@ -7030,6 +7174,22 @@
         "days_left": 34,
         "statement": "Terra 相关减持压力阶段性出清且股价未有效跌破 ¥42.80 铁底",
         "prob_pct": 70
+      },
+      {
+        "name": "洛阳钼业",
+        "code": "603993.SH",
+        "due_date": "2027-01-31",
+        "days_left": 34,
+        "statement": "12 亿美元 H 股零息可转债平稳到期兑付且未造成大幅股权稀释",
+        "prob_pct": 75
+      },
+      {
+        "name": "乐鑫科技",
+        "code": "688018.SH",
+        "due_date": "2027-02-28",
+        "days_left": 62,
+        "statement": "2026 年业绩快报全年净利润 ≥7.0 亿元且 Q4 毛利率维持 ≥49.0%",
+        "prob_pct": 72
       },
       {
         "name": "紫金矿业",
@@ -7064,6 +7224,14 @@
         "prob_pct": 68
       },
       {
+        "name": "菲利华",
+        "code": "300395.SZ",
+        "due_date": "2027-04-30",
+        "days_left": 123,
+        "statement": "2026 年报半导体及 AI 石英布相关新材料收入持续放量且毛利率维持高位",
+        "prob_pct": 68
+      },
+      {
         "name": "英杰电气",
         "code": "300820.SZ",
         "due_date": "2027-04-30",
@@ -7072,12 +7240,36 @@
         "prob_pct": 65
       },
       {
+        "name": "华峰测控",
+        "code": "688200.SH",
+        "due_date": "2027-04-30",
+        "days_left": 123,
+        "statement": "2026 年报模拟测试机维持高毛利且 STS8600 实现新增客户批量交付",
+        "prob_pct": 70
+      },
+      {
         "name": "炬芯科技",
         "code": "688049.SH",
         "due_date": "2027-04-30",
         "days_left": 123,
         "statement": "2026 年报营收与毛利率维持同比扩张且经营现金流保持健康",
         "prob_pct": 70
+      },
+      {
+        "name": "晶晨股份",
+        "code": "688099.SH",
+        "due_date": "2027-04-30",
+        "days_left": 123,
+        "statement": "2026 年报 6nm 芯片与汽车电子合计营收占比同比显著提升",
+        "prob_pct": 70
+      },
+      {
+        "name": "圣邦股份",
+        "code": "300661.SZ",
+        "due_date": "2027-04-30",
+        "days_left": 123,
+        "statement": "2026 年报模拟 IC 综合毛利率企稳且工业/汽车营收占比提升",
+        "prob_pct": 68
       },
       {
         "name": "云铝股份",
@@ -7094,6 +7286,14 @@
         "days_left": 123,
         "statement": "2026 年报自有铜矿销量与利润贡献同比显著提升",
         "prob_pct": 75
+      },
+      {
+        "name": "九洲药业",
+        "code": "603456.SH",
+        "due_date": "2027-04-30",
+        "days_left": 123,
+        "statement": "2026 年报全年经营现金流保持健康且 CDMO 商业化项目数量稳增",
+        "prob_pct": 70
       },
       {
         "name": "思维列控",
@@ -7179,6 +7379,78 @@
       },
       {
         "rank": 3,
+        "id": "amlogic",
+        "name": "晶晨股份",
+        "code": "688099.SH",
+        "sector": "端侧 AIoT",
+        "in_core_8": false,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 77.5,
+        "defense_score": 41.5,
+        "forward_score": 36.0,
+        "odds_score": 13.9,
+        "floor_score": 7.6,
+        "audit_score": 20.0,
+        "leading_score": 12.0,
+        "catalyst_score": 11.0,
+        "variant_score": 8.0,
+        "diversify_score": 5.0,
+        "has_forward_card": true,
+        "timing_gate": "贴近MA20 (-4.4%)",
+        "buy_gap_pct": 6.8,
+        "light": "AMBER"
+      },
+      {
+        "rank": 4,
+        "id": "rockchip",
+        "name": "瑞芯微",
+        "code": "603893.SH",
+        "sector": "端侧 AIoT",
+        "in_core_8": false,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 77.0,
+        "defense_score": 39.0,
+        "forward_score": 38.0,
+        "odds_score": 12.8,
+        "floor_score": 6.2,
+        "audit_score": 20.0,
+        "leading_score": 13.0,
+        "catalyst_score": 13.0,
+        "variant_score": 7.0,
+        "diversify_score": 5.0,
+        "has_forward_card": true,
+        "timing_gate": "破MA20 (-6.1%)",
+        "buy_gap_pct": 9.3,
+        "light": "AMBER"
+      },
+      {
+        "rank": 5,
+        "id": "cmoc",
+        "name": "洛阳钼业",
+        "code": "603993.SH",
+        "sector": "有色与资源（铜/铝/金/稀土）",
+        "in_core_8": false,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 76.9,
+        "defense_score": 40.4,
+        "forward_score": 36.5,
+        "odds_score": 13.0,
+        "floor_score": 7.4,
+        "audit_score": 20.0,
+        "leading_score": 13.0,
+        "catalyst_score": 13.0,
+        "variant_score": 8.0,
+        "diversify_score": 2.5,
+        "has_forward_card": true,
+        "timing_gate": "站上MA20 (+0.2%)",
+        "buy_gap_pct": 8.9,
+        "light": "AMBER"
+      },
+      {
+        "rank": 6,
         "id": "siwei",
         "name": "思维列控",
         "code": "603508.SH",
@@ -7202,7 +7474,7 @@
         "light": "GREEN"
       },
       {
-        "rank": 4,
+        "rank": 7,
         "id": "yingjie",
         "name": "英杰电气",
         "code": "300820.SZ",
@@ -7226,7 +7498,7 @@
         "light": "AMBER"
       },
       {
-        "rank": 5,
+        "rank": 8,
         "id": "yunlv",
         "name": "云铝股份",
         "code": "000807.SZ",
@@ -7250,129 +7522,57 @@
         "light": "AMBER"
       },
       {
-        "rank": 10,
-        "id": "amlogic",
-        "name": "晶晨股份",
-        "code": "688099.SH",
-        "sector": "端侧 AIoT",
+        "rank": 9,
+        "id": "feilihua",
+        "name": "菲利华",
+        "code": "300395.SZ",
+        "sector": "半导体设备与材料",
         "in_core_8": false,
         "pdf_count": 3,
-        "version": "v2.0",
-        "total_score": 62.5,
-        "defense_score": 41.5,
-        "forward_score": 21.0,
-        "odds_score": 13.9,
-        "floor_score": 7.6,
+        "version": "v2.1",
+        "total_score": 72.2,
+        "defense_score": 36.2,
+        "forward_score": 36.0,
+        "odds_score": 9.5,
+        "floor_score": 6.7,
         "audit_score": 20.0,
-        "leading_score": 6.0,
-        "catalyst_score": 6.0,
-        "variant_score": 4.0,
+        "leading_score": 12.0,
+        "catalyst_score": 11.0,
+        "variant_score": 8.0,
         "diversify_score": 5.0,
-        "has_forward_card": false,
-        "timing_gate": "贴近MA20 (-4.4%)",
-        "buy_gap_pct": 6.8,
-        "light": "AMBER"
-      },
-      {
-        "rank": 11,
-        "id": "rockchip",
-        "name": "瑞芯微",
-        "code": "603893.SH",
-        "sector": "端侧 AIoT",
-        "in_core_8": false,
-        "pdf_count": 3,
-        "version": "v2.0",
-        "total_score": 60.0,
-        "defense_score": 39.0,
-        "forward_score": 21.0,
-        "odds_score": 12.8,
-        "floor_score": 6.2,
-        "audit_score": 20.0,
-        "leading_score": 6.0,
-        "catalyst_score": 6.0,
-        "variant_score": 4.0,
-        "diversify_score": 5.0,
-        "has_forward_card": false,
-        "timing_gate": "破MA20 (-6.1%)",
-        "buy_gap_pct": 9.3,
+        "has_forward_card": true,
+        "timing_gate": "破MA20 (-9.3%)",
+        "buy_gap_pct": 18.2,
         "light": "AMBER"
       },
       {
         "rank": 12,
-        "id": "cmoc",
-        "name": "洛阳钼业",
-        "code": "603993.SH",
-        "sector": "有色与资源（铜/铝/金/稀土）",
-        "in_core_8": false,
-        "pdf_count": 3,
-        "version": "v2.0",
-        "total_score": 58.9,
-        "defense_score": 40.4,
-        "forward_score": 18.5,
-        "odds_score": 13.0,
-        "floor_score": 7.4,
-        "audit_score": 20.0,
-        "leading_score": 6.0,
-        "catalyst_score": 6.0,
-        "variant_score": 4.0,
-        "diversify_score": 2.5,
-        "has_forward_card": false,
-        "timing_gate": "站上MA20 (+0.2%)",
-        "buy_gap_pct": 8.9,
-        "light": "AMBER"
-      },
-      {
-        "rank": 13,
-        "id": "asr",
-        "name": "翱捷科技",
-        "code": "688220.SH",
+        "id": "espressif",
+        "name": "乐鑫科技",
+        "code": "688018.SH",
         "sector": "端侧 AIoT",
         "in_core_8": false,
         "pdf_count": 3,
         "version": "v2.0",
-        "total_score": 58.9,
-        "defense_score": 37.9,
-        "forward_score": 21.0,
-        "odds_score": 12.6,
-        "floor_score": 5.3,
+        "total_score": 69.6,
+        "defense_score": 31.6,
+        "forward_score": 38.0,
+        "odds_score": 7.0,
+        "floor_score": 4.6,
         "audit_score": 20.0,
-        "leading_score": 6.0,
-        "catalyst_score": 6.0,
-        "variant_score": 4.0,
+        "leading_score": 13.0,
+        "catalyst_score": 12.0,
+        "variant_score": 8.0,
         "diversify_score": 5.0,
-        "has_forward_card": false,
-        "timing_gate": "破MA20 (-9.9%)",
-        "buy_gap_pct": 9.7,
-        "light": "AMBER"
-      },
-      {
-        "rank": 16,
-        "id": "sgmicro",
-        "name": "圣邦股份",
-        "code": "300661.SZ",
-        "sector": "模拟 IC 设计",
-        "in_core_8": false,
-        "pdf_count": 3,
-        "version": "v2.0",
-        "total_score": 57.4,
-        "defense_score": 36.4,
-        "forward_score": 21.0,
-        "odds_score": 10.7,
-        "floor_score": 5.7,
-        "audit_score": 20.0,
-        "leading_score": 6.0,
-        "catalyst_score": 6.0,
-        "variant_score": 4.0,
-        "diversify_score": 5.0,
-        "has_forward_card": false,
-        "timing_gate": "贴近MA20 (-2.8%)",
-        "buy_gap_pct": 15.0,
+        "has_forward_card": true,
+        "timing_gate": "贴近MA20 (-3.5%)",
+        "buy_gap_pct": 25.0,
         "light": "SLATE"
       }
     ],
     "challengers_need_pdf": [
       {
-        "rank": 6,
+        "rank": 10,
         "id": "zijin",
         "name": "紫金矿业",
         "code": "601899.SH",
@@ -7396,7 +7596,7 @@
         "light": "GREEN"
       },
       {
-        "rank": 7,
+        "rank": 11,
         "id": "shidai",
         "name": "时代电气",
         "code": "03898.HK",
@@ -7420,7 +7620,7 @@
         "light": "AMBER"
       },
       {
-        "rank": 8,
+        "rank": 14,
         "id": "gfsec",
         "name": "广发证券",
         "code": "01776.HK",
@@ -7444,7 +7644,7 @@
         "light": "GREEN"
       },
       {
-        "rank": 9,
+        "rank": 15,
         "id": "weichai",
         "name": "潍柴动力",
         "code": "000338.SZ",
@@ -7468,7 +7668,31 @@
         "light": "AMBER"
       },
       {
-        "rank": 14,
+        "rank": 16,
+        "id": "jiuzhou",
+        "name": "九洲药业",
+        "code": "603456.SH",
+        "sector": "医药生物",
+        "in_core_8": false,
+        "pdf_count": 0,
+        "version": "v1.0",
+        "total_score": 61.8,
+        "defense_score": 28.8,
+        "forward_score": 33.0,
+        "odds_score": 18.1,
+        "floor_score": 8.7,
+        "audit_score": 2.0,
+        "leading_score": 10.0,
+        "catalyst_score": 10.0,
+        "variant_score": 8.0,
+        "diversify_score": 5.0,
+        "has_forward_card": true,
+        "timing_gate": "待补MA20",
+        "buy_gap_pct": -1.8,
+        "light": "AMBER"
+      },
+      {
+        "rank": 19,
         "id": "pingan",
         "name": "中国平安",
         "code": "601318.SH",
@@ -7490,30 +7714,6 @@
         "timing_gate": "贴近MA20 (-2.1%)",
         "buy_gap_pct": -2.1,
         "light": "AMBER"
-      },
-      {
-        "rank": 15,
-        "id": "picc_pc",
-        "name": "中国财险",
-        "code": "02328.HK",
-        "sector": "非银金融",
-        "in_core_8": true,
-        "pdf_count": 0,
-        "version": "v1.0",
-        "total_score": 58.1,
-        "defense_score": 26.1,
-        "forward_score": 32.0,
-        "odds_score": 16.5,
-        "floor_score": 7.6,
-        "audit_score": 2.0,
-        "leading_score": 11.0,
-        "catalyst_score": 11.0,
-        "variant_score": 7.0,
-        "diversify_score": 3.0,
-        "has_forward_card": true,
-        "timing_gate": "贴近MA20 (-1.1%)",
-        "buy_gap_pct": 1.2,
-        "light": "GREEN"
       }
     ],
     "swap_signals": []

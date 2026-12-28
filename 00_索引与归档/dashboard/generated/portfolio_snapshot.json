@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1",
-  "built_at": "2026-12-28 12:08:25",
-  "pilot_note": "v2.1 全库横比版（覆盖 8 大板块 44 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）",
+  "built_at": "2026-12-28 12:12:13",
+  "pilot_note": "v2.1 全库横比版（覆盖 9 大板块 45 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）",
   "macro_anchors": {
     "as_of": "2026-12-18",
     "lme_copper_usd_t": 11866.0,
@@ -155,6 +155,16 @@
       "cycle_stage": "干散货景气偏高 · 等周期回落",
       "cycle_tone": "caution",
       "summary": "海通发展现价含 47.8% 高景气溢价（2031E 含息 IRR 仅 +0.2%），严守 ¥5.72 下方重仓击球线。",
+      "total_count": 1,
+      "green_count": 0,
+      "amber_count": 0
+    },
+    {
+      "id": "defense",
+      "name": "国防军工与航空航天",
+      "cycle_stage": "军贸高景气 · 严防副业失血",
+      "cycle_tone": "caution",
+      "summary": "航天彩虹因连续扣非亏损+聚酯膜深度毛亏+OCF 失血触发 T4 熔断隔离（0% 仓位），待膜业务出清与 OCF 转正后再评。",
       "total_count": 1,
       "green_count": 0,
       "amber_count": 0
@@ -7142,6 +7152,150 @@
           "bubble_tier": "VERIFIED_POOL"
         }
       }
+    },
+    {
+      "id": "caihong",
+      "name": "航天彩虹",
+      "sector_id": "defense",
+      "sub_sector": "军贸无人机+功能性薄膜",
+      "paradigm": "growth",
+      "preferred_market": "A",
+      "listings": [
+        {
+          "market": "A",
+          "code": "002389.SZ",
+          "currency": "CNY",
+          "price": 17.34,
+          "ma20": 15.94,
+          "price_date": "2026-12-25",
+          "price_source": "Wind实测"
+        }
+      ],
+      "model_json": "07_国防军工与航空航天/models/caihong_valuation_results.json",
+      "canonical_report": "07_国防军工与航空航天/final/002389_航天彩虹_深度研究与客观定价_20261228.md",
+      "report_synced_date": "2026-12-28",
+      "assumptions_as_of": "2026-12-25",
+      "key_assumptions": "连续 3 期扣非亏损+聚酯膜毛亏 -13%~-14%+OCF 合计失血 -10.57 亿+短借飙升 3.34x；2031E 中性 IRR -6.08%（触发失血熔断隔离）",
+      "valuation_anchor": {
+        "floor_price": 4.47,
+        "floor_note": "T4 排雷不设左侧买点",
+        "buy_price_primary": null,
+        "buy_price_secondary": null,
+        "buy_label": "T4 失血熔断隔离（0% 仓位，严禁左侧接刀）",
+        "valuation_met": false,
+        "valuation_note": "触发铁律 #8（低毛利黑洞+连续扣非亏损+OCF 持续大额为负），现价 5.89x PS 显著贵于 AVAV/KTOS（3.3–3.8x）",
+        "t5_target_date": "2031-12-31",
+        "target_horizon": "2031E",
+        "scenarios": {
+          "bear": {
+            "target_price": 4.47,
+            "label": "膜出清慢/军贸承压（IRR -23.8%）"
+          },
+          "base": {
+            "target_price": 12.67,
+            "label": "膜出清+CH-7/9放量（IRR -6.1%）"
+          },
+          "bull": {
+            "target_price": 25.89,
+            "label": "百亿海外大单+剥离膜（IRR +8.4%）"
+          }
+        },
+        "power_law_irr_pct": null,
+        "odds_ratio": null,
+        "chip_floor": "2021 定增套牢锚 ¥21.56；去概念底盘 ¥6.77"
+      },
+      "gate": {
+        "macro_gate_open": false,
+        "macro_gate_note": "T4 硬熔断隔离（信念分 36/100 · RED · 0%）",
+        "event_warning": "待补 PDF 核查 37.3 亿应收账龄、23.5 亿存货跌价及 FY24–25 高研发资本化率（58%–75%）"
+      },
+      "portfolio_role": "T4 失血熔断隔离（0% 仓位）",
+      "portfolio_conflict": null,
+      "is_t4_blacklist": true,
+      "research_stage": "L2_初版深度定价",
+      "research_version": "v1.0",
+      "next_review_date": "2027-04（2026年报 OCF 与膜业务剥离进度）",
+      "thesis": "军贸无人机（国外毛利率 39%–42%）赛道优质，但聚酯薄膜黑洞、连续扣非亏损与现金流大额失血触发 RED 硬熔断隔离。",
+      "risk_redline": "OCF 持续为负、短债继续攀升、存货跌价计提或翼龙-X 挤压海外军贸份额。",
+      "watchpoints": [
+        "跟踪亏损聚酯薄膜业务是否彻底剥离出清",
+        "补齐官方 PDF 穿透高研发资本化与应收/存货质量"
+      ],
+      "canonical_report_abs": "/Users/xing/Projects/行业与个股研究/07_国防军工与航空航天/final/002389_航天彩虹_深度研究与客观定价_20261228.md",
+      "report_mtime": "2026-12-28",
+      "computed": {
+        "primary_code": "002389.SZ",
+        "primary_market": "A",
+        "currency": "CNY",
+        "currency_symbol": "¥",
+        "current_price": 17.34,
+        "ma20": 15.94,
+        "ma20_dev_pct": 8.78,
+        "price_date": "2026-12-25",
+        "price_source": "Wind实测",
+        "buy_gap_pct": null,
+        "downside_to_floor_pct": -74.2,
+        "base_target_price": 12.67,
+        "base_upside_pct": -26.9,
+        "reward_risk_ratio": null,
+        "scenarios": {
+          "bear": {
+            "target_price": 4.47,
+            "label": "膜出清慢/军贸承压（IRR -23.8%）",
+            "irr_pct": -23.68,
+            "upside_pct": -74.2
+          },
+          "base": {
+            "target_price": 12.67,
+            "label": "膜出清+CH-7/9放量（IRR -6.1%）",
+            "irr_pct": -6.06,
+            "upside_pct": -26.9
+          },
+          "bull": {
+            "target_price": 25.89,
+            "label": "百亿海外大单+剥离膜（IRR +8.4%）",
+            "irr_pct": 8.32,
+            "upside_pct": 49.3
+          }
+        },
+        "light": {
+          "code": "BLACK",
+          "label": "T4 排雷禁买",
+          "reason": "触发财务/现金流/低毛利排雷红线，零配置隔离"
+        },
+        "upside_brief": "T4 排雷黑名单",
+        "upside_sub": "财务/现金流红线",
+        "drift_warning": null,
+        "assumption_stale": false,
+        "filings": {
+          "periods": {
+            "fy2025": null,
+            "h1_2026": null,
+            "q3_2026": null
+          },
+          "present_count": 0,
+          "total_expected": 3,
+          "all_matched_count": 0
+        },
+        "price_date_lag_days": 3,
+        "bubble": {
+          "total_score": 0.0,
+          "defense_score": 0.0,
+          "forward_score": 0.0,
+          "odds_score": 0.0,
+          "floor_score": 0.0,
+          "audit_score": 0.0,
+          "leading_score": 0.0,
+          "catalyst_score": 0.0,
+          "variant_score": 0.0,
+          "diversify_score": 0.0,
+          "has_forward_card": false,
+          "timing_gate": "T4 禁买",
+          "pdf_gate_pass": false,
+          "bubble_rank": 999,
+          "bubble_tier": "T4_ISOLATED"
+        }
+      }
     }
   ],
   "bubble_leaderboard": {
@@ -7737,16 +7891,15 @@
     "03_有色与资源/铜/final/2027_黄金与铜联合配置切换剧本.md",
     "03_有色与资源/黄金/final/2027_黄金股历史情景回测与压力校验报告.md",
     "03_有色与资源/小金属与稀土/final/稀土行业与北方稀土深度专题_20261224.md",
-    "07_国防军工与航空航天/final/002389_航天彩虹_深度研究与客观定价_20261228.md",
     "04_非银金融/final/2027_非银金融_历史情景回测与压力测试报告.md",
     "04_非银金融/final/海外日欧低利率20年非银金融跨国样本外实证对照_v1.0.md",
     "04_非银金融/final/非银金融顶级买方实战手册与分析框架_v1.0.md"
   ],
   "stats": {
-    "total_issuers": 44,
+    "total_issuers": 45,
     "green_count": 4,
     "amber_count": 17,
-    "t4_count": 2,
+    "t4_count": 3,
     "alert_count": 1,
     "price_date_span": "2026-12-18 ~ 2026-12-28",
     "latest_price_date": "2026-12-28",

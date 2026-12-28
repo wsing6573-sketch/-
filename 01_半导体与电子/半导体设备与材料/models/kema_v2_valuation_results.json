@@ -1,0 +1,160 @@
+{
+  "version": "v2.0_PDF穿透校准",
+  "as_of": "2026-12-25",
+  "code": "301611.SZ",
+  "name": "珂玛科技",
+  "price": 64.18,
+  "shares_cur_yi": 4.36,
+  "cb_123267": {
+    "face_yi": 7.5,
+    "book_q3_yi": 7.1017,
+    "init_conv_price": 97.57,
+    "conv_price": 97.47,
+    "conv_start": "2026-10-22",
+    "maturity": "2032-04-15",
+    "dilution_shares_yi": 0.076947,
+    "dilution_pct": 1.76
+  },
+  "shares_endo_dil_yi": 4.4499,
+  "shares_base_dil_yi": 4.5366,
+  "mcap_cur_yi": 279.82,
+  "mcap_base_dil_yi": 291.16,
+  "balance_sheet_bridge_q3": {
+    "gross_cash_yi": 8.73,
+    "debt_ex_lease_nc_ex_cb_yi": 2.99,
+    "lease_nc_yi": 0.85,
+    "net_cash_ex_cb_ex_lease_yi": 5.74,
+    "net_cash_ex_cb_strict_yi": 4.89,
+    "net_cash_inc_cb_face_strict_yi": -2.61
+  },
+  "jingrun_dilution_sensitivity": {
+    "8亿估值_低": {
+      "consideration_66_69_yi": 5.34,
+      "new_shares_yi": 0.0693,
+      "cash_yi": 1.6,
+      "total_dil_yi": 4.5193
+    },
+    "10亿估值_中": {
+      "consideration_66_69_yi": 6.67,
+      "new_shares_yi": 0.0866,
+      "cash_yi": 2.0,
+      "total_dil_yi": 4.5366
+    },
+    "13亿估值_高": {
+      "consideration_66_69_yi": 8.67,
+      "new_shares_yi": 0.1126,
+      "cash_yi": 2.6,
+      "total_dil_yi": 4.5626
+    },
+    "压力上限_含配套募资": {
+      "total_dil_yi": 4.69
+    }
+  },
+  "deconcept_floor": {
+    "floor_yi": 77.69,
+    "floor_ps": 17.13,
+    "implied_option_yi": 213.47,
+    "implied_option_pct": 73.32
+  },
+  "sotp_2027e_with_jingrun": {
+    "bear_eq_yi": 52.39,
+    "bear_ps": 11.55,
+    "base_eq_yi": 104.09,
+    "base_ps": 22.94,
+    "base_upside_pct": -64.25,
+    "bull_eq_yi": 162.19,
+    "bull_ps": 35.75
+  },
+  "dcf_endo_10y": {
+    "bear": {
+      "ev_yi": 59.17,
+      "eq_yi": 64.06,
+      "per_share": 14.4,
+      "upside_pct": -77.57,
+      "rev_2031": 24.92,
+      "fcff_2031": 3.45
+    },
+    "base": {
+      "ev_yi": 111.51,
+      "eq_yi": 116.4,
+      "per_share": 26.16,
+      "upside_pct": -59.24,
+      "rev_2031": 34.87,
+      "fcff_2031": 6.37
+    },
+    "bull": {
+      "ev_yi": 165.3,
+      "eq_yi": 170.19,
+      "per_share": 38.25,
+      "upside_pct": -40.41,
+      "rev_2031": 41.81,
+      "fcff_2031": 9.35
+    },
+    "sensitivity_ps": {
+      "8.0%": {
+        "2.5%": 29.91,
+        "3.0%": 32.06,
+        "3.5%": 34.69
+      },
+      "8.5%": {
+        "2.5%": 27.12,
+        "3.0%": 28.84,
+        "3.5%": 30.9
+      },
+      "9.0%": {
+        "2.5%": 24.76,
+        "3.0%": 26.16,
+        "3.5%": 27.81
+      },
+      "9.5%": {
+        "2.5%": 22.75,
+        "3.0%": 23.9,
+        "3.5%": 25.24
+      },
+      "10.0%": {
+        "2.5%": 21.02,
+        "3.0%": 21.97,
+        "3.5%": 23.07
+      }
+    }
+  },
+  "t5_2031e": [
+    {
+      "name": "保守终局",
+      "desc": "价格战延续+ESC/铠欣消化慢，2031E 营收 28 亿/归母扣非 5.6 亿",
+      "rev_2031": 28.0,
+      "np_2031": 5.6,
+      "exit_pe": 22.0,
+      "term_mcap_yi": 123.2,
+      "term_ps": 27.16,
+      "irr_pct": -15.8,
+      "buy_12": 15.41,
+      "buy_15": 13.5
+    },
+    {
+      "name": "中性终局",
+      "desc": "加热器稳健+12寸ESC放量+晶润石英协同，2031E 营收 42 亿/归母扣非 9.6 亿",
+      "rev_2031": 42.0,
+      "np_2031": 9.6,
+      "exit_pe": 26.0,
+      "term_mcap_yi": 249.6,
+      "term_ps": 55.02,
+      "irr_pct": -3.03,
+      "buy_12": 31.22,
+      "buy_15": 27.35
+    },
+    {
+      "name": "乐观终局",
+      "desc": "中国版NGK/日本特殊陶业，2031E 营收 56 亿/归母扣非 14.0 亿",
+      "rev_2031": 56.0,
+      "np_2031": 14.0,
+      "exit_pe": 28.0,
+      "term_mcap_yi": 392.0,
+      "term_ps": 86.41,
+      "irr_pct": 6.13,
+      "buy_12": 49.03,
+      "buy_15": 42.96
+    }
+  ],
+  "lockup_warning": "2027-08-16 首发原股东限售解禁 289,417,312 股（占当前总股本 66.38%，流通盘扩容 2.97 倍）"
+}

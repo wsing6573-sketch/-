@@ -1,0 +1,144 @@
+{
+  "tool": "[实时]股票表现",
+  "TradingTime": "2026-12-28T08:28:00",
+  "当前交易状态": "开市前",
+  "品种类型": "股票",
+  "基础行情": {
+    "name": "航天彩虹",
+    "PRECLOSE": "17.34",
+    "amount": "",
+    "volumeratio": "0",
+    "turnover": "0",
+    "marketvalue": "170.78亿",
+    "pettm": "893.835",
+    "pb": "2.147",
+    "eps": "0.019399549223090562",
+    "chgpctytd": "-27.48",
+    "risestreakdays": "2",
+    "dividendyield": "0.35",
+    "AfterClosePrice": "0",
+    "AfterClosePctChg": "0",
+    "afterVolume": "0",
+    "afterTurnover": "0",
+    "windcode": "002389.SZ"
+  },
+  "点位时序": {},
+  "区间表现": {
+    "chgpct5d": "0.99",
+    "CHANGE10DAYS": "15.22",
+    "chgpct20d": "5.8",
+    "chgpct60d": "-4.09",
+    "chgpct120d": "-5.81",
+    "chgpct250d": "-29.39"
+  },
+  "资金流向": {
+    "dailyMainNetInflow": "",
+    "近5日主力资金流向": [
+      {
+        "date": "20261221",
+        "mainnetinflow": "1.39亿"
+      },
+      {
+        "date": "20261222",
+        "mainnetinflow": "-135.87万"
+      },
+      {
+        "date": "20261223",
+        "mainnetinflow": "-556.04万"
+      },
+      {
+        "date": "20261224",
+        "mainnetinflow": "52.29万"
+      },
+      {
+        "date": "20261225",
+        "mainnetinflow": "4112.98万"
+      }
+    ]
+  },
+  "技术指标": {
+    "ma5": "16.928",
+    "ma10": "16.125",
+    "ma20": "15.937",
+    "ma60": "16.918",
+    "ma120": "17.651",
+    "ma250": "20.124",
+    "KDJ": {
+      "K": "76.469",
+      "D": "65.5",
+      "J": "98.408"
+    },
+    "MACD": {
+      "DIF": "0.0803",
+      "MACD": "0.5479"
+    },
+    "RSI": {
+      "RSI6": "73.036",
+      "RSI12": "62.878"
+    },
+    "BOLL": {
+      "UP": "17.302",
+      "MID": "15.811",
+      "DOWN": "14.32"
+    }
+  },
+  "投资机会": [
+    {
+      "tag": "公司短评",
+      "keyword": "高端无人机总体单位",
+      "conclusion": "以特种飞行器和功能性薄膜为双主业，无人机及相关产品为第一大收入来源，毛利率约33.6%；收入增长但净利润同比下降，经营现金流净流出。"
+    },
+    {
+      "tag": "投资逻辑",
+      "keyword": "无人机军贸放量",
+      "conclusion": "军用无人机覆盖CH-3至CH-9系列及机载弹药，出口十余国；2026年上半年国外收入3.76亿元占比42.2%、毛利率39.1%，2025年国外毛利率41.71%；并以13282.497万元转让杭州南洋100%股权聚焦主业。"
+    },
+    {
+      "tag": "风险提示",
+      "keyword": "膜业务盈利承压",
+      "conclusion": "膜业务毛利率或压缩，利润兑现与现金流错配，扣非亏损下高估值缺乏盈利支撑。"
+    }
+  ],
+  "短线精灵提示": [],
+  "字段描述": {
+    "ma5": "5日均线",
+    "ma10": "10日均线",
+    "ma20": "20日均线",
+    "ma60": "60日均线",
+    "ma120": "120日均线",
+    "ma250": "250日均线",
+    "kdjk": "KDJ-K值",
+    "kdjd": "KDJ-D值",
+    "kdjj": "KDJ-J值",
+    "macd": "MACD值",
+    "macddiff": "MACD_DIFF值",
+    "rsi6": "RSI6指标",
+    "bollmid": "布林中轨",
+    "bollupper": "布林上轨",
+    "bolllower": "布林下轨",
+    "chgpct5d": "5日涨跌幅，单位：1%",
+    "chgpct20d": "20日涨跌幅，单位：1%",
+    "chgpct60d": "60日涨跌幅，单位：1%",
+    "chgpct120d": "120日涨跌幅，单位：1%",
+    "chgpct250d": "250日涨跌幅，单位：1%",
+    "dailyMainNetInflow": "当日主力净流入额",
+    "name": "名称",
+    "amount": "成交额",
+    "volumeratio": "量比",
+    "turnover": "换手率",
+    "marketvalue": "总市值",
+    "pettm": "市盈率TTM",
+    "pb": "市净率",
+    "eps": "每股收益",
+    "chgpctytd": "年初至今涨跌幅，单位：1%",
+    "risestreakdays": "连涨天数",
+    "dividendyield": "股息率",
+    "AfterClosePrice": "盘后价",
+    "AfterClosePctChg": "盘后涨跌幅，单位：1%",
+    "afterVolume": "盘后成交量",
+    "afterTurnover": "盘后成交额",
+    "windcode": "证券代码",
+    "date": "交易日期",
+    "mainnetinflow": "主力净流入"
+  }
+}

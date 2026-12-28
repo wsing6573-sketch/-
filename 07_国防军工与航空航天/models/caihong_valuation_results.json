@@ -1,0 +1,137 @@
+{
+  "version": "v1.0_Wind实测（待官方PDF附注穿透）",
+  "as_of": "2026-12-25",
+  "code": "002389.SZ",
+  "name": "航天彩虹",
+  "price": 17.34,
+  "shares_yi": 9.8492,
+  "mcap_yi": 170.78,
+  "signal": "RED",
+  "conviction_0_100": 36,
+  "target_position_pct": 0.0,
+  "balance_sheet_bridge_q3": {
+    "cash_yi": 11.012,
+    "trading_fin_stock_yi": 1.5078,
+    "st_debt_yi": 8.0543,
+    "cur_portion_yi": 0.2043,
+    "lease_nc_yi": 0.2052,
+    "minority_eq_yi": 1.6909,
+    "goodwill_yi": 3.575,
+    "net_cash_strict_yi": 2.55,
+    "net_cash_ex_minority_yi": 0.86,
+    "fin_disc_70pct_yi": 1.06,
+    "net_cash_bridge_yi": 1.91,
+    "ar_plus_notes_yi": 37.29,
+    "inventory_yi": 23.5347,
+    "contract_liab_yi": 1.5632,
+    "inv_covered_by_contract_pct": 6.64
+  },
+  "overseas_comps": {
+    "AVAV.O": {
+      "mcap_usd_yi": 68.8,
+      "mcap_cny_yi": 461.4,
+      "ps_ttm": 3.31,
+      "pb_lf": 1.56,
+      "fy28e_pe": 69.3
+    },
+    "KTOS.O": {
+      "mcap_usd_yi": 63.27,
+      "mcap_cny_yi": 424.3,
+      "ps_ttm": 3.84,
+      "pb_lf": 1.83,
+      "fy28e_pe": 44.8
+    }
+  },
+  "rd_capitalization_stress": {
+    "FY2024": {
+      "rd_total_yi": 5.1571,
+      "rd_expensed_yi": 1.3122,
+      "implied_cap_yi": 3.84,
+      "implied_cap_rate_pct": 74.6,
+      "non_gaap_np_yi": -0.0724,
+      "adj_np_15tax_yi": -3.34
+    },
+    "FY2025": {
+      "rd_total_yi": 3.6868,
+      "rd_expensed_yi": 1.5341,
+      "implied_cap_yi": 2.15,
+      "implied_cap_rate_pct": 58.4,
+      "non_gaap_np_yi": -0.6478,
+      "adj_np_15tax_yi": -2.48
+    },
+    "H1FY2026": {
+      "rd_total_yi": 0.9435,
+      "rd_expensed_yi": 0.6359,
+      "implied_cap_yi": 0.31,
+      "implied_cap_rate_pct": 32.6,
+      "non_gaap_np_yi": -0.9982,
+      "adj_np_15tax_yi": -1.26
+    },
+    "9MFY2026": {
+      "rd_total_yi": 1.0507,
+      "rd_expensed_yi": 1.0507,
+      "implied_cap_yi": 0.0,
+      "implied_cap_rate_pct": 0.0,
+      "non_gaap_np_yi": -0.816,
+      "adj_np_15tax_yi": -0.816,
+      "note": "开发支出由 1H26 3.11 亿骤降至 Q3 1.70 亿，需 PDF 核验是否结转无形资产摊销"
+    }
+  },
+  "deconcept_floor": {
+    "floor_ps_yi": 66.71,
+    "floor_ps_per_share": 6.77,
+    "implied_option_yi": 104.07,
+    "implied_option_pct": 60.94,
+    "floor_pe_yi": 46.31,
+    "floor_pe_per_share": 4.7
+  },
+  "sotp_2027e": {
+    "bear_eq_yi": 73.54,
+    "bear_ps": 7.47,
+    "bear_upside_pct": -56.94,
+    "base_eq_yi": 118.71,
+    "base_ps": 12.05,
+    "base_upside_pct": -30.49,
+    "bull_eq_yi": 175.31,
+    "bull_ps": 17.8,
+    "bull_upside_pct": 2.65
+  },
+  "t5_2031e": [
+    {
+      "name": "保守终局",
+      "desc": "膜业务出清慢、军贸受翼龙/土耳其挤压，2031E 营收 42 亿/扣非 2.0 亿",
+      "rev_2031": 42.0,
+      "np_2031": 2.0,
+      "exit_pe": 22.0,
+      "term_mcap_yi": 44.0,
+      "term_ps": 4.47,
+      "irr_pct": -23.76,
+      "buy_12_benchmark": 2.53,
+      "buy_15_benchmark": 2.22
+    },
+    {
+      "name": "中性终局",
+      "desc": "膜业务出清+CH-7/CH-9放量净利率修复至8.6%，2031E 营收 56 亿/扣非 4.8 亿",
+      "rev_2031": 56.0,
+      "np_2031": 4.8,
+      "exit_pe": 26.0,
+      "term_mcap_yi": 124.8,
+      "term_ps": 12.67,
+      "irr_pct": -6.08,
+      "buy_12_benchmark": 7.19,
+      "buy_15_benchmark": 6.3
+    },
+    {
+      "name": "乐观终局",
+      "desc": "斩获百亿级海外重型/隐身大单且全面剥离膜业务，2031E 营收 78 亿/扣非 8.5 亿",
+      "rev_2031": 78.0,
+      "np_2031": 8.5,
+      "exit_pe": 30.0,
+      "term_mcap_yi": 255.0,
+      "term_ps": 25.89,
+      "irr_pct": 8.35,
+      "buy_12_benchmark": 14.69,
+      "buy_15_benchmark": 12.87
+    }
+  ]
+}

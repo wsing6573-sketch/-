@@ -1,0 +1,185 @@
+{
+  "version": "v2.0_PDF穿透校准",
+  "as_of": "2026-12-25",
+  "code": "688200.SH",
+  "name": "华峰测控",
+  "price": 220.74,
+  "shares_cur_yi": 2.011174,
+  "cb_118071": {
+    "face_yi": 7.49475,
+    "book_q3_yi": 6.8965,
+    "conv_price": 335.33,
+    "init_conv_price": 336.12,
+    "conv_start": "2026-12-29",
+    "maturity": "2032-06-22",
+    "dilution_shares_yi": 0.02235,
+    "dilution_pct": 1.11
+  },
+  "shares_diluted_yi": 2.033525,
+  "mcap_cur_yi": 443.95,
+  "mcap_diluted_yi": 448.88,
+  "balance_sheet_bridge_q3": {
+    "cash_and_deposits_yi": 26.49,
+    "h1_long_term_cd_ref_yi": 1.74,
+    "lease_cur_yi": 0.08,
+    "lease_nc_yi": 0.19,
+    "net_cash_ex_cb_yi": 26.23,
+    "net_cash_inc_cb_face_yi": 18.73,
+    "net_cash_inc_cb_book_yi": 19.33
+  },
+  "strategic_equity_pool_q3": {
+    "trading_fin_assets_stock_yi": 1.27,
+    "other_eq_instruments_yi": 37.02,
+    "other_noncur_fin_pe_yi": 2.8,
+    "lti_eq_yi": 0.99,
+    "book_total_yi": 42.07,
+    "dtl_deducted_yi": 5.82,
+    "after_tax_total_yi": 36.26,
+    "after_tax_ps": 17.83,
+    "discounted_40pct_yi": 14.5,
+    "discounted_60pct_yi": 21.75,
+    "discounted_60pct_ps": 10.7,
+    "discounted_75pct_yi": 27.19
+  },
+  "deconcept_floor": {
+    "floor_core_yi": 221.23,
+    "floor_core_ps": 108.79,
+    "floor_total_with_60pct_inv_yi": 242.98,
+    "floor_total_ps": 119.49,
+    "implied_soc_option_after_inv_yi": 205.9,
+    "implied_soc_option_pct_of_mcap": 45.87
+  },
+  "sotp_2027e": {
+    "bear": {
+      "core_yi": 227.23,
+      "core_ps": 111.74,
+      "total_yi": 241.73,
+      "total_ps": 118.87
+    },
+    "base": {
+      "core_yi": 344.23,
+      "core_ps": 169.28,
+      "total_yi": 365.98,
+      "total_ps": 179.98,
+      "total_upside_pct": -18.47
+    },
+    "bull": {
+      "core_yi": 444.23,
+      "core_ps": 218.45,
+      "total_yi": 471.42,
+      "total_ps": 231.83
+    }
+  },
+  "dcf_10y": {
+    "bear": {
+      "ev_yi": 209.2,
+      "eq_core_yi": 235.43,
+      "core_ps": 115.77,
+      "eq_total_yi": 249.93,
+      "total_ps": 122.91,
+      "total_upside_pct": -44.32,
+      "rev_2031": 40.71,
+      "fcff_2031": 12.26
+    },
+    "base": {
+      "ev_yi": 336.09,
+      "eq_core_yi": 362.32,
+      "core_ps": 178.17,
+      "eq_total_yi": 384.08,
+      "total_ps": 188.87,
+      "total_upside_pct": -14.44,
+      "rev_2031": 56.15,
+      "fcff_2031": 18.97
+    },
+    "bull": {
+      "ev_yi": 448.07,
+      "eq_core_yi": 474.3,
+      "core_ps": 233.24,
+      "eq_total_yi": 501.49,
+      "total_ps": 246.61,
+      "total_upside_pct": 11.72,
+      "rev_2031": 67.83,
+      "fcff_2031": 24.57
+    },
+    "sensitivity_total_ps": {
+      "7.5%": {
+        "2.5%": 213.9,
+        "3.0%": 229.16,
+        "3.5%": 248.23
+      },
+      "8.0%": {
+        "2.5%": 195.01,
+        "3.0%": 206.98,
+        "3.5%": 221.62
+      },
+      "8.5%": {
+        "2.5%": 179.3,
+        "3.0%": 188.87,
+        "3.5%": 200.36
+      },
+      "9.0%": {
+        "2.5%": 166.04,
+        "3.0%": 173.82,
+        "3.5%": 183.0
+      },
+      "9.5%": {
+        "2.5%": 154.71,
+        "3.0%": 161.1,
+        "3.5%": 168.56
+      }
+    }
+  },
+  "t5_2031e": [
+    {
+      "name": "保守终局",
+      "desc": "STS8600导入慢于预期，仅稳守模拟与功率基本盘",
+      "rev_2031": 36.0,
+      "np_2031": 13.0,
+      "exit_pe": 24.0,
+      "core_term_mcap_yi": 312.0,
+      "core_term_ps": 153.43,
+      "core_irr_pct": -7.02,
+      "core_buy_12": 87.06,
+      "core_buy_15": 76.28,
+      "with_inv_term_mcap_yi": 333.75,
+      "with_inv_term_ps": 164.13,
+      "with_inv_irr_pct": -5.75,
+      "with_inv_buy_12": 93.13,
+      "with_inv_buy_15": 81.6
+    },
+    {
+      "name": "中性终局",
+      "desc": "模拟稳健+STS8600在SoC/AI放量",
+      "rev_2031": 54.0,
+      "np_2031": 20.5,
+      "exit_pe": 26.0,
+      "core_term_mcap_yi": 533.0,
+      "core_term_ps": 262.11,
+      "core_irr_pct": 3.49,
+      "core_buy_12": 148.73,
+      "core_buy_15": 130.31,
+      "with_inv_term_mcap_yi": 554.75,
+      "with_inv_term_ps": 272.8,
+      "with_inv_irr_pct": 4.33,
+      "with_inv_buy_12": 154.8,
+      "with_inv_buy_15": 135.63
+    },
+    {
+      "name": "乐观终局",
+      "desc": "成为中国版泰瑞达/爱德万",
+      "rev_2031": 72.0,
+      "np_2031": 28.0,
+      "exit_pe": 30.0,
+      "core_term_mcap_yi": 840.0,
+      "core_term_ps": 413.08,
+      "core_irr_pct": 13.35,
+      "core_buy_12": 234.39,
+      "core_buy_15": 205.37,
+      "with_inv_term_mcap_yi": 861.75,
+      "with_inv_term_ps": 423.77,
+      "with_inv_irr_pct": 13.93,
+      "with_inv_buy_12": 240.46,
+      "with_inv_buy_15": 210.69
+    }
+  ]
+}

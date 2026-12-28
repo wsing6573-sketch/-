@@ -1,0 +1,27 @@
+id: "chifeng"
+code: "600988.SH"
+name: "赤峰黄金"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "03_有色与资源/黄金/verification/600988_{2025AR,2026H1,2026Q3}.txt (PDF 3/3 附注穿透)"
+leading_indicator:
+  positives:
+    - { pts: 3.5, evidence: "9M26 营收 100.87 亿（+16.69%）、归母净利 22.85 亿（+11.05%）、扣非 22.87 亿（+12.87%）、经营现金流 31.17 亿（+2.66%）", source: "2026Q3 PDF" }
+    - { pts: 3.0, evidence: "9M26 货币资金 45.36 亿 + 交易性金融资产 16.34 亿 = 61.71 亿广义现金，远超短借 4.77 亿 + 一年内到期 1.48 亿，资产负债表极厚", source: "2026Q3 PDF" }
+    - { pts: 2.0, evidence: "9M26 自产金均价达 974.44 元/克（+33.56%），支撑现金流维持正增长", source: "2026Q3 PDF" }
+  penalties:
+    - { pts: -3.2, evidence: "Q3 单季业绩大幅失速：归母净利 5.53 亿（-41.84%）、扣非 -40.01%；9M26 自产金 8.91 吨（-16.78%），距 2025AR 年产目标 14.7 吨缺口巨大", source: "2025AR/2026Q3 PDF" }
+    - { pts: -2.8, evidence: "成本失控飙升：26H1 全公司全维持成本（AISC）升至 481.45 元/克（+35.46%），加纳瓦萨 AISC 达 2,788.69 美元/盎司（+52.61%）", source: "2026H1/Q3 PDF" }
+catalyst:
+  positives:
+    - { pts: 3.0, evidence: "2026-10-22 紫金矿业已顺利完成控制权收购，治理升级与矿山技术/降本协同预期落地", source: "紫金 2026Q3 PDF" }
+    - { pts: 1.0, evidence: "老挝塞班金铜矿 Q3 购置 35 台自卸矿卡等资本开支完成后，后续产线效率有望修复", source: "2026Q3 PDF" }
+  penalties:
+    - { pts: -1.8, evidence: "2026 年 4 月起加纳资源税由 5% 调整为 5%-12% 阶梯税率，高金价下税负永久性上移", source: "2026Q3 PDF" }
+    - { pts: -1.0, evidence: "2026 年黄金产销目标（14.7 吨）兑现率显著落后，年报披露时面临指引下修风险", source: "2025AR/2026Q3 PDF" }
+variant_view:
+  positives:
+    - { pts: 2.5, evidence: "紫金入主赋予世界级工程降本与探矿赋能，长期有望扭转高 AISC 痛点", source: "紫金 2026Q3 PDF" }
+  penalties:
+    - { pts: -1.5, evidence: "市场担忧海外资源国（加纳/老挝）税费与地缘扰动长期压制估值倍数", source: "2026Q3 PDF" }
+    - { pts: -1.0, evidence: "金价高位基数叠加自身产量下滑，Q4 至 2027H1 面临量价双考", source: "2026Q3 PDF" }

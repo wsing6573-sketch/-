@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "built_at": "2026-12-28 20:48:24",
+  "built_at": "2026-12-28 21:10:47",
   "pilot_note": "v2.1 全库横比版（覆盖 9 大板块 45 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）（2026-12-28 起按指令：当前仅纳入 A 股口径，纯港股中国财险 02328.HK 已归档至 archived_hk_only.yaml）",
   "macro_anchors": {
     "as_of": "2026-12-18",
@@ -1751,7 +1751,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-12.9%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 30,
+          "bubble_rank": 31,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3541,7 +3541,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-14.2%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 28,
+          "bubble_rank": 29,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -4705,7 +4705,10 @@
         "assumption_stale": false,
         "filings": {
           "periods": {
-            "fy2025": null,
+            "fy2025": {
+              "file": "2026-03-21-600988.SH-赤峰黄金-600988赤峰黄金2025年年度报告.pdf",
+              "rel_path": "03_有色与资源/黄金/drafts/2026-03-21-600988.SH-赤峰黄金-600988赤峰黄金2025年年度报告.pdf"
+            },
             "h1_2026": {
               "file": "2026-08-31-600988.SH-赤峰黄金-600988赤峰黄金2026年半年度报告.pdf",
               "rel_path": "03_有色与资源/黄金/drafts/2026-08-31-600988.SH-赤峰黄金-600988赤峰黄金2026年半年度报告.pdf"
@@ -4715,30 +4718,30 @@
               "rel_path": "03_有色与资源/黄金/drafts/2026-10-24-600988.SH-赤峰黄金-600988赤峰黄金2026年第三季度报告.pdf"
             }
           },
-          "present_count": 2,
+          "present_count": 3,
           "total_expected": 3,
-          "all_matched_count": 2
+          "all_matched_count": 3
         },
         "price_date_lag_days": 5,
         "bubble": {
-          "total_score": 54.8,
-          "defense_score": 38.3,
-          "forward_score": 16.5,
+          "total_score": 50.5,
+          "defense_score": 44.3,
+          "forward_score": 6.2,
           "odds_score": 21.3,
           "floor_score": 3.0,
-          "audit_score": 14.0,
-          "leading_score": 6.0,
-          "catalyst_score": 3.0,
-          "variant_score": 5.0,
+          "audit_score": 20.0,
+          "leading_score": 2.5,
+          "catalyst_score": 1.2,
+          "variant_score": 0.0,
           "diversify_score": 2.5,
           "has_forward_card": false,
-          "forward_audit_status": "MISSING",
+          "forward_audit_status": "VERIFIED",
           "price_stale": true,
           "pool_name": "硬资产周期池",
           "timing_gate": "⏳滞后5天·禁换仓 | 破MA20 (-9.5%)",
-          "pdf_gate_pass": false,
-          "bubble_rank": 15,
-          "bubble_tier": "CHALLENGER_NEED_PDF"
+          "pdf_gate_pass": true,
+          "bubble_rank": 18,
+          "bubble_tier": "VERIFIED_POOL"
         }
       }
     },
@@ -6275,34 +6278,43 @@
         "assumption_stale": false,
         "filings": {
           "periods": {
-            "fy2025": null,
-            "h1_2026": null,
-            "q3_2026": null
+            "fy2025": {
+              "file": "2026-04-24-603456.SH-九洲药业-603456浙江九洲药业股份有限公司2025年年度报告.pdf",
+              "rel_path": "02_医药生物/drafts/2026-04-24-603456.SH-九洲药业-603456浙江九洲药业股份有限公司2025年年度报告.pdf"
+            },
+            "h1_2026": {
+              "file": "2026-08-04-603456.SH-九洲药业-603456浙江九洲药业股份有限公司2026年半年度报告.pdf",
+              "rel_path": "02_医药生物/drafts/2026-08-04-603456.SH-九洲药业-603456浙江九洲药业股份有限公司2026年半年度报告.pdf"
+            },
+            "q3_2026": {
+              "file": "2026-10-22-603456.SH-九洲药业-603456浙江九洲药业股份有限公司2026年第三季度报告.pdf",
+              "rel_path": "02_医药生物/drafts/2026-10-22-603456.SH-九洲药业-603456浙江九洲药业股份有限公司2026年第三季度报告.pdf"
+            }
           },
-          "present_count": 0,
+          "present_count": 3,
           "total_expected": 3,
-          "all_matched_count": 0
+          "all_matched_count": 3
         },
         "price_date_lag_days": 6,
         "bubble": {
-          "total_score": 51.1,
-          "defense_score": 32.1,
-          "forward_score": 19.0,
+          "total_score": 58.3,
+          "defense_score": 48.1,
+          "forward_score": 10.2,
           "odds_score": 23.1,
           "floor_score": 7.0,
-          "audit_score": 2.0,
-          "leading_score": 6.0,
-          "catalyst_score": 3.0,
-          "variant_score": 5.0,
+          "audit_score": 18.0,
+          "leading_score": 4.5,
+          "catalyst_score": 0.0,
+          "variant_score": 0.7,
           "diversify_score": 5.0,
           "has_forward_card": true,
-          "forward_audit_status": "DRAFT_ISOLATED",
+          "forward_audit_status": "VERIFIED",
           "price_stale": true,
           "pool_name": "低波高息现金牛池",
           "timing_gate": "⏳滞后6天·禁换仓 | 待补MA20",
-          "pdf_gate_pass": false,
-          "bubble_rank": 18,
-          "bubble_tier": "CHALLENGER_NEED_PDF"
+          "pdf_gate_pass": true,
+          "bubble_rank": 15,
+          "bubble_tier": "VERIFIED_POOL"
         }
       }
     },
@@ -6446,7 +6458,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "⏳滞后6天·禁换仓 | 待补MA20",
           "pdf_gate_pass": false,
-          "bubble_rank": 29,
+          "bubble_rank": 30,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -6967,34 +6979,43 @@
         "assumption_stale": false,
         "filings": {
           "periods": {
-            "fy2025": null,
-            "h1_2026": null,
-            "q3_2026": null
+            "fy2025": {
+              "file": "2026-03-28-688187.SH-时代电气-688187株洲中车时代股份有限公司2025年年度报告.pdf",
+              "rel_path": "05_高端装备与机械/drafts/2026-03-28-688187.SH-时代电气-688187株洲中车时代股份有限公司2025年年度报告.pdf"
+            },
+            "h1_2026": {
+              "file": "2026-08-20-688187.SH-时代电气-688187株洲中车时代电气股份有限公司2026年半年度报告.pdf",
+              "rel_path": "05_高端装备与机械/drafts/2026-08-20-688187.SH-时代电气-688187株洲中车时代电气股份有限公司2026年半年度报告.pdf"
+            },
+            "q3_2026": {
+              "file": "2026-10-31-688187.SH-时代电气-688187株洲中车时代电气股份有限公司2026年第三季度报告.pdf",
+              "rel_path": "05_高端装备与机械/drafts/2026-10-31-688187.SH-时代电气-688187株洲中车时代电气股份有限公司2026年第三季度报告.pdf"
+            }
           },
-          "present_count": 0,
+          "present_count": 3,
           "total_expected": 3,
-          "all_matched_count": 0
+          "all_matched_count": 3
         },
         "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 30.8,
-          "defense_score": 11.8,
-          "forward_score": 19.0,
+          "total_score": 38.1,
+          "defense_score": 27.8,
+          "forward_score": 10.3,
           "odds_score": 9.0,
           "floor_score": 0.8,
-          "audit_score": 2.0,
-          "leading_score": 6.0,
-          "catalyst_score": 3.0,
-          "variant_score": 5.0,
+          "audit_score": 18.0,
+          "leading_score": 5.3,
+          "catalyst_score": 0.0,
+          "variant_score": 0.0,
           "diversify_score": 5.0,
           "has_forward_card": true,
-          "forward_audit_status": "DRAFT_ISOLATED",
+          "forward_audit_status": "VERIFIED",
           "price_stale": false,
           "pool_name": "低波高息现金牛池",
           "timing_gate": "站上MA20 (+9.6%)",
-          "pdf_gate_pass": false,
-          "bubble_rank": 31,
-          "bubble_tier": "CHALLENGER_NEED_PDF"
+          "pdf_gate_pass": true,
+          "bubble_rank": 28,
+          "bubble_tier": "VERIFIED_POOL"
         }
       }
     },
@@ -7312,7 +7333,7 @@
   "bubble_leaderboard": {
     "mode": "odds_heavy_60_40_v2",
     "hurdle_pts": 6.0,
-    "verified_forward_cards": 26,
+    "verified_forward_cards": 29,
     "forward_cards_filled": 17,
     "brier_score": null,
     "brier_settled_count": 0,
@@ -8093,60 +8114,6 @@
     ],
     "challengers_need_pdf": [
       {
-        "rank": 15,
-        "id": "chifeng",
-        "name": "赤峰黄金",
-        "code": "600988.SH",
-        "sector": "有色与资源（铜/铝/金/稀土）",
-        "pool_name": "硬资产周期池",
-        "in_core_8": false,
-        "pdf_count": 2,
-        "version": "v3.0",
-        "total_score": 54.8,
-        "defense_score": 38.3,
-        "forward_score": 16.5,
-        "odds_score": 21.3,
-        "floor_score": 3.0,
-        "audit_score": 14.0,
-        "leading_score": 6.0,
-        "catalyst_score": 3.0,
-        "variant_score": 5.0,
-        "diversify_score": 2.5,
-        "has_forward_card": false,
-        "forward_audit_status": "MISSING",
-        "price_stale": true,
-        "timing_gate": "⏳滞后5天·禁换仓 | 破MA20 (-9.5%)",
-        "buy_gap_pct": 1.1,
-        "light": "AMBER"
-      },
-      {
-        "rank": 18,
-        "id": "jiuzhou",
-        "name": "九洲药业",
-        "code": "603456.SH",
-        "sector": "医药生物",
-        "pool_name": "低波高息现金牛池",
-        "in_core_8": false,
-        "pdf_count": 0,
-        "version": "v1.0",
-        "total_score": 51.1,
-        "defense_score": 32.1,
-        "forward_score": 19.0,
-        "odds_score": 23.1,
-        "floor_score": 7.0,
-        "audit_score": 2.0,
-        "leading_score": 6.0,
-        "catalyst_score": 3.0,
-        "variant_score": 5.0,
-        "diversify_score": 5.0,
-        "has_forward_card": true,
-        "forward_audit_status": "DRAFT_ISOLATED",
-        "price_stale": true,
-        "timing_gate": "⏳滞后6天·禁换仓 | 待补MA20",
-        "buy_gap_pct": -1.8,
-        "light": "AMBER"
-      },
-      {
         "rank": 20,
         "id": "htsc",
         "name": "华泰证券",
@@ -8228,7 +8195,7 @@
         "light": "AMBER"
       },
       {
-        "rank": 28,
+        "rank": 29,
         "id": "3peak",
         "name": "思瑞浦",
         "code": "688536.SH",
@@ -8253,6 +8220,60 @@
         "timing_gate": "破MA20 (-14.2%)",
         "buy_gap_pct": 19.6,
         "light": "SLATE"
+      },
+      {
+        "rank": 30,
+        "id": "zelgen",
+        "name": "泽璟制药",
+        "code": "688266.SH",
+        "sector": "医药生物",
+        "pool_name": "低波高息现金牛池",
+        "in_core_8": false,
+        "pdf_count": 0,
+        "version": "v1.0",
+        "total_score": 34.8,
+        "defense_score": 15.8,
+        "forward_score": 19.0,
+        "odds_score": 12.3,
+        "floor_score": 1.5,
+        "audit_score": 2.0,
+        "leading_score": 6.0,
+        "catalyst_score": 3.0,
+        "variant_score": 5.0,
+        "diversify_score": 5.0,
+        "has_forward_card": false,
+        "forward_audit_status": "MISSING",
+        "price_stale": true,
+        "timing_gate": "⏳滞后6天·禁换仓 | 待补MA20",
+        "buy_gap_pct": 18.0,
+        "light": "SLATE"
+      },
+      {
+        "rank": 35,
+        "id": "anji",
+        "name": "安集科技",
+        "code": "688019.SH",
+        "sector": "半导体设备与材料",
+        "pool_name": "科技成长阿尔法池",
+        "in_core_8": false,
+        "pdf_count": 0,
+        "version": "v1.0",
+        "total_score": 25.5,
+        "defense_score": 6.5,
+        "forward_score": 19.0,
+        "odds_score": 2.2,
+        "floor_score": 2.3,
+        "audit_score": 2.0,
+        "leading_score": 6.0,
+        "catalyst_score": 3.0,
+        "variant_score": 5.0,
+        "diversify_score": 5.0,
+        "has_forward_card": false,
+        "forward_audit_status": "MISSING",
+        "price_stale": false,
+        "timing_gate": "破MA20 (-9.9%)",
+        "buy_gap_pct": 52.7,
+        "light": "RED"
       }
     ],
     "swap_signals": [
@@ -8292,6 +8313,7 @@
     "01_半导体与电子/半导体设备与材料/final/半导体设备与材料买方投资方法论与投研框架.md",
     "01_半导体与电子/端侧AIoT/final/端侧AIoT龙头战略对比与终局推演_20261227.md",
     "03_有色与资源/铝/final/2027_中国电解铝三巨头_深度研究报告.md",
+    "03_有色与资源/铜/final/000408_藏格矿业_深度研究报告_2027.md",
     "03_有色与资源/铜/final/2027_黄金与铜联合配置切换剧本.md",
     "03_有色与资源/黄金/final/2027_黄金股历史情景回测与压力校验报告.md",
     "03_有色与资源/小金属与稀土/final/稀土行业与北方稀土深度专题_20261224.md",
@@ -8309,6 +8331,6 @@
     "price_date_span": "2026-12-18 ~ 2026-12-28",
     "latest_price_date": "2026-12-28",
     "price_lag_count": 7,
-    "missing_pdf_issuers": 15
+    "missing_pdf_issuers": 12
   }
 }

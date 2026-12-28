@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "methodology": "高赔率复利终版：防守与赔率 60（赔率 28 + 安全垫 12 + PDF 20）+ 中长期前瞻 40（领先格局 18 + 里程碑催化 7 + 预期差 10 + 稀缺性 5）",
-  "generated_at": "2026-12-28 20:48:24",
+  "generated_at": "2026-12-28 21:10:47",
   "audits": {
     "weichai": {
       "id": "weichai",
@@ -1033,6 +1033,106 @@
         ]
       }
     },
+    "chifeng": {
+      "id": "chifeng",
+      "code": "600988.SH",
+      "name": "赤峰黄金",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "03_有色与资源/黄金/verification/600988_{2025AR,2026H1,2026Q3}.txt (PDF 3/3 附注穿透)",
+      "penalty_items_count": 6,
+      "total_forward_35": 3.7,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 8.5,
+        "penalty_total": -6.0,
+        "final": 2.5,
+        "positives": [
+          {
+            "pts": 3.5,
+            "evidence": "9M26 营收 100.87 亿（+16.69%）、归母净利 22.85 亿（+11.05%）、扣非 22.87 亿（+12.87%）、经营现金流 31.17 亿（+2.66%）",
+            "source": "2026Q3 PDF"
+          },
+          {
+            "pts": 3.0,
+            "evidence": "9M26 货币资金 45.36 亿 + 交易性金融资产 16.34 亿 = 61.71 亿广义现金，远超短借 4.77 亿 + 一年内到期 1.48 亿，资产负债表极厚",
+            "source": "2026Q3 PDF"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "9M26 自产金均价达 974.44 元/克（+33.56%），支撑现金流维持正增长",
+            "source": "2026Q3 PDF"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -3.2,
+            "evidence": "Q3 单季业绩大幅失速：归母净利 5.53 亿（-41.84%）、扣非 -40.01%；9M26 自产金 8.91 吨（-16.78%），距 2025AR 年产目标 14.7 吨缺口巨大",
+            "source": "2025AR/2026Q3 PDF"
+          },
+          {
+            "pts": -2.8,
+            "evidence": "成本失控飙升：26H1 全公司全维持成本（AISC）升至 481.45 元/克（+35.46%），加纳瓦萨 AISC 达 2,788.69 美元/盎司（+52.61%）",
+            "source": "2026H1/Q3 PDF"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 4.0,
+        "penalty_total": -2.8,
+        "final": 1.2,
+        "positives": [
+          {
+            "pts": 3.0,
+            "evidence": "2026-10-22 紫金矿业已顺利完成控制权收购，治理升级与矿山技术/降本协同预期落地",
+            "source": "紫金 2026Q3 PDF"
+          },
+          {
+            "pts": 1.0,
+            "evidence": "老挝塞班金铜矿 Q3 购置 35 台自卸矿卡等资本开支完成后，后续产线效率有望修复",
+            "source": "2026Q3 PDF"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.8,
+            "evidence": "2026 年 4 月起加纳资源税由 5% 调整为 5%-12% 阶梯税率，高金价下税负永久性上移",
+            "source": "2026Q3 PDF"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "2026 年黄金产销目标（14.7 吨）兑现率显著落后，年报披露时面临指引下修风险",
+            "source": "2025AR/2026Q3 PDF"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 2.5,
+        "penalty_total": -2.5,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "紫金入主赋予世界级工程降本与探矿赋能，长期有望扭转高 AISC 痛点",
+            "source": "紫金 2026Q3 PDF"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "市场担忧海外资源国（加纳/老挝）税费与地缘扰动长期压制估值倍数",
+            "source": "2026Q3 PDF"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "金价高位基数叠加自身产量下滑，Q4 至 2027H1 面临量价双考",
+            "source": "2026Q3 PDF"
+          }
+        ]
+      }
+    },
     "westmining": {
       "id": "westmining",
       "code": "601168.SH",
@@ -1509,6 +1609,101 @@
             "pts": -1.0,
             "evidence": "报告定性 ORANGE / ≤5% 仅作景气晴雨表，不作长线复利核心底仓",
             "source": "v2.0 裁决"
+          }
+        ]
+      }
+    },
+    "jiuzhou": {
+      "id": "jiuzhou",
+      "code": "603456.SH",
+      "name": "九洲药业",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "02_医药生物/verification/603456_{2025AR,2026H1,2026Q3}.txt (PDF 3/3 附注穿透)",
+      "penalty_items_count": 6,
+      "total_forward_35": 5.2,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 8.0,
+        "penalty_total": -3.5,
+        "final": 4.5,
+        "positives": [
+          {
+            "pts": 3.5,
+            "evidence": "Q3 单季基本面拐点初现：营收 13.61 亿（+5.58%）、归母净利 2.29 亿（+3.41%）、扣非 +4.02%，结束连续下滑",
+            "source": "2026Q3 PDF"
+          },
+          {
+            "pts": 2.5,
+            "evidence": "核心子公司瑞博制药（浙江/苏州）及台州基地体系完善，CDMO 商业化产能底盘稳固",
+            "source": "2026H1 PDF 附注"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "26H1 中期每 10 股派 1.00 元维持分红纪律；控股股东中贝九洲质押率仅 8.1%（2,300 万/2.835 亿股），治理风险低",
+            "source": "2026H1/Q3 PDF"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "9M26 累计营收 39.37 亿（-5.38%）、归母净利 6.17 亿（-17.50%）、扣非 6.15 亿（-17.54%），仍未走出调整期",
+            "source": "2026Q3 PDF"
+          },
+          {
+            "pts": -1.5,
+            "evidence": "9M26 经营现金流净额 8.96 亿（-33.22%，收款减少）；期末应收账款增 +12.2% 至 11.44 亿、存货 15.99 亿",
+            "source": "2026Q3 PDF"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 1.8,
+        "penalty_total": -1.8,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 1.8,
+            "evidence": "Q3 单季同比转正验证海外大药企 CDMO 订单节奏企稳，2027 年若延续将迎来盈利修复",
+            "source": "2026Q3 PDF"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.2,
+            "evidence": "海外地缘与创新药投融资周期仍具不确定性，大单客户集中度风险需持续跟踪",
+            "source": "2025AR 风险"
+          },
+          {
+            "pts": -0.6,
+            "evidence": "开发支出期末仍有 0.14 亿（本期 68.95% 转为无形资产），存在小额研发资本化",
+            "source": "2026H1 PDF"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 2.5,
+        "penalty_total": -1.8,
+        "final": 0.7,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "现价 ¥15.84 较主建仓价 ¥16.13 折价 -1.8%、距 2027E SOTP 保守底 ¥14.27 仅 -9.9%，下行保护较厚",
+            "source": "估值模型"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.0,
+            "evidence": "价格基准日（12-22）滞后 6 天且待补 MA20 趋势确认，暂不可触发换仓",
+            "source": "看板风控"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "Q3 单季转正尚属单季信号，须连续 2 个季度验证可持续性",
+            "source": "2026Q3 PDF"
           }
         ]
       }
@@ -2289,6 +2484,101 @@
             "pts": -0.5,
             "evidence": "股东回报率偏低（FY25 分红+回购仅占净利 18.78%，远低瑞芯微 60.7%）",
             "source": "2025AR"
+          }
+        ]
+      }
+    },
+    "shidai": {
+      "id": "shidai",
+      "code": "688187.SH",
+      "name": "时代电气",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "05_高端装备与机械/verification/688187_{2025AR,2026H1,2026Q3}.txt (PDF 3/3 附注穿透)",
+      "penalty_items_count": 6,
+      "total_forward_35": 5.3,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 10.0,
+        "penalty_total": -4.7,
+        "final": 5.3,
+        "positives": [
+          {
+            "pts": 4.5,
+            "evidence": "26H1 附注 21 实锤：其他非流动资产含大额存单 72.59 亿（期初 67.01 亿）+ 一年内到期现金管理产品 30.19 亿，合计 102.78 亿真现金等价物，资产质量极硬",
+            "source": "2026H1 PDF 附注"
+          },
+          {
+            "pts": 3.5,
+            "evidence": "9M26 营收 208.18 亿（+10.56%）：轨交电气 +15.43%（93.20 亿）、汽车板块 +39.49%（26.05 亿）、半导体 +16.38%（44.69 亿）、海洋 +26.88%",
+            "source": "2026Q3 PDF"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "高强度研发投入 9M26 达 21.69 亿（占营收 10.42%，+10.10%），央企轨交牵引与功率半导体技术壁垒深厚",
+            "source": "2026Q3 PDF"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.5,
+            "evidence": "附注穿透触发盈利红线：中车时代半导体 26H1 营收 27.06 亿、净利仅 2.12 亿（净利率 7.82%，跌破 v1.0 设定的 10% 警戒线！）",
+            "source": "2026H1 PDF 附注"
+          },
+          {
+            "pts": -2.2,
+            "evidence": "9M26 经营现金流转负至 -2.10 亿（-109.91%），应收账款较年初激增 +34.7% 至 165.13 亿、存货 +20.2% 至 104.67 亿；新能源板块腰斩 -49.98%",
+            "source": "2026Q3 PDF"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 2.0,
+        "penalty_total": -2.5,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 2.0,
+            "evidence": "2025AR 每 10 股派 6.80 元（合计 9.23 亿），动车组高级修推动轨交电气稳增 +15.43%",
+            "source": "2025AR/2026Q3 PDF"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "纯 A 股口径（688187.SH）现价 ¥52.70 较 12% 含息 IRR 买价上限 ¥42.16 偏贵 +25.0%，赔率大幅受压",
+            "source": "估值模型"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "功率半导体价格战与宜兴等新产线折旧爬坡压制半导体子公司净利润弹性",
+            "source": "2026H1 PDF 附注"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 2.5,
+        "penalty_total": -2.8,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "实锤 102.78 亿大额存单/现金管理产品大幅抬高隐含净现金安全垫，彻底排除表外资金风险",
+            "source": "2026H1 PDF 附注"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.8,
+            "evidence": "纯 A 股无 H 股折价红利（A/H 溢价高企），现价 5 年中性含息 IRR 仅 +6.88%，缺乏安全边际",
+            "source": "估值模型"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "Q4 需验证经营现金流能否从 -2.10 亿大幅回正至全年 ≥30 亿",
+            "source": "2026Q3 PDF"
           }
         ]
       }

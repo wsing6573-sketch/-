@@ -1,0 +1,26 @@
+id: "jiuzhou"
+code: "603456.SH"
+name: "九洲药业"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "02_医药生物/verification/603456_{2025AR,2026H1,2026Q3}.txt (PDF 3/3 附注穿透)"
+leading_indicator:
+  positives:
+    - { pts: 3.5, evidence: "Q3 单季基本面拐点初现：营收 13.61 亿（+5.58%）、归母净利 2.29 亿（+3.41%）、扣非 +4.02%，结束连续下滑", source: "2026Q3 PDF" }
+    - { pts: 2.5, evidence: "核心子公司瑞博制药（浙江/苏州）及台州基地体系完善，CDMO 商业化产能底盘稳固", source: "2026H1 PDF 附注" }
+    - { pts: 2.0, evidence: "26H1 中期每 10 股派 1.00 元维持分红纪律；控股股东中贝九洲质押率仅 8.1%（2,300 万/2.835 亿股），治理风险低", source: "2026H1/Q3 PDF" }
+  penalties:
+    - { pts: -2.0, evidence: "9M26 累计营收 39.37 亿（-5.38%）、归母净利 6.17 亿（-17.50%）、扣非 6.15 亿（-17.54%），仍未走出调整期", source: "2026Q3 PDF" }
+    - { pts: -1.5, evidence: "9M26 经营现金流净额 8.96 亿（-33.22%，收款减少）；期末应收账款增 +12.2% 至 11.44 亿、存货 15.99 亿", source: "2026Q3 PDF" }
+catalyst:
+  positives:
+    - { pts: 1.8, evidence: "Q3 单季同比转正验证海外大药企 CDMO 订单节奏企稳，2027 年若延续将迎来盈利修复", source: "2026Q3 PDF" }
+  penalties:
+    - { pts: -1.2, evidence: "海外地缘与创新药投融资周期仍具不确定性，大单客户集中度风险需持续跟踪", source: "2025AR 风险" }
+    - { pts: -0.6, evidence: "开发支出期末仍有 0.14 亿（本期 68.95% 转为无形资产），存在小额研发资本化", source: "2026H1 PDF" }
+variant_view:
+  positives:
+    - { pts: 2.5, evidence: "现价 ¥15.84 较主建仓价 ¥16.13 折价 -1.8%、距 2027E SOTP 保守底 ¥14.27 仅 -9.9%，下行保护较厚", source: "估值模型" }
+  penalties:
+    - { pts: -1.0, evidence: "价格基准日（12-22）滞后 6 天且待补 MA20 趋势确认，暂不可触发换仓", source: "看板风控" }
+    - { pts: -0.8, evidence: "Q3 单季转正尚属单季信号，须连续 2 个季度验证可持续性", source: "2026Q3 PDF" }

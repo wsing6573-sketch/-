@@ -1,0 +1,28 @@
+id: "dinglong"
+code: "300054.SZ"
+name: "鼎龙股份"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/半导体设备与材料/final/300054_鼎龙股份_深度研究与客观定价_2027.md (v2.1 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 5.5, evidence: "剥离低毛利打印终端后半导体占比跃升至 ~67%，9M26 毛利率跳至 60.02%(+9.2pct)", source: "2026Q3 PDF" }
+    - { pts: 4.5, evidence: "FCF 拐点确立：9M26 OCF 9.40 亿、CapEx 骤降 -34.7% 至 4.32 亿，FCF 飙至 +5.08 亿(+364%)", source: "2026Q3 PDF" }
+    - { pts: 3.0, evidence: "0% 研发资本化(4.43 亿全费用化)、存货减值仅 -335 万、扣非 7.91 亿(+60.0%)超 25 全年", source: "2026Q3 PDF" }
+  penalties:
+    - { pts: -1.5, evidence: "并购皓飞新材新增商誉原值 3.79 亿（占期末总商誉 7.38 亿的 51.4%），面临锂电周期减值风险", source: "v2.0 PDF 附注" }
+    - { pts: -1.0, evidence: "在建工程 7.08 亿（光刻胶二期等）后续转固将带来新增折旧压力", source: "2026Q3 财报" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "G8.6 代 AMOLED 显示材料首发配套 + CMP 抛光液自产研磨粒子超 80%", source: "公司报告" }
+    - { pts: 2.0, evidence: "晶圆光刻胶进入客户订单导入期，贡献长期第二曲线期权", source: "2026Q3 财报" }
+  penalties:
+    - { pts: -1.2, evidence: "晶圆光刻胶与先进封装放量节奏尚属早期，盈利贡献待 2027-2029 验证", source: "v2.1 审计" }
+    - { pts: -0.8, evidence: "旧打印终端出表后表观营收仅 +7.97%，易引发市场对总增速的误读", source: "2026Q3 财报" }
+variant_view:
+  positives:
+    - { pts: 4.0, evidence: "赚晶圆厂稼动率(Opex)的钱，商业模式显著优于高波动 Capex 设备厂", source: "商业模式横比" }
+    - { pts: 1.5, evidence: "9M26 扣非超去年全年，耗材平台护城河深厚", source: "v2.1 报告" }
+  penalties:
+    - { pts: -2.5, evidence: "现价 56.35-58.75 元隐含光刻胶+封装期权高达 210.5 亿（vs rNPV 基准 44.3 亿），较 SOTP ¥41.90 偏贵", source: "dinglong_sotp_v2" }
+    - { pts: -1.0, evidence: "含鼎龙转债稀释 3,205 万股(+3.36%)，中性 5 年 IRR 仅 +6.7%", source: "v2.1 模型" }

@@ -1,0 +1,26 @@
+id: "bestechnic"
+code: "688608.SH"
+name: "恒玄科技"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/端侧AIoT/final/688608_恒玄科技_企业称重与战略深度报告_20261227.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 4.5, evidence: "真实广义现金高达 54.40 亿(占市值 18.60%，零商誉零借款)，OCF 净现比 1.63", source: "2026H1/Q3 PDF" }
+    - { pts: 3.5, evidence: "9M26 毛利率逆势大涨 +3.76pct 至 42.27%，Q3 营收环比回升 +16.66%", source: "2026Q3 财报" }
+    - { pts: 2.5, evidence: "6nm 旗舰 BES6100 于 Q3 流片送样，BES2800 导入阿里夸克/雷鸟/Rokid AI 眼镜", source: "2026Q3 季报" }
+  penalties:
+    - { pts: -2.5, evidence: "基本面尚未反转：9M26 营收 -26.81%、Q3 扣非暴跌 -79.20% 至 0.37 亿", source: "2026Q3 财报" }
+    - { pts: -1.8, evidence: "前五大客户集中度高达 78.40%(四强最高)，前五应收占 85.88%，大厂依赖极强", source: "2025AR 附注" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "公募重仓已自 34.28% 彻底出清至 2.93%，社保 111 组合新进 1.89%、陆股通连买至 4.80%", source: "chip_crowding.csv" }
+  penalties:
+    - { pts: -1.2, evidence: "AI 眼镜芯片规模化放量与 6nm BES6100 客户大批量兑现仍待 2027 验证", source: "产品周期" }
+    - { pts: -0.8, evidence: "单季研发流片费用暴增 +54.3% 压制短期盈利弹性", source: "2026Q3 财报" }
+variant_view:
+  positives:
+    - { pts: 3.5, evidence: "54.4 亿现金安全垫极厚 + 存货跌价计提 7.88% 审慎，若 27 年反转具高弹性期权", source: "v2.0 PDF 附注" }
+  penalties:
+    - { pts: -2.0, evidence: "近 10 日抢跑 +11.03%，2027E PE 达 43.32x(扣现仍 35.3x)，较左侧 90-98 元偏贵", source: "Wind 实测" }
+    - { pts: -1.0, evidence: "美元净多头高达 $3.57 亿(9M26 汇兑损失 ~9,600 万)，境外占比 55.59%", source: "2026H1/Q3 PDF" }

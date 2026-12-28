@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "methodology": "高赔率复利终版：防守与赔率 60（赔率 28 + 安全垫 12 + PDF 20）+ 中长期前瞻 40（领先格局 18 + 里程碑催化 7 + 预期差 10 + 稀缺性 5）",
-  "generated_at": "2026-12-28 15:20:28",
+  "generated_at": "2026-12-28 16:04:55",
   "audits": {
     "yunlv": {
       "id": "yunlv",
@@ -104,6 +104,111 @@
             "pts": -0.5,
             "evidence": "纯股价 5 年 IRR 仅 +6.06%，高度依赖分红兑现",
             "source": "估值模型"
+          }
+        ]
+      }
+    },
+    "dinglong": {
+      "id": "dinglong",
+      "code": "300054.SZ",
+      "name": "鼎龙股份",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "01_半导体与电子/半导体设备与材料/final/300054_鼎龙股份_深度研究与客观定价_2027.md (v2.1 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 15.0,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 13.0,
+        "penalty_total": -2.5,
+        "final": 10.5,
+        "positives": [
+          {
+            "pts": 5.5,
+            "evidence": "剥离低毛利打印终端后半导体占比跃升至 ~67%，9M26 毛利率跳至 60.02%(+9.2pct)",
+            "source": "2026Q3 PDF"
+          },
+          {
+            "pts": 4.5,
+            "evidence": "FCF 拐点确立：9M26 OCF 9.40 亿、CapEx 骤降 -34.7% 至 4.32 亿，FCF 飙至 +5.08 亿(+364%)",
+            "source": "2026Q3 PDF"
+          },
+          {
+            "pts": 3.0,
+            "evidence": "0% 研发资本化(4.43 亿全费用化)、存货减值仅 -335 万、扣非 7.91 亿(+60.0%)超 25 全年",
+            "source": "2026Q3 PDF"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "并购皓飞新材新增商誉原值 3.79 亿（占期末总商誉 7.38 亿的 51.4%），面临锂电周期减值风险",
+            "source": "v2.0 PDF 附注"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "在建工程 7.08 亿（光刻胶二期等）后续转固将带来新增折旧压力",
+            "source": "2026Q3 财报"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 4.5,
+        "penalty_total": -2.0,
+        "final": 2.5,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "G8.6 代 AMOLED 显示材料首发配套 + CMP 抛光液自产研磨粒子超 80%",
+            "source": "公司报告"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "晶圆光刻胶进入客户订单导入期，贡献长期第二曲线期权",
+            "source": "2026Q3 财报"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.2,
+            "evidence": "晶圆光刻胶与先进封装放量节奏尚属早期，盈利贡献待 2027-2029 验证",
+            "source": "v2.1 审计"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "旧打印终端出表后表观营收仅 +7.97%，易引发市场对总增速的误读",
+            "source": "2026Q3 财报"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 5.5,
+        "penalty_total": -3.5,
+        "final": 2.0,
+        "positives": [
+          {
+            "pts": 4.0,
+            "evidence": "赚晶圆厂稼动率(Opex)的钱，商业模式显著优于高波动 Capex 设备厂",
+            "source": "商业模式横比"
+          },
+          {
+            "pts": 1.5,
+            "evidence": "9M26 扣非超去年全年，耗材平台护城河深厚",
+            "source": "v2.1 报告"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.5,
+            "evidence": "现价 56.35-58.75 元隐含光刻胶+封装期权高达 210.5 亿（vs rNPV 基准 44.3 亿），较 SOTP ¥41.90 偏贵",
+            "source": "dinglong_sotp_v2"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "含鼎龙转债稀释 3,205 万股(+3.36%)，中性 5 年 IRR 仅 +6.7%",
+            "source": "v2.1 模型"
           }
         ]
       }
@@ -318,6 +423,101 @@
         ]
       }
     },
+    "kfmi": {
+      "id": "kfmi",
+      "code": "300666.SZ",
+      "name": "江丰电子",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "01_半导体与电子/半导体设备与材料/final/300666_江丰电子_深度研究与客观定价_2027.md (PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 4.7,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 8.0,
+        "penalty_total": -4.5,
+        "final": 3.5,
+        "positives": [
+          {
+            "pts": 4.5,
+            "evidence": "半导体精密零部件毛利率由 FY25 14.88% 暴力跃升 +9.1pct 至 1H26 23.97%，跨越爬坡亏损期",
+            "source": "2026H1 中报"
+          },
+          {
+            "pts": 3.5,
+            "evidence": "超高纯靶材绑定台积电/中芯国际，9M26 营收 44.65 亿(+35.7%)、OCF/扣非达 2.03x",
+            "source": "2026Q3 财报"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.5,
+            "evidence": "极度重资产：固资 37.89 亿+在建 18.28 亿(合 56 亿+)，9M26 FCF -2.05 亿、ROIC 仅 7.16%",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": -2.0,
+            "evidence": "9M26 归母 8.11 亿中 46.6%(3.78 亿)为非经常损益，真实扣非仅 4.33 亿",
+            "source": "2026Q3 财报"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 3.5,
+        "penalty_total": -2.3,
+        "final": 1.2,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "零部件业务盈利持续向 28%-30% 目标靠拢 + 全球晶圆厂稼动率提升",
+            "source": "2026H1 财报"
+          },
+          {
+            "pts": 1.0,
+            "evidence": "实控人姚力军技术背景深厚，国产替代核心平台地位稳固",
+            "source": "公司资料"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "18.28 亿在建工程转固后将带来沉重折旧消化压力",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "有息负债达 29.42 亿，财务杠杆显著高于同行材料龙头",
+            "source": "2026Q3 财报"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 2.5,
+        "penalty_total": -2.5,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "靶材+精密零部件双轮驱动，具备全球稀缺原厂配套资格",
+            "source": "v1.0 报告"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "现价 199.19 元对应 2027E PE 44.6x(六雄最贵)、EV/EBITDA 68.48x，中性 5 年 IRR 仅 +1.9%",
+            "source": "four_peers 模型"
+          },
+          {
+            "pts": -0.5,
+            "evidence": "较基准 SOTP ¥126.32 高估约 36.6%，缺乏安全边际",
+            "source": "four_peers 模型"
+          }
+        ]
+      }
+    },
     "yingjie": {
       "id": "yingjie",
       "code": "300820.SZ",
@@ -424,6 +624,471 @@
             "pts": -0.5,
             "evidence": "技术面 60 日回调 -29.9% 仍压制于 MA20（¥55.41）下方，右侧尚未确认",
             "source": "Wind 技术面"
+          }
+        ]
+      }
+    },
+    "sigmastar": {
+      "id": "sigmastar",
+      "code": "301536.SZ",
+      "name": "星宸科技",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "01_半导体与电子/端侧AIoT/final/301536_星宸科技_企业称重与战略深度报告_20261227.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 7.5,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 11.0,
+        "penalty_total": -4.5,
+        "final": 6.5,
+        "positives": [
+          {
+            "pts": 5.0,
+            "evidence": "9M26 营收 45.75 亿(+111.2%)、扣非 14.08 亿(+755.9%)盈利登顶端侧六强第 1",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": 3.5,
+            "evidence": "安防 IPC 视觉芯片全球第 1，切入机器人视觉、AI 眼镜 ISP 与车载激光雷达 SPAD-SoC",
+            "source": "2026H1 财报"
+          },
+          {
+            "pts": 2.5,
+            "evidence": "广义类现金 32.73 亿(广义净现金 +12.03 亿)、SBC 仅 2.78%、研发 100% 费用化",
+            "source": "v2.0 PDF 附注"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.5,
+            "evidence": "9M26 毛利率飙至 57.81%(+23.7pct vs 23-25 稳态 34%-36%)，夹杂强烈合封存储涨价周期红利",
+            "source": "v2.0 去周期还原"
+          },
+          {
+            "pts": -2.0,
+            "evidence": "存货暴增 +242% 至 31.82 亿、负债率升至 47.18%(六强最高)、净现比仅 0.27",
+            "source": "2026Q3 财报"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 2.0,
+        "penalty_total": -3.0,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 2.0,
+            "evidence": "AI 眼镜视觉 SoC 已量产 + 收购富芮坤升级“感知+计算+连接”平台",
+            "source": "2026H1 公告"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "2027-03-28 迎 55.5% 首发限售股天量解禁（二股东 71% 质押），筹码冲击极强",
+            "source": "v2.0 PDF 附注"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "Q3 陆股通单季暴卖 1,037 万股(套现 12.7 亿)，外资主力持续流出",
+            "source": "数据审计包"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 3.5,
+        "penalty_total": -2.5,
+        "final": 1.0,
+        "positives": [
+          {
+            "pts": 3.5,
+            "evidence": "股价自高点 137 元回撤 -43.9%，表观 2027E PE 仅 13.75x(去周期稳态 ~27x)",
+            "source": "Wind 实测"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "前五大客户占比高达 88.16%(经销 93.15%)，且 1 亿参投江波龙深度绑定存储周期",
+            "source": "2025AR 附注"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "12-25 暴跌 -9.53% 破位，严禁按表观 13.75x 接飞刀（严守 63-68 元去周期锚）",
+            "source": "v2.0 裁决"
+          }
+        ]
+      }
+    },
+    "kema": {
+      "id": "kema",
+      "code": "301611.SZ",
+      "name": "珂玛科技",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "01_半导体与电子/半导体设备与材料/final/301611_珂玛科技_深度研究与客观定价_20261228.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 8,
+      "total_forward_35": 0.0,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 5.5,
+        "penalty_total": -6.0,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 3.5,
+            "evidence": "母公司陶瓷加热器及先进陶瓷结构件为国内稀缺本土龙头",
+            "source": "2026H1 财报"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "功能-结构一体模块 1H26 收入 1.722 亿(+8.98%)仍维持正增",
+            "source": "2026H1 附注"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.5,
+            "evidence": "综合毛利率三连跳水：FY24 58.49% -> 9M26 42.94% -> Q3 单季跌穿 40% 至 38.41%",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": -2.0,
+            "evidence": "73% 子公司集群成亏损黑洞（铠欣等 9M26 隐含亏 -5,419 万，少数股东权益跌成 -795 万）",
+            "source": "2026H1 附注 p27"
+          },
+          {
+            "pts": -1.5,
+            "evidence": "连续 6 年 FCF 为负(累计 -5.23 亿) + 库存商品跌价准备率高达 32.38%",
+            "source": "2026H1 PDF"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 2.0,
+        "penalty_total": -4.0,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 2.0,
+            "evidence": "拟收购沈阳晶润 66.69%(12 寸高纯石英件)推进复牌",
+            "source": "重组预案"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "PDF 原文 p28 明确 ESC 与超高纯碳化硅套件“尚未大批量量产”",
+            "source": "2026H1 p28"
+          },
+          {
+            "pts": -1.5,
+            "evidence": "2027-08-16 将迎超级天量首发解禁（2.89 亿股，占总股本 66.38%，流通盘扩 2.97 倍）",
+            "source": "2025AR 股东表"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "铠欣尚未扭亏又双线推进晶润+霍克海默并购，整合与商誉风险倍增",
+            "source": "2026Q3 公告"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 2.0,
+        "penalty_total": -2.0,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 2.0,
+            "evidence": "12 寸先进陶瓷国产替代空间长期真实存在",
+            "source": "行业格局"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "现价 64.18 元隐含 73.3% 期权溢价(PE_TTM 142.8x)，中性 5 年 IRR -3.03%",
+            "source": "kema_v2 模型"
+          },
+          {
+            "pts": -0.5,
+            "evidence": "复牌首日暴跌 -18.2%，报告维持 RED / 0% 严禁接飞刀",
+            "source": "v2.0 裁决"
+          }
+        ]
+      }
+    },
+    "westmining": {
+      "id": "westmining",
+      "code": "601168.SH",
+      "name": "西部矿业",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "03_有色与资源/铜/final/601168_西部矿业_深度研究报告_2027.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 5.0,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 7.5,
+        "penalty_total": -3.5,
+        "final": 4.0,
+        "positives": [
+          {
+            "pts": 4.5,
+            "evidence": "100% 境内零海外风险，玉龙铜矿享西藏 9% 超低所得税且净利率高达 59.7%(26H1 净利 50.59 亿)",
+            "source": "2026H1 p87"
+          },
+          {
+            "pts": 3.0,
+            "evidence": "9M26 OCF 126.53 亿(+43.6%)、“先款后货”应收仅 2.03 亿，参股东台锂资源净利率 66.3%",
+            "source": "2026Q3 PDF"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "斥资 86.09 亿买低品位茶亭矿致净有息负债飙至 -151.4 亿，分红率暴跌至 4%(股息率 0.23%)",
+            "source": "2026Q3 PDF"
+          },
+          {
+            "pts": -1.5,
+            "evidence": "核心玉龙仅占 58% 权益致少数股东抽水高达 32.06%，30-35 万吨冶炼受负 TC/RC 拖累",
+            "source": "2026Q3 财报"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 2.5,
+        "penalty_total": -2.0,
+        "final": 0.5,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "玉龙三期预计 2027Q2 投产（处理量 2,280 -> 3,000 万吨），已完成 4,500 万吨预可研",
+            "source": "2026H1 财报"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.2,
+            "evidence": "玉龙三期权益铜增量仅 ~2-2.5 万吨弹性有限，茶亭矿(0.24%-0.54%低品位)2030 年末才投产",
+            "source": "v2.0 矿山表"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "26H1 存货跌价准备激增至 1.95 亿，西部铜材亏 -0.51 亿",
+            "source": "2026H1 附注"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 3.5,
+        "penalty_total": -3.0,
+        "final": 0.5,
+        "positives": [
+          {
+            "pts": 3.5,
+            "evidence": "大股东一致行动人 26H1 增持 1.63%，纯境内资产抗地缘扰动能力强",
+            "source": "2026H1 股东表"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "年内仅跌 -5.95% 泡沫出清不充分，EV/EBITDA 7.07x 贵于洛钼(5.35x)与金诚信(6.39x)",
+            "source": "铜矿四强横比"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "中性 5 年 IRR 仅 +7.89%(<10%)，全面逊于紫金/洛钼/金诚信",
+            "source": "v2.0 裁决"
+          }
+        ]
+      }
+    },
+    "haitong_dev": {
+      "id": "haitong_dev",
+      "code": "603162.SH",
+      "name": "海通发展",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "06_交通运输与航运/final/603162_海通发展_深度研究与客观定价_20261228.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 2.0,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 6.0,
+        "penalty_total": -4.0,
+        "final": 2.0,
+        "positives": [
+          {
+            "pts": 4.0,
+            "evidence": "控制运力 550 万 DWT、9M26 扣非 8.10 亿(+224.3%)，香港离岸主体免利得税",
+            "source": "2026H1/Q3 PDF"
+          },
+          {
+            "pts": 2.0,
+            "evidence": "全球干散货在手订单运力比仅 11%-15.7% 供给良性，存货零跌价、应收 99.8% 在 1 年内",
+            "source": "2026H1 PDF 附注"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.5,
+            "evidence": "v2.0 附注纠偏：长期应付款藏 7.07 亿售后回租负债，真实净负债 14.75 亿翻近一倍",
+            "source": "2026H1 附注 48/Q3"
+          },
+          {
+            "pts": -1.5,
+            "evidence": "21.38 亿固定资产(占自营船队 ~42%+)已抵押或售后回租受限，下行期刚性偿付压力大",
+            "source": "2026H1 附注 p145"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 2.0,
+        "penalty_total": -3.0,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 2.0,
+            "evidence": "西芒杜铁矿长运距拉长吨海里需求 + 多用途重吊船(MPP)第二曲线拓展",
+            "source": "行业格局"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "BDI 3,248 高位拟定增 ≤20 亿买船（摊薄 +17%），属典型强周期高点扩产风险",
+            "source": "2026-09 公告"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "2026-09-29 刚解禁 67.85% 首发限售股，叠加期权行权筹码供给压力大",
+            "source": "2026Q3 股东表"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 1.5,
+        "penalty_total": -3.0,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 1.5,
+            "evidence": "民营快鱼运营效率高，实控人零质押",
+            "source": "2026Q3 PDF"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "现价 9.98 元支付 2.66x PB(全球标杆太平洋航运仅 1.26x PB/6% 股息)，股息率仅 0.34%",
+            "source": "Wind 同业横比"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "2031E 中性含息 IRR 仅 +0.20%(乐观也仅 +9.32%)，维持 T3 0% 观望",
+            "source": "haitong 模型"
+          }
+        ]
+      }
+    },
+    "quectel": {
+      "id": "quectel",
+      "code": "603236.SH",
+      "name": "移远通信",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "01_半导体与电子/端侧AIoT/final/603236_移远通信_企业称重与战略深度报告_20261227.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 3.7,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 7.5,
+        "penalty_total": -4.5,
+        "final": 3.0,
+        "positives": [
+          {
+            "pts": 4.5,
+            "evidence": "9M26 营收 237.99 亿(+33.1%)、Q3 单季扣非 6.35 亿(+161.0%)，毛利率跳升至 24.32%",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": 3.0,
+            "evidence": "全球模组出货量第 1、客户极度分散(前五仅 20.39%)，端侧 AI 景气总风向标",
+            "source": "2025AR 附注"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.5,
+            "evidence": "广义现金短债比仅 0.37x(13.18 亿现金 vs 35.52 亿短债)，资产负债率 66.89%",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": -2.0,
+            "evidence": "直接材料占成本 94.03%，百亿存货(103.1 亿，75% 原材料)且 9M26 FCF -25.35 亿",
+            "source": "2026H1/Q3 PDF"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 2.5,
+        "penalty_total": -2.3,
+        "final": 0.2,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "Q3 股东户数骤降 -29.2%、陆股通爆买 760 万股、合同负债增 +81.7%",
+            "source": "2026Q3 季报"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "2026Q3 突发海外诉讼预计负债 7,736 万、营业外支出飙升至 8,573 万",
+            "source": "2026H1/Q3 附注"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "2023 下行期扣非曾暴跌 -98.8% 归零，薄利集成模式极度脆弱",
+            "source": "Wind 历史"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 3.0,
+        "penalty_total": -2.5,
+        "final": 0.5,
+        "positives": [
+          {
+            "pts": 3.0,
+            "evidence": "2027E PE 仅 12.77x(PE_TTM 5Y 1.73% 分位)，景气波段赔率存在弹性",
+            "source": "Wind 实测"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.5,
+            "evidence": "境外营收占 52.8%(毛利高于境内)，对海外合规与专利诉讼高度敏感",
+            "source": "2025AR 附注"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "报告定性 ORANGE / ≤5% 仅作景气晴雨表，不作长线复利核心底仓",
+            "source": "v2.0 裁决"
           }
         ]
       }
@@ -1414,6 +2079,191 @@
             "pts": -1.0,
             "evidence": "12-25 破位急跌 -6.64%(第 46 次破位)，历史 60 日最大回撤中位数 -17.53%",
             "source": "asr_wind_history.csv"
+          }
+        ]
+      }
+    },
+    "zkfc": {
+      "id": "zkfc",
+      "code": "688361.SH",
+      "name": "中科飞测",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "01_半导体与电子/半导体设备与材料/final/688361_中科飞测_深度研究与客观定价_20261228.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 4.5,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 9.0,
+        "penalty_total": -4.5,
+        "final": 4.5,
+        "positives": [
+          {
+            "pts": 5.5,
+            "evidence": "Q3 末合同负债飙升至 14.30 亿(+153.0%)，1H26 发出商品 14.34 亿(+37.4%)且库存商品仅 0.39 亿",
+            "source": "2026H1/Q3 PDF"
+          },
+          {
+            "pts": 3.5,
+            "evidence": "研发极度干净：9M26 研发 6.35 亿(占营收 39.3%) 100% 费用化，零商誉",
+            "source": "2026Q3 PDF"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.5,
+            "evidence": "核心主力检测设备(占 70.7%)毛利率断崖跌 -14.2pct（1H25 62.18% -> 1H26 47.97%）",
+            "source": "2026H1 财报"
+          },
+          {
+            "pts": -2.0,
+            "evidence": "9M26 扣非 -2.05 亿(Q3 扣非仍 -0.13 亿，表观扭亏全靠政府补助)且 OCF 仍为 -3.46 亿",
+            "source": "2026Q3 PDF"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 2.5,
+        "penalty_total": -2.5,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "国产前道量检测核心稀缺龙头，高阶明场/暗场与套刻机台持续推进客户验证",
+            "source": "行业进展"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.8,
+            "evidence": "新凯来(SiCarrier)推出 13 类全谱系量检测设备，打破唯一垄断叙事重塑双寡头",
+            "source": "竞争格局"
+          },
+          {
+            "pts": -0.7,
+            "evidence": "单项高端机台精确交付台数未披露(UNVERIFIABLE)",
+            "source": "v2.0 审计边界"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 2.5,
+        "penalty_total": -2.5,
+        "final": 0.0,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "广义净现金 10.22 亿，对标全球科磊(KLA)长期国产替代天花板高",
+            "source": "v2.0 报告"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "925.7 亿市值隐含 78.9% 期权溢价，即使乐观终局 5 年 IRR 也仅 +0.98%(中性 -7.16%)",
+            "source": "zkfc 模型"
+          },
+          {
+            "pts": -0.5,
+            "evidence": "2027E 卖方一致 PE 高达 152.4x、PS_TTM 37.5x，透支严重",
+            "source": "Wind 实测"
+          }
+        ]
+      }
+    },
+    "bestechnic": {
+      "id": "bestechnic",
+      "code": "688608.SH",
+      "name": "恒玄科技",
+      "audit_status": "VERIFIED",
+      "audited_at": "2026-12-28",
+      "source_filing": "01_半导体与电子/端侧AIoT/final/688608_恒玄科技_企业称重与战略深度报告_20261227.md (v2.0 PDF 3/3)",
+      "penalty_items_count": 6,
+      "total_forward_35": 7.2,
+      "leading_indicator": {
+        "cap": 18.0,
+        "positive_total": 10.5,
+        "penalty_total": -4.3,
+        "final": 6.2,
+        "positives": [
+          {
+            "pts": 4.5,
+            "evidence": "真实广义现金高达 54.40 亿(占市值 18.60%，零商誉零借款)，OCF 净现比 1.63",
+            "source": "2026H1/Q3 PDF"
+          },
+          {
+            "pts": 3.5,
+            "evidence": "9M26 毛利率逆势大涨 +3.76pct 至 42.27%，Q3 营收环比回升 +16.66%",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": 2.5,
+            "evidence": "6nm 旗舰 BES6100 于 Q3 流片送样，BES2800 导入阿里夸克/雷鸟/Rokid AI 眼镜",
+            "source": "2026Q3 季报"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.5,
+            "evidence": "基本面尚未反转：9M26 营收 -26.81%、Q3 扣非暴跌 -79.20% 至 0.37 亿",
+            "source": "2026Q3 财报"
+          },
+          {
+            "pts": -1.8,
+            "evidence": "前五大客户集中度高达 78.40%(四强最高)，前五应收占 85.88%，大厂依赖极强",
+            "source": "2025AR 附注"
+          }
+        ]
+      },
+      "catalyst": {
+        "cap": 7.0,
+        "positive_total": 2.5,
+        "penalty_total": -2.0,
+        "final": 0.5,
+        "positives": [
+          {
+            "pts": 2.5,
+            "evidence": "公募重仓已自 34.28% 彻底出清至 2.93%，社保 111 组合新进 1.89%、陆股通连买至 4.80%",
+            "source": "chip_crowding.csv"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -1.2,
+            "evidence": "AI 眼镜芯片规模化放量与 6nm BES6100 客户大批量兑现仍待 2027 验证",
+            "source": "产品周期"
+          },
+          {
+            "pts": -0.8,
+            "evidence": "单季研发流片费用暴增 +54.3% 压制短期盈利弹性",
+            "source": "2026Q3 财报"
+          }
+        ]
+      },
+      "variant_view": {
+        "cap": 10.0,
+        "positive_total": 3.5,
+        "penalty_total": -3.0,
+        "final": 0.5,
+        "positives": [
+          {
+            "pts": 3.5,
+            "evidence": "54.4 亿现金安全垫极厚 + 存货跌价计提 7.88% 审慎，若 27 年反转具高弹性期权",
+            "source": "v2.0 PDF 附注"
+          }
+        ],
+        "penalties": [
+          {
+            "pts": -2.0,
+            "evidence": "近 10 日抢跑 +11.03%，2027E PE 达 43.32x(扣现仍 35.3x)，较左侧 90-98 元偏贵",
+            "source": "Wind 实测"
+          },
+          {
+            "pts": -1.0,
+            "evidence": "美元净多头高达 $3.57 亿(9M26 汇兑损失 ~9,600 万)，境外占比 55.59%",
+            "source": "2026H1/Q3 PDF"
           }
         ]
       }

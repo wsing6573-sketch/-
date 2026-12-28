@@ -1,0 +1,25 @@
+id: "westmining"
+code: "601168.SH"
+name: "西部矿业"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "03_有色与资源/铜/final/601168_西部矿业_深度研究报告_2027.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 4.5, evidence: "100% 境内零海外风险，玉龙铜矿享西藏 9% 超低所得税且净利率高达 59.7%(26H1 净利 50.59 亿)", source: "2026H1 p87" }
+    - { pts: 3.0, evidence: "9M26 OCF 126.53 亿(+43.6%)、“先款后货”应收仅 2.03 亿，参股东台锂资源净利率 66.3%", source: "2026Q3 PDF" }
+  penalties:
+    - { pts: -2.0, evidence: "斥资 86.09 亿买低品位茶亭矿致净有息负债飙至 -151.4 亿，分红率暴跌至 4%(股息率 0.23%)", source: "2026Q3 PDF" }
+    - { pts: -1.5, evidence: "核心玉龙仅占 58% 权益致少数股东抽水高达 32.06%，30-35 万吨冶炼受负 TC/RC 拖累", source: "2026Q3 财报" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "玉龙三期预计 2027Q2 投产（处理量 2,280 -> 3,000 万吨），已完成 4,500 万吨预可研", source: "2026H1 财报" }
+  penalties:
+    - { pts: -1.2, evidence: "玉龙三期权益铜增量仅 ~2-2.5 万吨弹性有限，茶亭矿(0.24%-0.54%低品位)2030 年末才投产", source: "v2.0 矿山表" }
+    - { pts: -0.8, evidence: "26H1 存货跌价准备激增至 1.95 亿，西部铜材亏 -0.51 亿", source: "2026H1 附注" }
+variant_view:
+  positives:
+    - { pts: 3.5, evidence: "大股东一致行动人 26H1 增持 1.63%，纯境内资产抗地缘扰动能力强", source: "2026H1 股东表" }
+  penalties:
+    - { pts: -2.0, evidence: "年内仅跌 -5.95% 泡沫出清不充分，EV/EBITDA 7.07x 贵于洛钼(5.35x)与金诚信(6.39x)", source: "铜矿四强横比" }
+    - { pts: -1.0, evidence: "中性 5 年 IRR 仅 +7.89%(<10%)，全面逊于紫金/洛钼/金诚信", source: "v2.0 裁决" }

@@ -1,0 +1,25 @@
+id: "zkfc"
+code: "688361.SH"
+name: "中科飞测"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/半导体设备与材料/final/688361_中科飞测_深度研究与客观定价_20261228.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 5.5, evidence: "Q3 末合同负债飙升至 14.30 亿(+153.0%)，1H26 发出商品 14.34 亿(+37.4%)且库存商品仅 0.39 亿", source: "2026H1/Q3 PDF" }
+    - { pts: 3.5, evidence: "研发极度干净：9M26 研发 6.35 亿(占营收 39.3%) 100% 费用化，零商誉", source: "2026Q3 PDF" }
+  penalties:
+    - { pts: -2.5, evidence: "核心主力检测设备(占 70.7%)毛利率断崖跌 -14.2pct（1H25 62.18% -> 1H26 47.97%）", source: "2026H1 财报" }
+    - { pts: -2.0, evidence: "9M26 扣非 -2.05 亿(Q3 扣非仍 -0.13 亿，表观扭亏全靠政府补助)且 OCF 仍为 -3.46 亿", source: "2026Q3 PDF" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "国产前道量检测核心稀缺龙头，高阶明场/暗场与套刻机台持续推进客户验证", source: "行业进展" }
+  penalties:
+    - { pts: -1.8, evidence: "新凯来(SiCarrier)推出 13 类全谱系量检测设备，打破唯一垄断叙事重塑双寡头", source: "竞争格局" }
+    - { pts: -0.7, evidence: "单项高端机台精确交付台数未披露(UNVERIFIABLE)", source: "v2.0 审计边界" }
+variant_view:
+  positives:
+    - { pts: 2.5, evidence: "广义净现金 10.22 亿，对标全球科磊(KLA)长期国产替代天花板高", source: "v2.0 报告" }
+  penalties:
+    - { pts: -2.0, evidence: "925.7 亿市值隐含 78.9% 期权溢价，即使乐观终局 5 年 IRR 也仅 +0.98%(中性 -7.16%)", source: "zkfc 模型" }
+    - { pts: -0.5, evidence: "2027E 卖方一致 PE 高达 152.4x、PS_TTM 37.5x，透支严重", source: "Wind 实测" }

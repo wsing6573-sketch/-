@@ -1,0 +1,27 @@
+id: "kema"
+code: "301611.SZ"
+name: "珂玛科技"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/半导体设备与材料/final/301611_珂玛科技_深度研究与客观定价_20261228.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 3.5, evidence: "母公司陶瓷加热器及先进陶瓷结构件为国内稀缺本土龙头", source: "2026H1 财报" }
+    - { pts: 2.0, evidence: "功能-结构一体模块 1H26 收入 1.722 亿(+8.98%)仍维持正增", source: "2026H1 附注" }
+  penalties:
+    - { pts: -2.5, evidence: "综合毛利率三连跳水：FY24 58.49% -> 9M26 42.94% -> Q3 单季跌穿 40% 至 38.41%", source: "2026Q3 财报" }
+    - { pts: -2.0, evidence: "73% 子公司集群成亏损黑洞（铠欣等 9M26 隐含亏 -5,419 万，少数股东权益跌成 -795 万）", source: "2026H1 附注 p27" }
+    - { pts: -1.5, evidence: "连续 6 年 FCF 为负(累计 -5.23 亿) + 库存商品跌价准备率高达 32.38%", source: "2026H1 PDF" }
+catalyst:
+  positives:
+    - { pts: 2.0, evidence: "拟收购沈阳晶润 66.69%(12 寸高纯石英件)推进复牌", source: "重组预案" }
+  penalties:
+    - { pts: -1.5, evidence: "PDF 原文 p28 明确 ESC 与超高纯碳化硅套件“尚未大批量量产”", source: "2026H1 p28" }
+    - { pts: -1.5, evidence: "2027-08-16 将迎超级天量首发解禁（2.89 亿股，占总股本 66.38%，流通盘扩 2.97 倍）", source: "2025AR 股东表" }
+    - { pts: -1.0, evidence: "铠欣尚未扭亏又双线推进晶润+霍克海默并购，整合与商誉风险倍增", source: "2026Q3 公告" }
+variant_view:
+  positives:
+    - { pts: 2.0, evidence: "12 寸先进陶瓷国产替代空间长期真实存在", source: "行业格局" }
+  penalties:
+    - { pts: -1.5, evidence: "现价 64.18 元隐含 73.3% 期权溢价(PE_TTM 142.8x)，中性 5 年 IRR -3.03%", source: "kema_v2 模型" }
+    - { pts: -0.5, evidence: "复牌首日暴跌 -18.2%，报告维持 RED / 0% 严禁接飞刀", source: "v2.0 裁决" }

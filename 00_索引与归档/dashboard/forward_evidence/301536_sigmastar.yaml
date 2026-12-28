@@ -1,0 +1,26 @@
+id: "sigmastar"
+code: "301536.SZ"
+name: "星宸科技"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/端侧AIoT/final/301536_星宸科技_企业称重与战略深度报告_20261227.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 5.0, evidence: "9M26 营收 45.75 亿(+111.2%)、扣非 14.08 亿(+755.9%)盈利登顶端侧六强第 1", source: "2026Q3 财报" }
+    - { pts: 3.5, evidence: "安防 IPC 视觉芯片全球第 1，切入机器人视觉、AI 眼镜 ISP 与车载激光雷达 SPAD-SoC", source: "2026H1 财报" }
+    - { pts: 2.5, evidence: "广义类现金 32.73 亿(广义净现金 +12.03 亿)、SBC 仅 2.78%、研发 100% 费用化", source: "v2.0 PDF 附注" }
+  penalties:
+    - { pts: -2.5, evidence: "9M26 毛利率飙至 57.81%(+23.7pct vs 23-25 稳态 34%-36%)，夹杂强烈合封存储涨价周期红利", source: "v2.0 去周期还原" }
+    - { pts: -2.0, evidence: "存货暴增 +242% 至 31.82 亿、负债率升至 47.18%(六强最高)、净现比仅 0.27", source: "2026Q3 财报" }
+catalyst:
+  positives:
+    - { pts: 2.0, evidence: "AI 眼镜视觉 SoC 已量产 + 收购富芮坤升级“感知+计算+连接”平台", source: "2026H1 公告" }
+  penalties:
+    - { pts: -2.0, evidence: "2027-03-28 迎 55.5% 首发限售股天量解禁（二股东 71% 质押），筹码冲击极强", source: "v2.0 PDF 附注" }
+    - { pts: -1.0, evidence: "Q3 陆股通单季暴卖 1,037 万股(套现 12.7 亿)，外资主力持续流出", source: "数据审计包" }
+variant_view:
+  positives:
+    - { pts: 3.5, evidence: "股价自高点 137 元回撤 -43.9%，表观 2027E PE 仅 13.75x(去周期稳态 ~27x)", source: "Wind 实测" }
+  penalties:
+    - { pts: -1.5, evidence: "前五大客户占比高达 88.16%(经销 93.15%)，且 1 亿参投江波龙深度绑定存储周期", source: "2025AR 附注" }
+    - { pts: -1.0, evidence: "12-25 暴跌 -9.53% 破位，严禁按表观 13.75x 接飞刀（严守 63-68 元去周期锚）", source: "v2.0 裁决" }

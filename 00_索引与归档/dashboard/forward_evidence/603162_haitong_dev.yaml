@@ -1,0 +1,25 @@
+id: "haitong_dev"
+code: "603162.SH"
+name: "海通发展"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "06_交通运输与航运/final/603162_海通发展_深度研究与客观定价_20261228.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 4.0, evidence: "控制运力 550 万 DWT、9M26 扣非 8.10 亿(+224.3%)，香港离岸主体免利得税", source: "2026H1/Q3 PDF" }
+    - { pts: 2.0, evidence: "全球干散货在手订单运力比仅 11%-15.7% 供给良性，存货零跌价、应收 99.8% 在 1 年内", source: "2026H1 PDF 附注" }
+  penalties:
+    - { pts: -2.5, evidence: "v2.0 附注纠偏：长期应付款藏 7.07 亿售后回租负债，真实净负债 14.75 亿翻近一倍", source: "2026H1 附注 48/Q3" }
+    - { pts: -1.5, evidence: "21.38 亿固定资产(占自营船队 ~42%+)已抵押或售后回租受限，下行期刚性偿付压力大", source: "2026H1 附注 p145" }
+catalyst:
+  positives:
+    - { pts: 2.0, evidence: "西芒杜铁矿长运距拉长吨海里需求 + 多用途重吊船(MPP)第二曲线拓展", source: "行业格局" }
+  penalties:
+    - { pts: -2.0, evidence: "BDI 3,248 高位拟定增 ≤20 亿买船（摊薄 +17%），属典型强周期高点扩产风险", source: "2026-09 公告" }
+    - { pts: -1.0, evidence: "2026-09-29 刚解禁 67.85% 首发限售股，叠加期权行权筹码供给压力大", source: "2026Q3 股东表" }
+variant_view:
+  positives:
+    - { pts: 1.5, evidence: "民营快鱼运营效率高，实控人零质押", source: "2026Q3 PDF" }
+  penalties:
+    - { pts: -2.0, evidence: "现价 9.98 元支付 2.66x PB(全球标杆太平洋航运仅 1.26x PB/6% 股息)，股息率仅 0.34%", source: "Wind 同业横比" }
+    - { pts: -1.0, evidence: "2031E 中性含息 IRR 仅 +0.20%(乐观也仅 +9.32%)，维持 T3 0% 观望", source: "haitong 模型" }

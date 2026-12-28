@@ -1,0 +1,25 @@
+id: "quectel"
+code: "603236.SH"
+name: "移远通信"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/端侧AIoT/final/603236_移远通信_企业称重与战略深度报告_20261227.md (v2.0 PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 4.5, evidence: "9M26 营收 237.99 亿(+33.1%)、Q3 单季扣非 6.35 亿(+161.0%)，毛利率跳升至 24.32%", source: "2026Q3 财报" }
+    - { pts: 3.0, evidence: "全球模组出货量第 1、客户极度分散(前五仅 20.39%)，端侧 AI 景气总风向标", source: "2025AR 附注" }
+  penalties:
+    - { pts: -2.5, evidence: "广义现金短债比仅 0.37x(13.18 亿现金 vs 35.52 亿短债)，资产负债率 66.89%", source: "2026Q3 财报" }
+    - { pts: -2.0, evidence: "直接材料占成本 94.03%，百亿存货(103.1 亿，75% 原材料)且 9M26 FCF -25.35 亿", source: "2026H1/Q3 PDF" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "Q3 股东户数骤降 -29.2%、陆股通爆买 760 万股、合同负债增 +81.7%", source: "2026Q3 季报" }
+  penalties:
+    - { pts: -1.5, evidence: "2026Q3 突发海外诉讼预计负债 7,736 万、营业外支出飙升至 8,573 万", source: "2026H1/Q3 附注" }
+    - { pts: -0.8, evidence: "2023 下行期扣非曾暴跌 -98.8% 归零，薄利集成模式极度脆弱", source: "Wind 历史" }
+variant_view:
+  positives:
+    - { pts: 3.0, evidence: "2027E PE 仅 12.77x(PE_TTM 5Y 1.73% 分位)，景气波段赔率存在弹性", source: "Wind 实测" }
+  penalties:
+    - { pts: -1.5, evidence: "境外营收占 52.8%(毛利高于境内)，对海外合规与专利诉讼高度敏感", source: "2025AR 附注" }
+    - { pts: -1.0, evidence: "报告定性 ORANGE / ≤5% 仅作景气晴雨表，不作长线复利核心底仓", source: "v2.0 裁决" }

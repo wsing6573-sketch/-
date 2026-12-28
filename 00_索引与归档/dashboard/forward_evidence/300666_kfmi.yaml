@@ -1,0 +1,26 @@
+id: "kfmi"
+code: "300666.SZ"
+name: "江丰电子"
+audit_status: "VERIFIED"
+audited_at: "2026-12-28"
+source_filing: "01_半导体与电子/半导体设备与材料/final/300666_江丰电子_深度研究与客观定价_2027.md (PDF 3/3)"
+leading_indicator:
+  positives:
+    - { pts: 4.5, evidence: "半导体精密零部件毛利率由 FY25 14.88% 暴力跃升 +9.1pct 至 1H26 23.97%，跨越爬坡亏损期", source: "2026H1 中报" }
+    - { pts: 3.5, evidence: "超高纯靶材绑定台积电/中芯国际，9M26 营收 44.65 亿(+35.7%)、OCF/扣非达 2.03x", source: "2026Q3 财报" }
+  penalties:
+    - { pts: -2.5, evidence: "极度重资产：固资 37.89 亿+在建 18.28 亿(合 56 亿+)，9M26 FCF -2.05 亿、ROIC 仅 7.16%", source: "2026Q3 财报" }
+    - { pts: -2.0, evidence: "9M26 归母 8.11 亿中 46.6%(3.78 亿)为非经常损益，真实扣非仅 4.33 亿", source: "2026Q3 财报" }
+catalyst:
+  positives:
+    - { pts: 2.5, evidence: "零部件业务盈利持续向 28%-30% 目标靠拢 + 全球晶圆厂稼动率提升", source: "2026H1 财报" }
+    - { pts: 1.0, evidence: "实控人姚力军技术背景深厚，国产替代核心平台地位稳固", source: "公司资料" }
+  penalties:
+    - { pts: -1.5, evidence: "18.28 亿在建工程转固后将带来沉重折旧消化压力", source: "2026Q3 财报" }
+    - { pts: -0.8, evidence: "有息负债达 29.42 亿，财务杠杆显著高于同行材料龙头", source: "2026Q3 财报" }
+variant_view:
+  positives:
+    - { pts: 2.5, evidence: "靶材+精密零部件双轮驱动，具备全球稀缺原厂配套资格", source: "v1.0 报告" }
+  penalties:
+    - { pts: -2.0, evidence: "现价 199.19 元对应 2027E PE 44.6x(六雄最贵)、EV/EBITDA 68.48x，中性 5 年 IRR 仅 +1.9%", source: "four_peers 模型" }
+    - { pts: -0.5, evidence: "较基准 SOTP ¥126.32 高估约 36.6%，缺乏安全边际", source: "four_peers 模型" }

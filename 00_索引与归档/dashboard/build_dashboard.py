@@ -191,6 +191,204 @@ def light_emoji(code: str) -> str:
     return {"GREEN": "🟢", "AMBER": "🟡", "SLATE": "⚪", "RED": "🔴", "BLACK": "⛔"}.get(code, "⚪")
 
 
+def compute_bubble_leaderboard(stocks: List[Dict[str, Any]], sectors: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """
+    动态活水池冒泡评分引擎（0–100 分）：
+    - 赔率与折价 35 分 + 向下安全垫与盈亏比 20 分 + 验真硬度 20 分 + 趋势与时效 15 分 + 组合稀缺性 10 分
+    - 防纸老虎门禁：未过 PDF 3/3 的标的不得直接冒泡挤走 L3 已穿透持仓，先入“待验真挑战席”
+    - 换仓滞回阈值：挑战者总分领先末位核心席位 >= 6.0 分才触发正式替换建议
+    """
+    def _clamp(v: float, lo: float = 0.0, hi: float = 100.0) -> float:
+        return max(lo, min(hi, v))
+
+    sec_name_map = {s["id"]: s["name"] for s in sectors}
+    CORE_8_IDS = {"zijin", "gfsec", "picc_pc", "siwei", "yunlv", "jchx", "weichai", "actions"}
+    LOW_CORR_SECTORS = {"pharma", "machinery", "semi_equip", "aiot", "analog"}
+    HURDLE_PTS = 6.0
+
+    for s in stocks:
+        c = s["computed"]
+        if s.get("is_t4_blacklist"):
+            c["bubble"] = {
+                "total_score": 0.0,
+                "odds_score": 0.0,
+                "floor_score": 0.0,
+                "audit_score": 0.0,
+                "trend_score": 0.0,
+                "diversify_score": 0.0,
+                "pdf_gate_pass": False,
+                "bubble_rank": 999,
+                "bubble_tier": "T4_ISOLATED",
+            }
+            continue
+
+        # 1. 赔率与折价 (0-35)
+        gap = c.get("buy_gap_pct")
+        if gap is None:
+            odds = 8.0
+        elif gap <= -5.0:
+            odds = 35.0
+        elif gap <= 0.0:
+            odds = 30.0 + (-gap / 5.0) * 5.0
+        elif gap <= 10.0:
+            odds = 22.0 + ((10.0 - gap) / 10.0) * 8.0
+        elif gap <= 25.0:
+            odds = 12.0 + ((25.0 - gap) / 15.0) * 10.0
+        elif gap <= 50.0:
+            odds = 4.0 + ((50.0 - gap) / 25.0) * 8.0
+        else:
+            odds = _clamp(4.0 - (gap - 50.0) / 25.0 * 4.0, 0.0, 4.0)
+
+        # 2. 向下安全垫与盈亏比 (0-20)
+        dd = c.get("downside_to_floor_pct")
+        if dd is None:
+            dd_pts = 3.0
+        else:
+            dd_abs = abs(dd)
+            if dd_abs <= 5.0:
+                dd_pts = 10.0
+            elif dd_abs >= 45.0:
+                dd_pts = 0.0
+            else:
+                dd_pts = (45.0 - dd_abs) / 40.0 * 10.0
+
+        rr = c.get("reward_risk_ratio")
+        if rr is None:
+            rr_pts = 3.0
+        elif rr >= 10.0:
+            rr_pts = 10.0
+        elif rr <= 0.5:
+            rr_pts = 0.0
+        else:
+            rr_pts = _clamp(rr / 10.0 * 10.0, 0.0, 10.0)
+        floor_sc = round(dd_pts + rr_pts, 1)
+
+        # 3. 验真硬度 (0-20)
+        pdf_cnt = (c.get("filings") or {}).get("present_count", 0)
+        ver_str = str(s.get("research_version") or "").lower()
+        is_v2 = ("v2" in ver_str) or ("v3" in ver_str)
+        if pdf_cnt >= 3 and is_v2:
+            audit_sc = 20.0
+        elif pdf_cnt >= 3:
+            audit_sc = 18.0
+        elif pdf_cnt == 2:
+            audit_sc = 14.0
+        elif pdf_cnt == 1:
+            audit_sc = 8.0
+        elif is_v2:
+            audit_sc = 6.0
+        else:
+            audit_sc = 2.0
+        pdf_gate_pass = pdf_cnt >= 3
+
+        # 4. 趋势与时效 (0-15)
+        ma_dev = c.get("ma20_dev_pct")
+        if ma_dev is None:
+            ma_pts = 3.0
+        elif ma_dev >= 0.0:
+            ma_pts = 10.0
+        elif ma_dev >= -5.0:
+            ma_pts = 7.0
+        elif ma_dev >= -10.0:
+            ma_pts = 4.0
+        else:
+            ma_pts = 1.0
+
+        lag = c.get("price_date_lag_days") or 0
+        if lag <= 3:
+            fresh_pts = 5.0
+        elif lag <= 7:
+            fresh_pts = 3.0
+        else:
+            fresh_pts = 1.0
+        trend_sc = round(ma_pts + fresh_pts, 1)
+
+        # 5. 组合稀缺性 (0-10)
+        sec_id = s.get("sector_id", "")
+        if sec_id in LOW_CORR_SECTORS:
+            div_sc = 9.0
+        elif sec_id == "nonbank":
+            div_sc = 6.0
+        else:
+            div_sc = 5.0
+
+        total = round(odds + floor_sc + audit_sc + trend_sc + div_sc, 1)
+        tier = "VERIFIED_POOL" if pdf_gate_pass else "CHALLENGER_NEED_PDF"
+        c["bubble"] = {
+            "total_score": total,
+            "odds_score": round(odds, 1),
+            "floor_score": floor_sc,
+            "audit_score": audit_sc,
+            "trend_score": trend_sc,
+            "diversify_score": div_sc,
+            "pdf_gate_pass": pdf_gate_pass,
+            "bubble_rank": 0,
+            "bubble_tier": tier,
+        }
+
+    # Global rank among non-T4
+    ranked = sorted(
+        [s for s in stocks if not s.get("is_t4_blacklist")],
+        key=lambda x: (-x["computed"]["bubble"]["total_score"], x["computed"]["buy_gap_pct"] if x["computed"]["buy_gap_pct"] is not None else 999.0),
+    )
+    for idx, s in enumerate(ranked, 1):
+        s["computed"]["bubble"]["bubble_rank"] = idx
+
+    verified_top = [s for s in ranked if s["computed"]["bubble"]["pdf_gate_pass"]][:10]
+    pending_pdf_top = [s for s in ranked if not s["computed"]["bubble"]["pdf_gate_pass"]][:6]
+
+    # Swap check: any verified NON-core stock beating the lowest verified Core-8 stock by >= HURDLE_PTS
+    core_verified = sorted(
+        [s for s in ranked if s["id"] in CORE_8_IDS and s["computed"]["bubble"]["pdf_gate_pass"]],
+        key=lambda x: x["computed"]["bubble"]["total_score"],
+    )
+    swap_signals = []
+    if core_verified:
+        weakest = core_verified[0]
+        weakest_sc = weakest["computed"]["bubble"]["total_score"]
+        for cand in verified_top:
+            if cand["id"] not in CORE_8_IDS:
+                delta = round(cand["computed"]["bubble"]["total_score"] - weakest_sc, 1)
+                if delta >= HURDLE_PTS:
+                    swap_signals.append({
+                        "in_name": cand["name"],
+                        "in_code": cand["computed"]["primary_code"],
+                        "in_score": cand["computed"]["bubble"]["total_score"],
+                        "out_name": weakest["name"],
+                        "out_code": weakest["computed"]["primary_code"],
+                        "out_score": weakest_sc,
+                        "delta": delta,
+                    })
+
+    def _pack(s: Dict[str, Any]) -> Dict[str, Any]:
+        b = s["computed"]["bubble"]
+        return {
+            "rank": b["bubble_rank"],
+            "id": s["id"],
+            "name": s["name"],
+            "code": s["computed"]["primary_code"],
+            "sector": sec_name_map.get(s["sector_id"], s["sector_id"]),
+            "in_core_8": s["id"] in CORE_8_IDS,
+            "pdf_count": (s["computed"].get("filings") or {}).get("present_count", 0),
+            "version": s.get("research_version", ""),
+            "total_score": b["total_score"],
+            "odds_score": b["odds_score"],
+            "floor_score": b["floor_score"],
+            "audit_score": b["audit_score"],
+            "trend_score": b["trend_score"],
+            "diversify_score": b["diversify_score"],
+            "buy_gap_pct": s["computed"]["buy_gap_pct"],
+            "light": s["computed"]["light"]["code"],
+        }
+
+    return {
+        "hurdle_pts": HURDLE_PTS,
+        "verified_top10": [_pack(s) for s in verified_top],
+        "challengers_need_pdf": [_pack(s) for s in pending_pdf_top],
+        "swap_signals": swap_signals,
+    }
+
+
 def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
     """Generate root 全库个股横比总表.md and 00_索引与归档/全库个股横比总表.csv from the exact same snapshot."""
     stocks = snapshot["stocks"]
@@ -251,6 +449,42 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
                 f"`{fmt_num(c['downside_to_floor_pct'], suffix='%', signed=True)}` | "
                 f"{fmt_num(c['base_upside_pct'], suffix='%', signed=True)}（{c['upside_brief']}） | {pdf_str} | "
                 f"{light_emoji(c['light']['code'])} {c['light']['label']} |"
+            )
+        lines.append("")
+
+    # Dynamic Bubble Leaderboard (活水池冒泡榜)
+    bubble = snapshot.get("bubble_leaderboard")
+    if bubble:
+        lines.append("## 零之二、活水池冒泡排行榜（防纸老虎门禁 `PDF 3/3` + 换仓滞回阈值 `≥ 6 分`）")
+        lines.append("")
+        if bubble.get("swap_signals"):
+            for sw in bubble["swap_signals"]:
+                lines.append(
+                    f"> **🔥 触发冒泡替换建议**：`{sw['in_name']}` (`{sw['in_code']}`，**{sw['in_score']} 分**) "
+                    f"领先核心末位 `{sw['out_name']}` (`{sw['out_code']}`，{sw['out_score']} 分) **`+{sw['delta']} 分`**（≥ {bubble['hurdle_pts']} 分阈值）"
+                )
+            lines.append("")
+        else:
+            lines.append(f"> 当前无非核心 `PDF 3/3` 标的领先核心末位达到 `+{bubble['hurdle_pts']} 分` 替换阈值，继续观察蓄势。")
+            lines.append("")
+        lines.append("### 1. 已穿透活水池 `Top 10`（`PDF 3/3` 正式在桌席位）")
+        lines.append("| 席位 | 标的 | 板块 | **冒泡总分** | 赔率(35) | 安全垫(20) | 验真(20) | 趋势时效(15) | 稀缺(10) | 距建仓价 | 核心8席 |")
+        lines.append("| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |")
+        for i, row in enumerate(bubble.get("verified_top10", []), 1):
+            c8 = "⭐" if row["in_core_8"] else "新挑战"
+            lines.append(
+                f"| {i} | **{row['name']}** (`{row['code']}`) | {row['sector']} | **`{row['total_score']:.1f}`** | "
+                f"{row['odds_score']:.1f} | {row['floor_score']:.1f} | {row['audit_score']:.1f} | "
+                f"{row['trend_score']:.1f} | {row['diversify_score']:.1f} | `{fmt_num(row['buy_gap_pct'], suffix='%', signed=True)}` | {c8} |"
+            )
+        lines.append("")
+        lines.append("### 2. 待验真挑战席（高分但缺 `PDF 3/3`，补齐后方可正式冒泡上桌）")
+        lines.append("| 全库排名 | 标的 | 板块 | **冒泡总分** | PDF | 验真得分 | 距建仓价 | 状态 |")
+        lines.append("| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |")
+        for row in bubble.get("challengers_need_pdf", []):
+            lines.append(
+                f"| #{row['rank']} | **{row['name']}** (`{row['code']}`) | {row['sector']} | **`{row['total_score']:.1f}`** | "
+                f"`{row['pdf_count']}/3` | {row['audit_score']:.1f}/20 | `{fmt_num(row['buy_gap_pct'], suffix='%', signed=True)}` | 待补PDF解锁 |"
             )
         lines.append("")
 
@@ -616,6 +850,8 @@ def build(check_only: bool = False) -> int:
         except Exception:
             upcoming_events.append({**ev, "days_left": None})
 
+    bubble_leaderboard = compute_bubble_leaderboard(enriched_stocks, sectors_out)
+
     snapshot = {
         "schema_version": registry.get("schema_version", "2.1"),
         "built_at": dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
@@ -624,6 +860,7 @@ def build(check_only: bool = False) -> int:
         "upcoming_events": upcoming_events,
         "sectors": sectors_out,
         "stocks": enriched_stocks,
+        "bubble_leaderboard": bubble_leaderboard,
         "alerts": alerts,
         "unregistered_final_reports": unregistered,
         "stats": {

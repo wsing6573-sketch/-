@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "built_at": "2026-12-28 06:58:59",
+  "built_at": "2026-12-28 11:51:34",
   "pilot_note": "v2.1 全库横比版（覆盖 8 大板块 43 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）",
   "macro_anchors": {
     "as_of": "2026-12-18",
@@ -294,7 +294,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 63.5,
+          "odds_score": 16.5,
+          "floor_score": 9.0,
+          "audit_score": 20.0,
+          "trend_score": 9.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 15,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -430,7 +441,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 44.8,
+          "odds_score": 5.5,
+          "floor_score": 4.3,
+          "audit_score": 20.0,
+          "trend_score": 6.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 27,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -556,7 +578,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 27.5,
+          "odds_score": 3.6,
+          "floor_score": 3.9,
+          "audit_score": 2.0,
+          "trend_score": 9.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 36,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -691,7 +724,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 35.7,
+          "odds_score": 0.0,
+          "floor_score": 0.7,
+          "audit_score": 18.0,
+          "trend_score": 8.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 34,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -817,7 +861,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 19.4,
+          "odds_score": 0.3,
+          "floor_score": 0.1,
+          "audit_score": 2.0,
+          "trend_score": 8.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 40,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -943,7 +998,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 19.0,
+          "odds_score": 0.0,
+          "floor_score": 0.0,
+          "audit_score": 2.0,
+          "trend_score": 8.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 41,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -1078,7 +1144,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 74.4,
+          "odds_score": 35.0,
+          "floor_score": 1.4,
+          "audit_score": 20.0,
+          "trend_score": 9.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 6,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -1213,7 +1290,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 41.9,
+          "odds_score": 6.4,
+          "floor_score": 0.5,
+          "audit_score": 20.0,
+          "trend_score": 6.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 28,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -1348,7 +1436,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 38.0,
+          "odds_score": 0.0,
+          "floor_score": 3.0,
+          "audit_score": 20.0,
+          "trend_score": 6.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 31,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -1483,7 +1582,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 38.0,
+          "odds_score": 0.0,
+          "floor_score": 3.0,
+          "audit_score": 20.0,
+          "trend_score": 6.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 32,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -1609,7 +1719,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 20.0,
+          "odds_score": 0.0,
+          "floor_score": 3.0,
+          "audit_score": 2.0,
+          "trend_score": 6.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 39,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -1745,7 +1866,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 59.1,
+          "odds_score": 12.0,
+          "floor_score": 6.1,
+          "audit_score": 20.0,
+          "trend_score": 12.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 21,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -1880,7 +2012,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 69.2,
+          "odds_score": 22.6,
+          "floor_score": 8.6,
+          "audit_score": 20.0,
+          "trend_score": 9.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 9,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -2019,7 +2162,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 82.1,
+          "odds_score": 25.0,
+          "floor_score": 16.1,
+          "audit_score": 20.0,
+          "trend_score": 12.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 2,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -2154,7 +2308,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 75.7,
+          "odds_score": 24.6,
+          "floor_score": 10.1,
+          "audit_score": 20.0,
+          "trend_score": 12.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 4,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -2289,7 +2454,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 67.2,
+          "odds_score": 22.2,
+          "floor_score": 7.0,
+          "audit_score": 20.0,
+          "trend_score": 9.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 13,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -2424,7 +2600,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 57.2,
+          "odds_score": 20.0,
+          "floor_score": 2.2,
+          "audit_score": 20.0,
+          "trend_score": 6.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 23,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -2559,7 +2746,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 58.9,
+          "odds_score": 19.7,
+          "floor_score": 4.2,
+          "audit_score": 20.0,
+          "trend_score": 6.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 22,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -2694,7 +2892,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 53.7,
+          "odds_score": 11.8,
+          "floor_score": 4.9,
+          "audit_score": 20.0,
+          "trend_score": 8.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 25,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -2829,7 +3038,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 67.3,
+          "odds_score": 18.7,
+          "floor_score": 7.6,
+          "audit_score": 20.0,
+          "trend_score": 12.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 12,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -2956,7 +3176,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 39.0,
+          "odds_score": 15.6,
+          "floor_score": 6.4,
+          "audit_score": 2.0,
+          "trend_score": 6.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 30,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -3082,7 +3313,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 0.0,
+          "odds_score": 0.0,
+          "floor_score": 0.0,
+          "audit_score": 0.0,
+          "trend_score": 0.0,
+          "diversify_score": 0.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 999,
+          "bubble_tier": "T4_ISOLATED"
+        }
       }
     },
     {
@@ -3229,7 +3471,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 74.7,
+          "odds_score": 30.6,
+          "floor_score": 7.1,
+          "audit_score": 20.0,
+          "trend_score": 12.0,
+          "diversify_score": 5.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 5,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -3380,7 +3633,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 9
+        "price_date_lag_days": 9,
+        "bubble": {
+          "total_score": 68.7,
+          "odds_score": 30.0,
+          "floor_score": 8.7,
+          "audit_score": 14.0,
+          "trend_score": 11.0,
+          "diversify_score": 5.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 10,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -3527,7 +3791,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 0
+        "price_date_lag_days": 0,
+        "bubble": {
+          "total_score": 86.3,
+          "odds_score": 29.8,
+          "floor_score": 19.5,
+          "audit_score": 20.0,
+          "trend_score": 12.0,
+          "diversify_score": 5.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 1,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -3680,7 +3955,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 72.7,
+          "odds_score": 22.9,
+          "floor_score": 9.8,
+          "audit_score": 20.0,
+          "trend_score": 15.0,
+          "diversify_score": 5.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 7,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -3824,7 +4110,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 63.6,
+          "odds_score": 14.9,
+          "floor_score": 8.7,
+          "audit_score": 20.0,
+          "trend_score": 15.0,
+          "diversify_score": 5.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 14,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -3930,7 +4227,18 @@
           "total_expected": 3,
           "all_matched_count": 2
         },
-        "price_date_lag_days": 4
+        "price_date_lag_days": 4,
+        "bubble": {
+          "total_score": 61.1,
+          "odds_score": 29.1,
+          "floor_score": 6.0,
+          "audit_score": 14.0,
+          "trend_score": 7.0,
+          "diversify_score": 5.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 17,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -4064,7 +4372,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 28.2,
+          "odds_score": 5.0,
+          "floor_score": 1.2,
+          "audit_score": 2.0,
+          "trend_score": 15.0,
+          "diversify_score": 5.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 35,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -4197,7 +4516,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 22.0,
+          "odds_score": 0.0,
+          "floor_score": 3.0,
+          "audit_score": 2.0,
+          "trend_score": 12.0,
+          "diversify_score": 5.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 38,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -4331,7 +4661,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 23.5,
+          "odds_score": 1.5,
+          "floor_score": 0.0,
+          "audit_score": 2.0,
+          "trend_score": 15.0,
+          "diversify_score": 5.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 37,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -4429,7 +4770,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 9
+        "price_date_lag_days": 9,
+        "bubble": {
+          "total_score": 0.0,
+          "odds_score": 0.0,
+          "floor_score": 0.0,
+          "audit_score": 0.0,
+          "trend_score": 0.0,
+          "diversify_score": 0.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 999,
+          "bubble_tier": "T4_ISOLATED"
+        }
       }
     },
     {
@@ -4571,7 +4923,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 9
+        "price_date_lag_days": 9,
+        "bubble": {
+          "total_score": 68.5,
+          "odds_score": 30.0,
+          "floor_score": 15.5,
+          "audit_score": 6.0,
+          "trend_score": 11.0,
+          "diversify_score": 6.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 11,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -4707,7 +5070,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 59.2,
+          "odds_score": 29.0,
+          "floor_score": 10.2,
+          "audit_score": 2.0,
+          "trend_score": 12.0,
+          "diversify_score": 6.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 20,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -4846,7 +5220,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 9
+        "price_date_lag_days": 9,
+        "bubble": {
+          "total_score": 72.1,
+          "odds_score": 32.1,
+          "floor_score": 20.0,
+          "audit_score": 6.0,
+          "trend_score": 8.0,
+          "diversify_score": 6.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 8,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -4978,7 +5363,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 3
+        "price_date_lag_days": 3,
+        "bubble": {
+          "total_score": 59.9,
+          "odds_score": 27.6,
+          "floor_score": 12.3,
+          "audit_score": 2.0,
+          "trend_score": 12.0,
+          "diversify_score": 6.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 19,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -5119,7 +5515,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 51.6,
+          "odds_score": 27.3,
+          "floor_score": 4.3,
+          "audit_score": 2.0,
+          "trend_score": 12.0,
+          "diversify_score": 6.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 26,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -5251,7 +5658,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 54.0,
+          "odds_score": 26.2,
+          "floor_score": 7.8,
+          "audit_score": 2.0,
+          "trend_score": 12.0,
+          "diversify_score": 6.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 24,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -5376,7 +5794,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 5
+        "price_date_lag_days": 5,
+        "bubble": {
+          "total_score": 60.4,
+          "odds_score": 31.8,
+          "floor_score": 11.6,
+          "audit_score": 2.0,
+          "trend_score": 6.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 18,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -5501,7 +5930,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 5
+        "price_date_lag_days": 5,
+        "bubble": {
+          "total_score": 36.7,
+          "odds_score": 16.7,
+          "floor_score": 3.0,
+          "audit_score": 2.0,
+          "trend_score": 6.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 33,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -5641,7 +6081,18 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 62.1,
+          "odds_score": 29.4,
+          "floor_score": 9.7,
+          "audit_score": 2.0,
+          "trend_score": 12.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": false,
+          "bubble_rank": 16,
+          "bubble_tier": "CHALLENGER_NEED_PDF"
+        }
       }
     },
     {
@@ -5782,7 +6233,18 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 81.9,
+          "odds_score": 27.8,
+          "floor_score": 10.1,
+          "audit_score": 20.0,
+          "trend_score": 15.0,
+          "diversify_score": 9.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 3,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     },
     {
@@ -5925,10 +6387,317 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 2
+        "price_date_lag_days": 2,
+        "bubble": {
+          "total_score": 40.1,
+          "odds_score": 0.1,
+          "floor_score": 3.0,
+          "audit_score": 20.0,
+          "trend_score": 12.0,
+          "diversify_score": 5.0,
+          "pdf_gate_pass": true,
+          "bubble_rank": 29,
+          "bubble_tier": "VERIFIED_POOL"
+        }
       }
     }
   ],
+  "bubble_leaderboard": {
+    "hurdle_pts": 6.0,
+    "verified_top10": [
+      {
+        "rank": 1,
+        "id": "jchx",
+        "name": "金诚信",
+        "code": "603979.SH",
+        "sector": "有色与资源（铜/铝/金/稀土）",
+        "in_core_8": true,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 86.3,
+        "odds_score": 29.8,
+        "floor_score": 19.5,
+        "audit_score": 20.0,
+        "trend_score": 12.0,
+        "diversify_score": 5.0,
+        "buy_gap_pct": 0.3,
+        "light": "AMBER"
+      },
+      {
+        "rank": 2,
+        "id": "actions",
+        "name": "炬芯科技",
+        "code": "688049.SH",
+        "sector": "端侧 AIoT",
+        "in_core_8": true,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 82.1,
+        "odds_score": 25.0,
+        "floor_score": 16.1,
+        "audit_score": 20.0,
+        "trend_score": 12.0,
+        "diversify_score": 9.0,
+        "buy_gap_pct": 6.3,
+        "light": "AMBER"
+      },
+      {
+        "rank": 3,
+        "id": "siwei",
+        "name": "思维列控",
+        "code": "603508.SH",
+        "sector": "高端装备与机械",
+        "in_core_8": true,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 81.9,
+        "odds_score": 27.8,
+        "floor_score": 10.1,
+        "audit_score": 20.0,
+        "trend_score": 15.0,
+        "diversify_score": 9.0,
+        "buy_gap_pct": 2.7,
+        "light": "GREEN"
+      },
+      {
+        "rank": 4,
+        "id": "amlogic",
+        "name": "晶晨股份",
+        "code": "688099.SH",
+        "sector": "端侧 AIoT",
+        "in_core_8": false,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 75.7,
+        "odds_score": 24.6,
+        "floor_score": 10.1,
+        "audit_score": 20.0,
+        "trend_score": 12.0,
+        "diversify_score": 9.0,
+        "buy_gap_pct": 6.8,
+        "light": "AMBER"
+      },
+      {
+        "rank": 5,
+        "id": "yunlv",
+        "name": "云铝股份",
+        "code": "000807.SZ",
+        "sector": "有色与资源（铜/铝/金/稀土）",
+        "in_core_8": true,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 74.7,
+        "odds_score": 30.6,
+        "floor_score": 7.1,
+        "audit_score": 20.0,
+        "trend_score": 12.0,
+        "diversify_score": 5.0,
+        "buy_gap_pct": -0.6,
+        "light": "AMBER"
+      },
+      {
+        "rank": 6,
+        "id": "yingjie",
+        "name": "英杰电气",
+        "code": "300820.SZ",
+        "sector": "半导体设备与材料",
+        "in_core_8": false,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 74.4,
+        "odds_score": 35.0,
+        "floor_score": 1.4,
+        "audit_score": 20.0,
+        "trend_score": 9.0,
+        "diversify_score": 9.0,
+        "buy_gap_pct": -7.1,
+        "light": "AMBER"
+      },
+      {
+        "rank": 7,
+        "id": "cmoc",
+        "name": "洛阳钼业",
+        "code": "603993.SH",
+        "sector": "有色与资源（铜/铝/金/稀土）",
+        "in_core_8": false,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 72.7,
+        "odds_score": 22.9,
+        "floor_score": 9.8,
+        "audit_score": 20.0,
+        "trend_score": 15.0,
+        "diversify_score": 5.0,
+        "buy_gap_pct": 8.9,
+        "light": "AMBER"
+      },
+      {
+        "rank": 9,
+        "id": "rockchip",
+        "name": "瑞芯微",
+        "code": "603893.SH",
+        "sector": "端侧 AIoT",
+        "in_core_8": false,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 69.2,
+        "odds_score": 22.6,
+        "floor_score": 8.6,
+        "audit_score": 20.0,
+        "trend_score": 9.0,
+        "diversify_score": 9.0,
+        "buy_gap_pct": 9.3,
+        "light": "AMBER"
+      },
+      {
+        "rank": 12,
+        "id": "sgmicro",
+        "name": "圣邦股份",
+        "code": "300661.SZ",
+        "sector": "模拟 IC 设计",
+        "in_core_8": false,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 67.3,
+        "odds_score": 18.7,
+        "floor_score": 7.6,
+        "audit_score": 20.0,
+        "trend_score": 12.0,
+        "diversify_score": 9.0,
+        "buy_gap_pct": 15.0,
+        "light": "SLATE"
+      },
+      {
+        "rank": 13,
+        "id": "asr",
+        "name": "翱捷科技",
+        "code": "688220.SH",
+        "sector": "端侧 AIoT",
+        "in_core_8": false,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "total_score": 67.2,
+        "odds_score": 22.2,
+        "floor_score": 7.0,
+        "audit_score": 20.0,
+        "trend_score": 9.0,
+        "diversify_score": 9.0,
+        "buy_gap_pct": 9.7,
+        "light": "AMBER"
+      }
+    ],
+    "challengers_need_pdf": [
+      {
+        "rank": 8,
+        "id": "pingan",
+        "name": "中国平安",
+        "code": "601318.SH",
+        "sector": "非银金融",
+        "in_core_8": false,
+        "pdf_count": 0,
+        "version": "v2.2",
+        "total_score": 72.1,
+        "odds_score": 32.1,
+        "floor_score": 20.0,
+        "audit_score": 6.0,
+        "trend_score": 8.0,
+        "diversify_score": 6.0,
+        "buy_gap_pct": -2.1,
+        "light": "AMBER"
+      },
+      {
+        "rank": 10,
+        "id": "zijin",
+        "name": "紫金矿业",
+        "code": "601899.SH",
+        "sector": "有色与资源（铜/铝/金/稀土）",
+        "in_core_8": true,
+        "pdf_count": 2,
+        "version": "v2.0",
+        "total_score": 68.7,
+        "odds_score": 30.0,
+        "floor_score": 8.7,
+        "audit_score": 14.0,
+        "trend_score": 11.0,
+        "diversify_score": 5.0,
+        "buy_gap_pct": 0.0,
+        "light": "GREEN"
+      },
+      {
+        "rank": 11,
+        "id": "gfsec",
+        "name": "广发证券",
+        "code": "01776.HK",
+        "sector": "非银金融",
+        "in_core_8": true,
+        "pdf_count": 0,
+        "version": "v2.2",
+        "total_score": 68.5,
+        "odds_score": 30.0,
+        "floor_score": 15.5,
+        "audit_score": 6.0,
+        "trend_score": 11.0,
+        "diversify_score": 6.0,
+        "buy_gap_pct": 0.0,
+        "light": "GREEN"
+      },
+      {
+        "rank": 16,
+        "id": "weichai",
+        "name": "潍柴动力",
+        "code": "000338.SZ",
+        "sector": "高端装备与机械",
+        "in_core_8": true,
+        "pdf_count": 0,
+        "version": "v1.0",
+        "total_score": 62.1,
+        "odds_score": 29.4,
+        "floor_score": 9.7,
+        "audit_score": 2.0,
+        "trend_score": 12.0,
+        "diversify_score": 9.0,
+        "buy_gap_pct": 0.8,
+        "light": "AMBER"
+      },
+      {
+        "rank": 17,
+        "id": "chifeng",
+        "name": "赤峰黄金",
+        "code": "600988.SH",
+        "sector": "有色与资源（铜/铝/金/稀土）",
+        "in_core_8": false,
+        "pdf_count": 2,
+        "version": "v3.0",
+        "total_score": 61.1,
+        "odds_score": 29.1,
+        "floor_score": 6.0,
+        "audit_score": 14.0,
+        "trend_score": 7.0,
+        "diversify_score": 5.0,
+        "buy_gap_pct": 1.1,
+        "light": "AMBER"
+      },
+      {
+        "rank": 18,
+        "id": "jiuzhou",
+        "name": "九洲药业",
+        "code": "603456.SH",
+        "sector": "医药生物",
+        "in_core_8": false,
+        "pdf_count": 0,
+        "version": "v1.0",
+        "total_score": 60.4,
+        "odds_score": 31.8,
+        "floor_score": 11.6,
+        "audit_score": 2.0,
+        "trend_score": 6.0,
+        "diversify_score": 9.0,
+        "buy_gap_pct": -1.8,
+        "light": "AMBER"
+      }
+    ],
+    "swap_signals": []
+  },
   "alerts": [
     {
       "type": "price_date_tear",
@@ -5948,6 +6717,7 @@
     "03_有色与资源/铜/final/2027_黄金与铜联合配置切换剧本.md",
     "03_有色与资源/黄金/final/2027_黄金股历史情景回测与压力校验报告.md",
     "03_有色与资源/小金属与稀土/final/稀土行业与北方稀土深度专题_20261224.md",
+    "07_国防军工与航空航天/final/002389_航天彩虹_深度研究与客观定价_20261228.md",
     "04_非银金融/final/2027_非银金融_历史情景回测与压力测试报告.md",
     "04_非银金融/final/海外日欧低利率20年非银金融跨国样本外实证对照_v1.0.md",
     "04_非银金融/final/非银金融顶级买方实战手册与分析框架_v1.0.md"

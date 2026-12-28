@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "built_at": "2026-12-28 21:58:30",
+  "built_at": "2026-12-28 22:06:22",
   "pilot_note": "v2.1 全库横比版（覆盖 9 大板块 45 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）（2026-12-28 起按指令：当前仅纳入 A 股口径，纯港股中国财险 02328.HK 已归档至 archived_hk_only.yaml）",
   "macro_anchors": {
     "as_of": "2026-12-18",
@@ -87,7 +87,7 @@
       "summary": "11 家标的完成定量称重：英杰电气（v2.0）唯一跌穿 12% 击球线（IRR +13.7%），菲利华贴线待右侧，其余 9 家仍偏贵透支。",
       "total_count": 11,
       "green_count": 0,
-      "amber_count": 2
+      "amber_count": 1
     },
     {
       "id": "aiot",
@@ -116,8 +116,8 @@
       "cycle_tone": "caution",
       "summary": "铜铝核心龙头已完成 v2.0 附注穿透：云铝/金诚信/紫金/洛钼赔率突出，铜陵有色 T4 排雷隔离。",
       "total_count": 11,
-      "green_count": 2,
-      "amber_count": 4
+      "green_count": 1,
+      "amber_count": 3
     },
     {
       "id": "nonbank",
@@ -200,7 +200,7 @@
         "buy_price_primary": 49.82,
         "buy_price_secondary": 56.86,
         "buy_label": "15% IRR 买价 ¥49.82（12% 线 ¥56.86）",
-        "valuation_met": true,
+        "valuation_met": false,
         "valuation_note": "现价紧贴 12% IRR 线（¥56.86）及 DCF 基准（¥56.72）",
         "t5_target_date": "2031-12-31",
         "target_horizon": "2031E",
@@ -295,9 +295,9 @@
           }
         },
         "light": {
-          "code": "AMBER",
-          "label": "估值便宜·等趋势/事件",
-          "reason": "估值已具安全垫，但破 MA20（-9.3%）"
+          "code": "SLATE",
+          "label": "观察等待",
+          "reason": "基本面优质但尚未到左侧击球区或右侧放量确认位"
         },
         "upside_brief": "5年IRR +11.2%",
         "upside_sub": "空间 +70.2%",
@@ -340,7 +340,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-9.3%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 14,
+          "bubble_rank": 13,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -496,7 +496,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-10.3%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 22,
+          "bubble_rank": 23,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -659,9 +659,9 @@
           "market": "A",
           "code": "300666.SZ",
           "currency": "CNY",
-          "price": 199.19,
-          "ma20": null,
-          "price_date": "2026-12-25",
+          "price": 205.38,
+          "ma20": 223.16,
+          "price_date": "2026-12-28",
           "price_source": "Wind实测"
         }
       ],
@@ -721,43 +721,43 @@
         "primary_market": "A",
         "currency": "CNY",
         "currency_symbol": "¥",
-        "current_price": 199.19,
-        "ma20": null,
-        "ma20_dev_pct": null,
-        "price_date": "2026-12-25",
+        "current_price": 205.38,
+        "ma20": 223.16,
+        "ma20_dev_pct": -7.97,
+        "price_date": "2026-12-28",
         "price_source": "Wind实测",
-        "buy_gap_pct": 83.3,
-        "downside_to_floor_pct": -42.4,
+        "buy_gap_pct": 89.0,
+        "downside_to_floor_pct": -44.1,
         "base_target_price": 218.57,
-        "base_upside_pct": 9.7,
-        "reward_risk_ratio": 0.23,
+        "base_upside_pct": 6.4,
+        "reward_risk_ratio": 0.15,
         "scenarios": {
           "bear": {
             "target_price": 114.79,
             "label": "靶材竞争/零部件爬坡慢",
-            "irr_pct": -10.41,
-            "upside_pct": -42.4
+            "irr_pct": -10.97,
+            "upside_pct": -44.1
           },
           "base": {
             "target_price": 218.57,
             "label": "全球靶材前三+国产零部件放量",
-            "irr_pct": 1.87,
-            "upside_pct": 9.7
+            "irr_pct": 1.25,
+            "upside_pct": 6.4
           },
           "bull": {
             "target_price": 367.7,
             "label": "零部件利润率跃升+全球突破",
-            "irr_pct": 13.0,
-            "upside_pct": 84.6
+            "irr_pct": 12.33,
+            "upside_pct": 79.0
           }
         },
         "light": {
           "code": "RED",
           "label": "偏贵透支",
-          "reason": "现价高出主建仓锚 +83.3%，等待估值消化"
+          "reason": "现价高出主建仓锚 +89.0%，等待估值消化"
         },
-        "upside_brief": "5年IRR +1.9%",
-        "upside_sub": "空间 +9.7%",
+        "upside_brief": "5年IRR +1.2%",
+        "upside_sub": "空间 +6.4%",
         "drift_warning": null,
         "assumption_stale": false,
         "filings": {
@@ -779,13 +779,13 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 3,
+        "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 28.1,
-          "defense_score": 18.4,
+          "total_score": 27.8,
+          "defense_score": 18.1,
           "forward_score": 9.7,
           "odds_score": 0.0,
-          "floor_score": 0.4,
+          "floor_score": 0.1,
           "audit_score": 18.0,
           "leading_score": 3.5,
           "catalyst_score": 1.2,
@@ -795,7 +795,7 @@
           "forward_audit_status": "VERIFIED",
           "price_stale": false,
           "pool_name": "科技成长阿尔法池",
-          "timing_gate": "待补MA20",
+          "timing_gate": "破MA20 (-8.0%)",
           "pdf_gate_pass": true,
           "bubble_rank": 33,
           "bubble_tier": "VERIFIED_POOL"
@@ -814,9 +814,9 @@
           "market": "A",
           "code": "603650.SH",
           "currency": "CNY",
-          "price": 48.8,
-          "ma20": null,
-          "price_date": "2026-12-25",
+          "price": 49.26,
+          "ma20": 49.49,
+          "price_date": "2026-12-28",
           "price_source": "Wind实测"
         }
       ],
@@ -876,43 +876,43 @@
         "primary_market": "A",
         "currency": "CNY",
         "currency_symbol": "¥",
-        "current_price": 48.8,
-        "ma20": null,
-        "ma20_dev_pct": null,
-        "price_date": "2026-12-25",
+        "current_price": 49.26,
+        "ma20": 49.49,
+        "ma20_dev_pct": -0.46,
+        "price_date": "2026-12-28",
         "price_source": "Wind实测",
-        "buy_gap_pct": 73.4,
-        "downside_to_floor_pct": -44.6,
+        "buy_gap_pct": 75.1,
+        "downside_to_floor_pct": -45.1,
         "base_target_price": 56.6,
-        "base_upside_pct": 16.0,
-        "reward_risk_ratio": 0.36,
+        "base_upside_pct": 14.9,
+        "reward_risk_ratio": 0.33,
         "scenarios": {
           "bear": {
             "target_price": 27.03,
             "label": "ArF放量慢/橡胶承压",
-            "irr_pct": -11.11,
-            "upside_pct": -44.6
+            "irr_pct": -11.29,
+            "upside_pct": -45.1
           },
           "base": {
             "target_price": 56.6,
             "label": "国内光刻胶龙头+稳态橡胶",
-            "irr_pct": 3.0,
-            "upside_pct": 16.0
+            "irr_pct": 2.81,
+            "upside_pct": 14.9
           },
           "bull": {
             "target_price": 97.91,
             "label": "ArF高端光刻胶全面放量",
-            "irr_pct": 14.89,
-            "upside_pct": 100.6
+            "irr_pct": 14.7,
+            "upside_pct": 98.8
           }
         },
         "light": {
           "code": "RED",
           "label": "偏贵透支",
-          "reason": "现价高出主建仓锚 +73.4%，等待估值消化"
+          "reason": "现价高出主建仓锚 +75.1%，等待估值消化"
         },
-        "upside_brief": "5年IRR +3.0%",
-        "upside_sub": "空间 +16.0%",
+        "upside_brief": "5年IRR +2.8%",
+        "upside_sub": "空间 +14.9%",
         "drift_warning": null,
         "assumption_stale": false,
         "filings": {
@@ -925,13 +925,13 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 3,
+        "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 21.3,
-          "defense_score": 2.3,
+          "total_score": 21.0,
+          "defense_score": 2.0,
           "forward_score": 19.0,
-          "odds_score": 0.2,
-          "floor_score": 0.1,
+          "odds_score": 0.0,
+          "floor_score": 0.0,
           "audit_score": 2.0,
           "leading_score": 6.0,
           "catalyst_score": 3.0,
@@ -941,9 +941,9 @@
           "forward_audit_status": "MISSING",
           "price_stale": false,
           "pool_name": "科技成长阿尔法池",
-          "timing_gate": "待补MA20",
+          "timing_gate": "贴近MA20 (-0.5%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 39,
+          "bubble_rank": 40,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -960,9 +960,9 @@
           "market": "A",
           "code": "688545.SH",
           "currency": "CNY",
-          "price": 54.15,
-          "ma20": null,
-          "price_date": "2026-12-25",
+          "price": 53.47,
+          "ma20": 61.11,
+          "price_date": "2026-12-28",
           "price_source": "Wind实测"
         }
       ],
@@ -1022,43 +1022,43 @@
         "primary_market": "A",
         "currency": "CNY",
         "currency_symbol": "¥",
-        "current_price": 54.15,
-        "ma20": null,
-        "ma20_dev_pct": null,
-        "price_date": "2026-12-25",
+        "current_price": 53.47,
+        "ma20": 61.11,
+        "ma20_dev_pct": -12.5,
+        "price_date": "2026-12-28",
         "price_source": "Wind实测",
-        "buy_gap_pct": 75.6,
-        "downside_to_floor_pct": -45.7,
+        "buy_gap_pct": 73.4,
+        "downside_to_floor_pct": -45.0,
         "base_target_price": 62.03,
-        "base_upside_pct": 14.6,
-        "reward_risk_ratio": 0.32,
+        "base_upside_pct": 16.0,
+        "reward_risk_ratio": 0.36,
         "scenarios": {
           "bear": {
             "target_price": 29.4,
             "label": "大宗湿化学品价格承压",
-            "irr_pct": -11.46,
-            "upside_pct": -45.7
+            "irr_pct": -11.26,
+            "upside_pct": -45.0
           },
           "base": {
             "target_price": 62.03,
             "label": "电子级磷酸/硫酸龙头+功能液放量",
-            "irr_pct": 2.75,
-            "upside_pct": 14.6
+            "irr_pct": 3.01,
+            "upside_pct": 16.0
           },
           "bull": {
             "target_price": 108.33,
             "label": "先进制程全面替代",
-            "irr_pct": 14.83,
-            "upside_pct": 100.1
+            "irr_pct": 15.14,
+            "upside_pct": 102.6
           }
         },
         "light": {
           "code": "RED",
           "label": "偏贵透支",
-          "reason": "现价高出主建仓锚 +75.6%，等待估值消化"
+          "reason": "现价高出主建仓锚 +73.4%，等待估值消化"
         },
-        "upside_brief": "5年IRR +2.8%",
-        "upside_sub": "空间 +14.6%",
+        "upside_brief": "5年IRR +3.0%",
+        "upside_sub": "空间 +16.0%",
         "drift_warning": null,
         "assumption_stale": false,
         "filings": {
@@ -1071,12 +1071,12 @@
           "total_expected": 3,
           "all_matched_count": 0
         },
-        "price_date_lag_days": 3,
+        "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 21.0,
-          "defense_score": 2.0,
+          "total_score": 21.2,
+          "defense_score": 2.2,
           "forward_score": 19.0,
-          "odds_score": 0.0,
+          "odds_score": 0.2,
           "floor_score": 0.0,
           "audit_score": 2.0,
           "leading_score": 6.0,
@@ -1087,9 +1087,9 @@
           "forward_audit_status": "MISSING",
           "price_stale": false,
           "pool_name": "科技成长阿尔法池",
-          "timing_gate": "待补MA20",
+          "timing_gate": "破MA20 (-12.5%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 40,
+          "bubble_rank": 39,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -1441,7 +1441,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-12.4%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 25,
+          "bubble_rank": 26,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -2071,7 +2071,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "贴近MA20 (-3.5%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 19,
+          "bubble_rank": 18,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -2244,7 +2244,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-6.1%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 11,
+          "bubble_rank": 10,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -2756,7 +2756,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-9.9%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 12,
+          "bubble_rank": 11,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3066,7 +3066,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-12.3%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 24,
+          "bubble_rank": 25,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3083,9 +3083,9 @@
           "market": "A",
           "code": "688608.SH",
           "currency": "CNY",
-          "price": 123.0,
-          "ma20": null,
-          "price_date": "2026-12-25",
+          "price": 116.45,
+          "ma20": 120.81,
+          "price_date": "2026-12-28",
           "price_source": "Wind实测"
         }
       ],
@@ -3145,40 +3145,40 @@
         "primary_market": "A",
         "currency": "CNY",
         "currency_symbol": "¥",
-        "current_price": 123.0,
-        "ma20": null,
-        "ma20_dev_pct": null,
-        "price_date": "2026-12-25",
+        "current_price": 116.45,
+        "ma20": 120.81,
+        "ma20_dev_pct": -3.61,
+        "price_date": "2026-12-28",
         "price_source": "Wind实测",
-        "buy_gap_pct": 25.5,
-        "downside_to_floor_pct": -36.6,
+        "buy_gap_pct": 18.8,
+        "downside_to_floor_pct": -33.0,
         "base_target_price": 248.39,
-        "base_upside_pct": 101.9,
-        "reward_risk_ratio": 2.78,
+        "base_upside_pct": 113.3,
+        "reward_risk_ratio": 3.43,
         "scenarios": {
           "bear": {
             "target_price": 78.0,
             "label": "大客户份额下滑/拐点推迟",
-            "irr_pct": -8.68,
-            "upside_pct": -36.6
+            "irr_pct": -7.69,
+            "upside_pct": -33.0
           },
           "base": {
             "target_price": 248.39,
             "label": "四态幂律概率加权期望（+15.09% IRR）",
-            "irr_pct": 15.04,
-            "upside_pct": 101.9
+            "irr_pct": 16.33,
+            "upside_pct": 113.3
           },
           "bull": {
             "target_price": 248.39,
             "label": "6nm BES6100 + AI眼镜爆发",
-            "irr_pct": 15.04,
-            "upside_pct": 101.9
+            "irr_pct": 16.33,
+            "upside_pct": 113.3
           }
         },
         "light": {
-          "code": "RED",
-          "label": "偏贵透支",
-          "reason": "现价高出主建仓锚 +25.5%，等待估值消化"
+          "code": "SLATE",
+          "label": "观察等待",
+          "reason": "基本面优质但尚未到左侧击球区或右侧放量确认位"
         },
         "upside_brief": "幂律 +15.1%/年",
         "upside_sub": "赔率比 6.89x",
@@ -3203,13 +3203,13 @@
           "total_expected": 3,
           "all_matched_count": 3
         },
-        "price_date_lag_days": 3,
+        "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 44.0,
-          "defense_score": 31.8,
+          "total_score": 48.0,
+          "defense_score": 35.8,
           "forward_score": 12.2,
-          "odds_score": 8.9,
-          "floor_score": 2.9,
+          "odds_score": 11.9,
+          "floor_score": 3.9,
           "audit_score": 20.0,
           "leading_score": 6.2,
           "catalyst_score": 0.5,
@@ -3219,9 +3219,9 @@
           "forward_audit_status": "VERIFIED",
           "price_stale": false,
           "pool_name": "科技成长阿尔法池",
-          "timing_gate": "待补MA20",
+          "timing_gate": "贴近MA20 (-3.6%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 26,
+          "bubble_rank": 21,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3394,7 +3394,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "贴近MA20 (-2.8%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 18,
+          "bubble_rank": 17,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -3872,7 +3872,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "贴近MA20 (-4.7%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 10,
+          "bubble_rank": 9,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4302,7 +4302,7 @@
         "buy_price_primary": 10.7,
         "buy_price_secondary": 9.44,
         "buy_label": "T4 8.5x 含息 12%–15% 击球区 ¥9.50–10.70",
-        "valuation_met": true,
+        "valuation_met": false,
         "valuation_note": "v2.2 T4 折价后现价较 12% 上限 ¥10.70 偏贵 +17.1%，含息 IRR +8.73%",
         "t5_target_date": "2031-12-31",
         "target_horizon": "2031E",
@@ -4406,9 +4406,9 @@
           }
         },
         "light": {
-          "code": "AMBER",
-          "label": "估值便宜·等趋势/事件",
-          "reason": "估值已具安全垫，但宏观/事件闸门未放行"
+          "code": "SLATE",
+          "label": "观察等待",
+          "reason": "基本面优质但尚未到左侧击球区或右侧放量确认位"
         },
         "upside_brief": "含息 +8.7%/年",
         "upside_sub": "空间 +31.1%",
@@ -4451,7 +4451,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "站上MA20 (+0.2%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 16,
+          "bubble_rank": 15,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4482,11 +4482,11 @@
       "valuation_anchor": {
         "floor_price": 20.27,
         "floor_note": "极限底(Cu$9k+非铜悲观×10x)",
-        "buy_price_primary": 28.28,
-        "buy_price_secondary": 24.78,
-        "buy_label": "v2.1 翻倍情景 12% IRR 上限 ¥28.28（15% 线 ¥24.78；保守底盘 ¥19.0–21.5）",
-        "valuation_met": true,
-        "valuation_note": "纳入玉龙 4,500 万吨+茶亭满产翻倍情景 A（125 亿×9.5x）：现价 ¥25.73 较 12% 上限 ¥28.28 折价 -9.0%，中性 IRR +13.97%",
+        "buy_price_primary": 21.49,
+        "buy_price_secondary": 18.83,
+        "buy_label": "保守铁底买价 ¥21.49（15% 线 ¥18.83；若信玉龙 4,500 万吨获批翻倍，上限可上移至 ¥28.28）",
+        "valuation_met": false,
+        "valuation_note": "统一按未核准产能不计底盘标准：现价 ¥25.73 较保守 12% 上限 ¥21.49 偏贵 +19.7%；另注 v2.1 翻倍情景 A（125亿×9.5x）IRR +13.97%",
         "t5_target_date": "2031-12-31",
         "target_horizon": "2031E",
         "scenarios": {
@@ -4546,7 +4546,7 @@
         "ma20_dev_pct": 0.04,
         "price_date": "2026-12-28",
         "price_source": "Wind实测",
-        "buy_gap_pct": -9.0,
+        "buy_gap_pct": 19.7,
         "downside_to_floor_pct": -21.2,
         "base_target_price": 49.83,
         "base_upside_pct": 93.7,
@@ -4572,9 +4572,9 @@
           }
         },
         "light": {
-          "code": "GREEN",
-          "label": "可建仓",
-          "reason": "估值达标 + 站稳 MA20 甜蜜带 + 宏观门禁放行"
+          "code": "SLATE",
+          "label": "观察等待",
+          "reason": "基本面优质但尚未到左侧击球区或右侧放量确认位"
         },
         "upside_brief": "幂律 +13.2%/年",
         "upside_sub": "赔率比 12.71x",
@@ -4601,10 +4601,10 @@
         },
         "price_date_lag_days": 0,
         "bubble": {
-          "total_score": 67.2,
-          "defense_score": 52.4,
+          "total_score": 52.5,
+          "defense_score": 37.7,
           "forward_score": 14.8,
-          "odds_score": 26.2,
+          "odds_score": 11.5,
           "floor_score": 6.2,
           "audit_score": 20.0,
           "leading_score": 7.0,
@@ -4617,7 +4617,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "站上MA20 (+0.0%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 7,
+          "bubble_rank": 19,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4774,7 +4774,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "站上MA20 (+1.8%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 23,
+          "bubble_rank": 24,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4807,7 +4807,7 @@
         "floor_note": "UNVERIFIABLE（待Q4产量验证）",
         "buy_price_primary": 34.0,
         "buy_price_secondary": null,
-        "buy_label": "等黄金四锚 ≥3/4 共振 + Q4 产金达 3.5–4.0t + 收复 MA20 ¥37.95",
+        "buy_label": "暂不设左侧接飞刀买点（Q3 扣非 -40.0%、瓦萨 AISC $2,789/oz，原锚 ¥34.00 失效待重估）",
         "valuation_met": false,
         "valuation_note": "已跌破 MA20（¥37.95，-9.5%），且 2026 产量指引失约，须等 Q4 兑现与四锚共振",
         "target_horizon": "2027E",
@@ -4903,7 +4903,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "破MA20 (-14.9%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 17,
+          "bubble_rank": 16,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -5671,7 +5671,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "贴近MA20 (-0.6%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 13,
+          "bubble_rank": 12,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -5991,7 +5991,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "贴近MA20 (-1.9%)",
           "pdf_gate_pass": false,
-          "bubble_rank": 21,
+          "bubble_rank": 22,
           "bubble_tier": "CHALLENGER_NEED_PDF"
         }
       }
@@ -6476,7 +6476,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "站上MA20 (+1.6%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 15,
+          "bubble_rank": 14,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -6808,7 +6808,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "贴近MA20 (-2.1%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 8,
+          "bubble_rank": 7,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -6987,7 +6987,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "站上MA20 (+6.7%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 9,
+          "bubble_rank": 8,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -7730,35 +7730,7 @@
           "light": "GREEN"
         },
         {
-          "rank": 7,
-          "id": "westmining",
-          "name": "西部矿业",
-          "code": "601168.SH",
-          "sector": "有色与资源（铜/铝/金/稀土）",
-          "pool_name": "硬资产周期池",
-          "in_core_8": false,
-          "pdf_count": 3,
-          "version": "v2.1",
-          "conviction_0_100": 74.0,
-          "total_score": 67.2,
-          "defense_score": 52.4,
-          "forward_score": 14.8,
-          "odds_score": 26.2,
-          "floor_score": 6.2,
-          "audit_score": 20.0,
-          "leading_score": 7.0,
-          "catalyst_score": 1.3,
-          "variant_score": 4.0,
-          "diversify_score": 2.5,
-          "has_forward_card": false,
-          "forward_audit_status": "VERIFIED",
-          "price_stale": false,
-          "timing_gate": "站上MA20 (+0.0%)",
-          "buy_gap_pct": -9.0,
-          "light": "GREEN"
-        },
-        {
-          "rank": 10,
+          "rank": 9,
           "id": "yunlv",
           "name": "云铝股份",
           "code": "000807.SZ",
@@ -7784,6 +7756,34 @@
           "timing_gate": "贴近MA20 (-4.7%)",
           "buy_gap_pct": -0.6,
           "light": "AMBER"
+        },
+        {
+          "rank": 15,
+          "id": "cmoc",
+          "name": "洛阳钼业",
+          "code": "603993.SH",
+          "sector": "有色与资源（铜/铝/金/稀土）",
+          "pool_name": "硬资产周期池",
+          "in_core_8": false,
+          "pdf_count": 3,
+          "version": "v2.2",
+          "conviction_0_100": 78.0,
+          "total_score": 55.9,
+          "defense_score": 37.6,
+          "forward_score": 18.3,
+          "odds_score": 12.7,
+          "floor_score": 4.9,
+          "audit_score": 20.0,
+          "leading_score": 10.5,
+          "catalyst_score": 2.7,
+          "variant_score": 2.6,
+          "diversify_score": 2.5,
+          "has_forward_card": true,
+          "forward_audit_status": "VERIFIED",
+          "price_stale": false,
+          "timing_gate": "站上MA20 (+0.2%)",
+          "buy_gap_pct": 17.1,
+          "light": "SLATE"
         }
       ],
       "低波高息现金牛池": [
@@ -7816,7 +7816,7 @@
           "light": "GREEN"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "weichai",
           "name": "潍柴动力",
           "code": "000338.SZ",
@@ -7844,7 +7844,7 @@
           "light": "AMBER"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "id": "siwei",
           "name": "思维列控",
           "code": "603508.SH",
@@ -7872,7 +7872,7 @@
           "light": "GREEN"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "gfsec",
           "name": "广发证券",
           "code": "000776.SZ",
@@ -7986,7 +7986,7 @@
           "light": "AMBER"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "rockchip",
           "name": "瑞芯微",
           "code": "603893.SH",
@@ -8186,34 +8186,6 @@
       },
       {
         "rank": 7,
-        "id": "westmining",
-        "name": "西部矿业",
-        "code": "601168.SH",
-        "sector": "有色与资源（铜/铝/金/稀土）",
-        "pool_name": "硬资产周期池",
-        "in_core_8": false,
-        "pdf_count": 3,
-        "version": "v2.1",
-        "conviction_0_100": 74.0,
-        "total_score": 67.2,
-        "defense_score": 52.4,
-        "forward_score": 14.8,
-        "odds_score": 26.2,
-        "floor_score": 6.2,
-        "audit_score": 20.0,
-        "leading_score": 7.0,
-        "catalyst_score": 1.3,
-        "variant_score": 4.0,
-        "diversify_score": 2.5,
-        "has_forward_card": false,
-        "forward_audit_status": "VERIFIED",
-        "price_stale": false,
-        "timing_gate": "站上MA20 (+0.0%)",
-        "buy_gap_pct": -9.0,
-        "light": "GREEN"
-      },
-      {
-        "rank": 8,
         "id": "weichai",
         "name": "潍柴动力",
         "code": "000338.SZ",
@@ -8241,7 +8213,7 @@
         "light": "AMBER"
       },
       {
-        "rank": 9,
+        "rank": 8,
         "id": "siwei",
         "name": "思维列控",
         "code": "603508.SH",
@@ -8269,7 +8241,7 @@
         "light": "GREEN"
       },
       {
-        "rank": 10,
+        "rank": 9,
         "id": "yunlv",
         "name": "云铝股份",
         "code": "000807.SZ",
@@ -8295,11 +8267,39 @@
         "timing_gate": "贴近MA20 (-4.7%)",
         "buy_gap_pct": -0.6,
         "light": "AMBER"
+      },
+      {
+        "rank": 10,
+        "id": "rockchip",
+        "name": "瑞芯微",
+        "code": "603893.SH",
+        "sector": "端侧 AIoT",
+        "pool_name": "科技成长阿尔法池",
+        "in_core_8": false,
+        "pdf_count": 3,
+        "version": "v2.0",
+        "conviction_0_100": null,
+        "total_score": 64.2,
+        "defense_score": 41.3,
+        "forward_score": 22.9,
+        "odds_score": 16.4,
+        "floor_score": 4.9,
+        "audit_score": 20.0,
+        "leading_score": 12.0,
+        "catalyst_score": 2.7,
+        "variant_score": 3.2,
+        "diversify_score": 5.0,
+        "has_forward_card": true,
+        "forward_audit_status": "VERIFIED",
+        "price_stale": false,
+        "timing_gate": "破MA20 (-6.1%)",
+        "buy_gap_pct": 9.3,
+        "light": "AMBER"
       }
     ],
     "challengers_need_pdf": [
       {
-        "rank": 21,
+        "rank": 22,
         "id": "htsc",
         "name": "华泰证券",
         "code": "601688.SH",
@@ -8494,15 +8494,6 @@
         "out_code": "000776.SZ",
         "out_score": 59.8,
         "delta": 7.6
-      },
-      {
-        "in_name": "西部矿业",
-        "in_code": "601168.SH",
-        "in_score": 67.2,
-        "out_name": "广发证券",
-        "out_code": "000776.SZ",
-        "out_score": 59.8,
-        "delta": 7.4
       }
     ]
   },
@@ -8526,8 +8517,8 @@
   ],
   "stats": {
     "total_issuers": 45,
-    "green_count": 6,
-    "amber_count": 15,
+    "green_count": 5,
+    "amber_count": 13,
     "t4_count": 3,
     "alert_count": 0,
     "price_date_span": "2026-12-25 ~ 2026-12-28",

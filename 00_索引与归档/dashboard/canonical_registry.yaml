@@ -102,7 +102,7 @@ stocks:
     buy_price_primary: 49.82
     buy_price_secondary: 56.86
     buy_label: 15% IRR 买价 ¥49.82（12% 线 ¥56.86）
-    valuation_met: true
+    valuation_met: false
     valuation_note: 现价紧贴 12% IRR 线（¥56.86）及 DCF 基准（¥56.72）
     t5_target_date: '2031-12-31'
     target_horizon: 2031E
@@ -272,9 +272,9 @@ stocks:
   - market: A
     code: 300666.SZ
     currency: CNY
-    price: 199.19
-    ma20: null
-    price_date: '2026-12-25'
+    price: 205.38
+    ma20: 223.16
+    price_date: '2026-12-28'
     price_source: Wind实测
   model_json: 01_半导体与电子/半导体设备与材料/models/four_peers_valuation_results.json
   canonical_report: 01_半导体与电子/半导体设备与材料/final/300666_江丰电子_深度研究与客观定价_2027.md
@@ -328,9 +328,9 @@ stocks:
   - market: A
     code: 603650.SH
     currency: CNY
-    price: 48.8
-    ma20: null
-    price_date: '2026-12-25'
+    price: 49.26
+    ma20: 49.49
+    price_date: '2026-12-28'
     price_source: Wind实测
   model_json: 01_半导体与电子/半导体设备与材料/models/four_peers_valuation_results.json
   canonical_report: 01_半导体与电子/半导体设备与材料/final/603650_彤程新材_深度研究与客观定价_2027.md
@@ -384,9 +384,9 @@ stocks:
   - market: A
     code: 688545.SH
     currency: CNY
-    price: 54.15
-    ma20: null
-    price_date: '2026-12-25'
+    price: 53.47
+    ma20: 61.11
+    price_date: '2026-12-28'
     price_source: Wind实测
   model_json: 01_半导体与电子/半导体设备与材料/models/four_peers_valuation_results.json
   canonical_report: 01_半导体与电子/半导体设备与材料/final/688545_兴福电子_深度研究与客观定价_2027.md
@@ -1216,9 +1216,9 @@ stocks:
   - market: A
     code: 688608.SH
     currency: CNY
-    price: 123.0
-    ma20: null
-    price_date: '2026-12-25'
+    price: 116.45
+    ma20: 120.81
+    price_date: '2026-12-28'
     price_source: Wind实测
   model_json: null
   canonical_report: 01_半导体与电子/端侧AIoT/final/688608_恒玄科技_企业称重与战略深度报告_20261227.md
@@ -1739,7 +1739,7 @@ stocks:
     buy_price_primary: 10.7
     buy_price_secondary: 9.44
     buy_label: T4 8.5x 含息 12%–15% 击球区 ¥9.50–10.70
-    valuation_met: true
+    valuation_met: false
     valuation_note: v2.2 T4 折价后现价较 12% 上限 ¥10.70 偏贵 +17.1%，含息 IRR +8.73%
     t5_target_date: '2031-12-31'
     target_horizon: 2031E
@@ -1816,12 +1816,12 @@ stocks:
   valuation_anchor:
     floor_price: 20.27
     floor_note: 极限底(Cu$9k+非铜悲观×10x)
-    buy_price_primary: 28.28
-    buy_price_secondary: 24.78
-    buy_label: v2.1 翻倍情景 12% IRR 上限 ¥28.28（15% 线 ¥24.78；保守底盘 ¥19.0–21.5）
-    valuation_met: true
-    valuation_note: 纳入玉龙 4,500 万吨+茶亭满产翻倍情景 A（125 亿×9.5x）：现价 ¥25.73 较 12% 上限 ¥28.28
-      折价 -9.0%，中性 IRR +13.97%
+    buy_price_primary: 21.49
+    buy_price_secondary: 18.83
+    buy_label: 保守铁底买价 ¥21.49（15% 线 ¥18.83；若信玉龙 4,500 万吨获批翻倍，上限可上移至 ¥28.28）
+    valuation_met: false
+    valuation_note: 统一按未核准产能不计底盘标准：现价 ¥25.73 较保守 12% 上限 ¥21.49 偏贵 +19.7%；另注 v2.1 翻倍情景
+      A（125亿×9.5x）IRR +13.97%
     t5_target_date: '2031-12-31'
     target_horizon: 2031E
     scenarios:
@@ -1947,7 +1947,7 @@ stocks:
     floor_note: UNVERIFIABLE（待Q4产量验证）
     buy_price_primary: 34.0
     buy_price_secondary: null
-    buy_label: 等黄金四锚 ≥3/4 共振 + Q4 产金达 3.5–4.0t + 收复 MA20 ¥37.95
+    buy_label: 暂不设左侧接飞刀买点（Q3 扣非 -40.0%、瓦萨 AISC $2,789/oz，原锚 ¥34.00 失效待重估）
     valuation_met: false
     valuation_note: 已跌破 MA20（¥37.95，-9.5%），且 2026 产量指引失约，须等 Q4 兑现与四锚共振
     target_horizon: 2027E

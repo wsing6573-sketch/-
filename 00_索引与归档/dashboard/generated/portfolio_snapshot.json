@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "built_at": "2026-12-28 21:32:27",
+  "built_at": "2026-12-28 21:34:15",
   "pilot_note": "v2.1 全库横比版（覆盖 9 大板块 45 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）（2026-12-28 起按指令：当前仅纳入 A 股口径，纯港股中国财险 02328.HK 已归档至 archived_hk_only.yaml）",
   "macro_anchors": {
     "as_of": "2026-12-18",
@@ -340,7 +340,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-9.3%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 15,
+          "bubble_rank": 14,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -2756,7 +2756,7 @@
           "pool_name": "科技成长阿尔法池",
           "timing_gate": "破MA20 (-9.9%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 13,
+          "bubble_rank": 12,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -4094,15 +4094,15 @@
       "canonical_report": "03_有色与资源/铜/final/603979_金诚信_深度研究报告_2027.md",
       "report_synced_date": "2026-12-28",
       "assumptions_as_of": "2026-12-27",
-      "key_assumptions": "转债转股后总股本 6.6831 亿股；全口径净现金 +13.5 亿；2031E 中性纯价 IRR +14.93%（15% 买价 ¥45.83）",
+      "key_assumptions": "v2.2 T3 法域地缘折价校准（5B=-5.5）：主锚 9.0x 退出 PE（原 11.0x），2031E 中性 56 亿×9.0x=¥75.41（含息 IRR +11.52%），12%/15% 上限 ¥45.01/¥39.56；单票 ≤6%（与洛钼合仓 ≤10%）",
       "valuation_anchor": {
         "floor_price": 42.8,
         "floor_note": "52周前低铁底",
-        "buy_price_primary": 45.83,
-        "buy_price_secondary": 42.5,
-        "buy_label": "核心击球区 ¥42.50–45.80（紧贴 15% IRR ¥45.83 与 52周前低 ¥42.80）",
+        "buy_price_primary": 45.01,
+        "buy_price_secondary": 39.56,
+        "buy_label": "T3 9.0x 含息 12%–15% 击球区 ¥39.50–45.00（前低铁底 ¥42.80）",
         "valuation_met": true,
-        "valuation_note": "信念分 81.5 分：已砸进 15% IRR 击球区，距 52 周前低仅 6.9%，四态期望 IRR +22.92%",
+        "valuation_note": "v2.2 T3 折价后现价 ¥45.97 略高于 12% 上限 ¥45.01（+2.1%），含息 IRR +11.52%",
         "t5_target_date": "2031-12-31",
         "target_horizon": "2031E",
         "scenarios": {
@@ -4111,8 +4111,8 @@
             "label": "摊薄后保守 NAV"
           },
           "base": {
-            "target_price": 92.2,
-            "label": "2031E 中性终局（纯价 IRR +14.93%）"
+            "target_price": 75.41,
+            "label": "v2.2 T3 9.0x 退出（含息 IRR +11.52%）"
           },
           "bull": {
             "target_price": 129.0,
@@ -4129,7 +4129,8 @@
           "cycle_temp": 37.9,
           "ah_routing": "纯 A 股（免税股息 1.33%）",
           "upside_summary": "2031E 纯价 IRR +14.93%｜四态期望 +22.92%"
-        }
+        },
+        "irr_override_pct": 11.52
       },
       "gate": {
         "macro_gate_open": true,
@@ -4137,10 +4138,10 @@
         "event_warning": "2027-01-31 Terra 出清节点；金诚转债 12-22 已摘牌解除压制"
       },
       "portfolio_role": "T1 铜端核心底仓（81.5分）",
-      "portfolio_conflict": "与西部矿业相关性 0.813（>0.65 红线，严禁双倍叠仓）",
+      "portfolio_conflict": "与洛阳钼业共享刚果（金）高危集群（合仓硬上限 ≤10%）；与西矿相关性 0.813",
       "is_t4_blacklist": false,
       "research_stage": "L3_附注穿透校准",
-      "research_version": "v2.0",
+      "research_version": "v2.2",
       "next_review_date": "2027-01-31（Terra 出清节点）",
       "thesis": "全口径净现金 +13.5 亿、EV/EBITDA 6.39x 全场最低、隐含新矿期权仅占 15.3%，已砸进 15% IRR 击球区。",
       "risk_redline": "Lonshi 东区大延期、刚果加税或 OCF < CapEx。",
@@ -4185,11 +4186,11 @@
         "ma20_dev_pct": -2.46,
         "price_date": "2026-12-27",
         "price_source": "Wind实测(v2.0)",
-        "buy_gap_pct": 0.3,
+        "buy_gap_pct": 2.1,
         "downside_to_floor_pct": -6.9,
-        "base_target_price": 92.2,
-        "base_upside_pct": 100.6,
-        "reward_risk_ratio": 14.58,
+        "base_target_price": 75.41,
+        "base_upside_pct": 64.0,
+        "reward_risk_ratio": 9.28,
         "scenarios": {
           "bear": {
             "target_price": 39.81,
@@ -4198,10 +4199,10 @@
             "upside_pct": -13.4
           },
           "base": {
-            "target_price": 92.2,
-            "label": "2031E 中性终局（纯价 IRR +14.93%）",
-            "irr_pct": 14.9,
-            "upside_pct": 100.6
+            "target_price": 75.41,
+            "label": "v2.2 T3 9.0x 退出（含息 IRR +11.52%）",
+            "irr_pct": 10.38,
+            "upside_pct": 64.0
           },
           "bull": {
             "target_price": 129.0,
@@ -4216,7 +4217,7 @@
           "reason": "估值已具安全垫，但破 MA20（-2.5%）"
         },
         "upside_brief": "幂律 +22.9%/年",
-        "upside_sub": "线性 14.9%",
+        "upside_sub": "线性 10.38%",
         "drift_warning": null,
         "assumption_stale": false,
         "filings": {
@@ -4240,15 +4241,15 @@
         },
         "price_date_lag_days": 1,
         "bubble": {
-          "total_score": 80.0,
-          "defense_score": 53.5,
-          "forward_score": 26.5,
-          "odds_score": 21.8,
-          "floor_score": 11.7,
+          "total_score": 77.0,
+          "defense_score": 52.0,
+          "forward_score": 25.0,
+          "odds_score": 20.7,
+          "floor_score": 11.3,
           "audit_score": 20.0,
           "leading_score": 13.5,
           "catalyst_score": 4.5,
-          "variant_score": 6.0,
+          "variant_score": 4.5,
           "diversify_score": 2.5,
           "has_forward_card": true,
           "forward_audit_status": "VERIFIED",
@@ -4292,15 +4293,15 @@
       "canonical_report": "03_有色与资源/铜/final/603993_洛阳钼业_深度研究报告_2027.md",
       "report_synced_date": "2026-12-28",
       "assumptions_as_of": "2026-12-27",
-      "key_assumptions": "v2.0 穿透：2031E 铜 $11,000/t、铜100万吨+金20吨 → 净利 420亿×10.5x = ¥20.29（A纯价IRR +10.5%/含息~13.8%）",
+      "key_assumptions": "v2.2 T4 法域地缘折价校准（5B=-7.5）：主锚 8.5x 退出 PE（原 10.5x），2031E 中性 420 亿×8.5x=¥16.43（含息 IRR +8.73%），12%/15% 上限 ¥10.70/¥9.44；单票 ≤6%（与金诚信合仓 ≤10%）",
       "valuation_anchor": {
         "floor_price": 10.17,
         "floor_note": "2031E保守终局",
-        "buy_price_primary": 11.51,
-        "buy_price_secondary": 11.26,
-        "buy_label": "A 股 12% 纯价锚 ¥11.51（52周前低 ¥11.26）；实盘优先借道 H 股 03993.HK（等 1/24 CB 与 1/27 FOMC）",
+        "buy_price_primary": 10.7,
+        "buy_price_secondary": 9.44,
+        "buy_label": "T4 8.5x 含息 12%–15% 击球区 ¥9.50–10.70",
         "valuation_met": true,
-        "valuation_note": "信念分 82.0 分：H 股 6.78x PE / 2.16x PB 且税后息 3.14% 反超 A 股；保守存量底盘折价极厚",
+        "valuation_note": "v2.2 T4 折价后现价较 12% 上限 ¥10.70 偏贵 +17.1%，含息 IRR +8.73%",
         "t5_target_date": "2031-12-31",
         "target_horizon": "2031E",
         "scenarios": {
@@ -4309,15 +4310,15 @@
             "label": "铜$9,500/t+钴僵持（A股口径）"
           },
           "base": {
-            "target_price": 20.29,
-            "label": "铜$11,000/t+100万吨铜（A股口径）"
+            "target_price": 16.43,
+            "label": "v2.2 T4 8.5x 退出（含息 IRR +8.73%）"
           },
           "bull": {
             "target_price": 26.5,
             "label": "铜价上行+钴库存释放"
           }
         },
-        "irr_override_pct": 13.8,
+        "irr_override_pct": 8.73,
         "cyclical_metrics": {
           "spot_metal_anchor": "LME铜 $11,866/t",
           "implied_metal_price": "存量底盘占市值 86%–91%（期权极便宜）",
@@ -4335,10 +4336,10 @@
         "event_warning": "2027-01-24 到期 12 亿美元 H 股零息 CB（转股价 HK$27.55）"
       },
       "portfolio_role": "T2 右侧高弹性进攻矛头（82.0分）",
-      "portfolio_conflict": "受资源总仓 ≤33.3% 约束；H 股历史 MA20 回测维持 GAP",
+      "portfolio_conflict": "与金诚信共享刚果（金）高危集群（合仓硬上限 ≤10%）",
       "is_t4_blacklist": false,
       "research_stage": "L3_附注穿透校准",
-      "research_version": "v2.0",
+      "research_version": "v2.2",
       "next_review_date": "2027-01-27（CB 到期 + FOMC 后）",
       "thesis": "KFM 二期 2027 投产弹性全行业居首，A股存量底盘已覆盖 86%–91% 市值，借道 H 股折价更优。",
       "risk_redline": "刚果（金）政策突变、贸易现金流恶化或 CB 到期流动性冲击。",
@@ -4376,11 +4377,11 @@
         "ma20_dev_pct": 0.24,
         "price_date": "2026-12-25",
         "price_source": "Wind实测(v2.0)",
-        "buy_gap_pct": 8.9,
+        "buy_gap_pct": 17.1,
         "downside_to_floor_pct": -18.8,
-        "base_target_price": 20.29,
-        "base_upside_pct": 61.9,
-        "reward_risk_ratio": 3.29,
+        "base_target_price": 16.43,
+        "base_upside_pct": 31.1,
+        "reward_risk_ratio": 1.65,
         "scenarios": {
           "bear": {
             "target_price": 10.17,
@@ -4389,10 +4390,10 @@
             "upside_pct": -18.8
           },
           "base": {
-            "target_price": 20.29,
-            "label": "铜$11,000/t+100万吨铜（A股口径）",
-            "irr_pct": 10.09,
-            "upside_pct": 61.9
+            "target_price": 16.43,
+            "label": "v2.2 T4 8.5x 退出（含息 IRR +8.73%）",
+            "irr_pct": 5.55,
+            "upside_pct": 31.1
           },
           "bull": {
             "target_price": 26.5,
@@ -4406,8 +4407,8 @@
           "label": "估值便宜·等趋势/事件",
           "reason": "估值已具安全垫，但宏观/事件闸门未放行"
         },
-        "upside_brief": "含息 +13.8%/年",
-        "upside_sub": "空间 +61.9%",
+        "upside_brief": "含息 +8.7%/年",
+        "upside_sub": "空间 +31.1%",
         "drift_warning": null,
         "assumption_stale": false,
         "filings": {
@@ -4431,15 +4432,15 @@
         },
         "price_date_lag_days": 3,
         "bubble": {
-          "total_score": 63.0,
-          "defense_score": 42.6,
-          "forward_score": 20.4,
-          "odds_score": 16.7,
-          "floor_score": 5.9,
+          "total_score": 55.9,
+          "defense_score": 37.6,
+          "forward_score": 18.3,
+          "odds_score": 12.7,
+          "floor_score": 4.9,
           "audit_score": 20.0,
           "leading_score": 10.5,
           "catalyst_score": 2.7,
-          "variant_score": 4.7,
+          "variant_score": 2.6,
           "diversify_score": 2.5,
           "has_forward_card": true,
           "forward_audit_status": "VERIFIED",
@@ -4447,7 +4448,7 @@
           "pool_name": "硬资产周期池",
           "timing_gate": "站上MA20 (+0.2%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 12,
+          "bubble_rank": 16,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -5665,7 +5666,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "贴近MA20 (-0.6%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 14,
+          "bubble_rank": 13,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -6470,7 +6471,7 @@
           "pool_name": "低波高息现金牛池",
           "timing_gate": "站上MA20 (+1.6%)",
           "pdf_gate_pass": true,
-          "bubble_rank": 16,
+          "bubble_rank": 15,
           "bubble_tier": "VERIFIED_POOL"
         }
       }
@@ -7676,22 +7677,22 @@
           "pool_name": "硬资产周期池",
           "in_core_8": true,
           "pdf_count": 3,
-          "version": "v2.0",
-          "total_score": 80.0,
-          "defense_score": 53.5,
-          "forward_score": 26.5,
-          "odds_score": 21.8,
-          "floor_score": 11.7,
+          "version": "v2.2",
+          "total_score": 77.0,
+          "defense_score": 52.0,
+          "forward_score": 25.0,
+          "odds_score": 20.7,
+          "floor_score": 11.3,
           "audit_score": 20.0,
           "leading_score": 13.5,
           "catalyst_score": 4.5,
-          "variant_score": 6.0,
+          "variant_score": 4.5,
           "diversify_score": 2.5,
           "has_forward_card": true,
           "forward_audit_status": "VERIFIED",
           "price_stale": false,
           "timing_gate": "贴近MA20 (-2.5%)",
-          "buy_gap_pct": 0.3,
+          "buy_gap_pct": 2.1,
           "light": "AMBER"
         },
         {
@@ -7859,7 +7860,7 @@
           "light": "GREEN"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "gfsec",
           "name": "广发证券",
           "code": "000776.SZ",
@@ -8007,22 +8008,22 @@
         "pool_name": "硬资产周期池",
         "in_core_8": true,
         "pdf_count": 3,
-        "version": "v2.0",
-        "total_score": 80.0,
-        "defense_score": 53.5,
-        "forward_score": 26.5,
-        "odds_score": 21.8,
-        "floor_score": 11.7,
+        "version": "v2.2",
+        "total_score": 77.0,
+        "defense_score": 52.0,
+        "forward_score": 25.0,
+        "odds_score": 20.7,
+        "floor_score": 11.3,
         "audit_score": 20.0,
         "leading_score": 13.5,
         "catalyst_score": 4.5,
-        "variant_score": 6.0,
+        "variant_score": 4.5,
         "diversify_score": 2.5,
         "has_forward_card": true,
         "forward_audit_status": "VERIFIED",
         "price_stale": false,
         "timing_gate": "贴近MA20 (-2.5%)",
-        "buy_gap_pct": 0.3,
+        "buy_gap_pct": 2.1,
         "light": "AMBER"
       },
       {

@@ -1,31 +1,64 @@
-id: "jchx"
-code: "603979.SH"
-name: "金诚信"
-audit_status: "VERIFIED"
-audited_at: "2026-12-28"
-source_filing: "03_有色与资源/铜/final/603979_金诚信_深度研究报告_2027.md (v2.0 PDF 3/3)"
+id: jchx
+code: 603979.SH
+name: 金诚信
+audit_status: VERIFIED
+audited_at: '2026-12-28'
+source_filing: 03_有色与资源/铜/final/603979_金诚信_深度研究报告_2027.md (v2.2 PDF 3/3 + T3 法域地缘折价)
 leading_indicator:
   positives:
-    - { pts: 5.5, evidence: "26H1 致元净利 11.53 亿（超去年全年）、昭元(Lubambe)净利 1.97 亿（去年全年的 2.24 倍）", source: "2026H1 PDF 附注" }
-    - { pts: 4.5, evidence: "9M26 产铜 7.23 万吨 vs 销铜 6.69 万吨，库存商品同比 +199% 至 4.91 亿待 Q4 结算释放", source: "2026Q3 财报" }
-    - { pts: 3.5, evidence: "矿服在手订单 181 亿（海外占 67.3%），提供稳定造血底盘", source: "2026H1 财报" }
-    - { pts: 2.5, evidence: "铜精矿现货加工费 TC/RC 深跌至 -190.23 美元/干吨，矿端物理紧缺确认", source: "Wind 实测" }
+  - pts: 5.5
+    evidence: 26H1 致元净利 11.53 亿（超去年全年）、昭元(Lubambe)净利 1.97 亿（去年全年的 2.24 倍）
+    source: 2026H1 PDF 附注
+  - pts: 4.5
+    evidence: 9M26 产铜 7.23 万吨 vs 销铜 6.69 万吨，库存商品同比 +199% 至 4.91 亿待 Q4 结算释放
+    source: 2026Q3 财报
+  - pts: 3.5
+    evidence: 矿服在手订单 181 亿（海外占 67.3%），提供稳定造血底盘
+    source: 2026H1 财报
+  - pts: 2.5
+    evidence: 铜精矿现货加工费 TC/RC 深跌至 -190.23 美元/干吨，矿端物理紧缺确认
+    source: Wind 实测
   penalties:
-    - { pts: -1.0, evidence: "9M26 仅完成全年铜产量目标 72.08%，Q4 存在赶工交付压力", source: "2026Q3 财报" }
-    - { pts: -0.7, evidence: "26Q3 合同资产跳增 +82.2% 至 7.91 亿，矿服结算周期拉长", source: "2026Q3 PDF" }
-    - { pts: -0.8, evidence: "Dikulushi 剩 2.98 年、Lonshi 东区放量要等 2029–2030，27–28 存青黄不接窗", source: "2025AR 矿山表" }
+  - pts: -1.0
+    evidence: 9M26 仅完成全年铜产量目标 72.08%，Q4 存在赶工交付压力
+    source: 2026Q3 财报
+  - pts: -0.7
+    evidence: 26Q3 合同资产跳增 +82.2% 至 7.91 亿，矿服结算周期拉长
+    source: 2026Q3 PDF
+  - pts: -0.8
+    evidence: Dikulushi 剩 2.98 年、Lonshi 东区放量要等 2029–2030，27–28 存青黄不接窗
+    source: 2025AR 矿山表
 catalyst:
   positives:
-    - { pts: 3.0, evidence: "2027-01-31 Terra Mining 亏损租约到期剥离（历史亏 2.70 亿/年，26H1 亏 1.89 亿）", source: "2026H1 PDF 附注" }
-    - { pts: 2.2, evidence: "Lubambe 技改预算 $1.14 亿已投 $0.93 亿，2026 年底–2027Q1 迎完工节点", source: "2026H1 财报" }
-    - { pts: 1.3, evidence: "2027-03/04 年报验证 10 万吨铜销量与 Q4 存货利润释放", source: "公司年度计划" }
+  - pts: 3.0
+    evidence: 2027-01-31 Terra Mining 亏损租约到期剥离（历史亏 2.70 亿/年，26H1 亏 1.89 亿）
+    source: 2026H1 PDF 附注
+  - pts: 2.2
+    evidence: Lubambe 技改预算 $1.14 亿已投 $0.93 亿，2026 年底–2027Q1 迎完工节点
+    source: 2026H1 财报
+  - pts: 1.3
+    evidence: 2027-03/04 年报验证 10 万吨铜销量与 Q4 存货利润释放
+    source: 公司年度计划
   penalties:
-    - { pts: -1.2, evidence: "Terra 资不抵债（净资产 -5.48 亿），到期剥离或计提一次性非现金关停减值", source: "2026H1 PDF 附注" }
-    - { pts: -0.8, evidence: "2027 起高铜价触发 EMR 最高 $65M 或有还款，削弱短期现金自由度", source: "历史公告" }
+  - pts: -1.2
+    evidence: Terra 资不抵债（净资产 -5.48 亿），到期剥离或计提一次性非现金关停减值
+    source: 2026H1 PDF 附注
+  - pts: -0.8
+    evidence: 2027 起高铜价触发 EMR 最高 $65M 或有还款，削弱短期现金自由度
+    source: 历史公告
 variant_view:
   positives:
-    - { pts: 4.5, evidence: "307.2 亿市值扣 $10,000/t 铜价保守底盘 260.3 亿，新矿期权仅隐含 15.3%（46.9 亿）", source: "估值模型测算" }
-    - { pts: 3.5, evidence: "EV/EBITDA 6.39x 处于可比最低梯队，市场仍带传统工程股折价偏见", source: "Wind 同业横比" }
+  - pts: 4.5
+    evidence: 307.2 亿市值扣 $10,000/t 铜价保守底盘 260.3 亿，新矿期权仅隐含 15.3%（46.9 亿）
+    source: 估值模型测算
+  - pts: 3.5
+    evidence: EV/EBITDA 6.39x 处于可比最低梯队，市场仍带传统工程股折价偏见
+    source: Wind 同业横比
   penalties:
-    - { pts: -1.2, evidence: "刚果（金）+ 赞比亚单一高地缘税制/政策集中度风险", source: "2025AR 风险章节" }
-    - { pts: -0.8, evidence: "潜在 H 股筹备若低价折价增发将稀释每股收益", source: "公开公告" }
+  - pts: -2.5
+    evidence: v2.2 T3 法域地缘重校准（5B=-5.5）：26H1 海外资产 64.4%、刚果（金）致元+赞比亚昭元占净利 ~83%，退出 PE
+      由 11.0x 折价至 9.0x
+    source: v2.2 报告
+  - pts: -1.0
+    evidence: 潜在 H 股筹备若低价折价增发将稀释每股收益；与洛钼刚果集群合仓上限 ≤10%
+    source: v2.2 报告

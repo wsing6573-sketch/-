@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "methodology": "高赔率复利终版：防守与赔率 60（赔率 28 + 安全垫 12 + PDF 20）+ 中长期前瞻 40（领先格局 18 + 里程碑催化 7 + 预期差 10 + 稀缺性 5）",
-  "generated_at": "2026-12-28 21:32:27",
+  "generated_at": "2026-12-28 21:34:15",
   "audits": {
     "weichai": {
       "id": "weichai",
@@ -2044,9 +2044,9 @@
       "name": "金诚信",
       "audit_status": "VERIFIED",
       "audited_at": "2026-12-28",
-      "source_filing": "03_有色与资源/铜/final/603979_金诚信_深度研究报告_2027.md (v2.0 PDF 3/3)",
+      "source_filing": "03_有色与资源/铜/final/603979_金诚信_深度研究报告_2027.md (v2.2 PDF 3/3 + T3 法域地缘折价)",
       "penalty_items_count": 7,
-      "total_forward_35": 24.0,
+      "total_forward_35": 22.5,
       "leading_indicator": {
         "cap": 18.0,
         "positive_total": 16.0,
@@ -2130,8 +2130,8 @@
       "variant_view": {
         "cap": 10.0,
         "positive_total": 8.0,
-        "penalty_total": -2.0,
-        "final": 6.0,
+        "penalty_total": -3.5,
+        "final": 4.5,
         "positives": [
           {
             "pts": 4.5,
@@ -2146,14 +2146,14 @@
         ],
         "penalties": [
           {
-            "pts": -1.2,
-            "evidence": "刚果（金）+ 赞比亚单一高地缘税制/政策集中度风险",
-            "source": "2025AR 风险章节"
+            "pts": -2.5,
+            "evidence": "v2.2 T3 法域地缘重校准（5B=-5.5）：26H1 海外资产 64.4%、刚果（金）致元+赞比亚昭元占净利 ~83%，退出 PE 由 11.0x 折价至 9.0x",
+            "source": "v2.2 报告"
           },
           {
-            "pts": -0.8,
-            "evidence": "潜在 H 股筹备若低价折价增发将稀释每股收益",
-            "source": "公开公告"
+            "pts": -1.0,
+            "evidence": "潜在 H 股筹备若低价折价增发将稀释每股收益；与洛钼刚果集群合仓上限 ≤10%",
+            "source": "v2.2 报告"
           }
         ]
       }
@@ -2164,9 +2164,9 @@
       "name": "洛阳钼业",
       "audit_status": "VERIFIED",
       "audited_at": "2026-12-28",
-      "source_filing": "03_有色与资源/铜/final/603993_洛阳钼业_深度研究报告_2027.md (v2.0 PDF 3/3)",
+      "source_filing": "03_有色与资源/铜/final/603993_洛阳钼业_深度研究报告_2027.md (v2.2 PDF 3/3 + T4 法域地缘折价)",
       "penalty_items_count": 6,
-      "total_forward_35": 17.9,
+      "total_forward_35": 15.8,
       "leading_indicator": {
         "cap": 18.0,
         "positive_total": 13.5,
@@ -2235,8 +2235,8 @@
       "variant_view": {
         "cap": 10.0,
         "positive_total": 7.0,
-        "penalty_total": -2.3,
-        "final": 4.7,
+        "penalty_total": -4.4,
+        "final": 2.6,
         "positives": [
           {
             "pts": 4.5,
@@ -2251,14 +2251,14 @@
         ],
         "penalties": [
           {
-            "pts": -1.5,
-            "evidence": "刚果（金）单一国家盈利极度集中，面临 50% 超额利润税与出口政策风险",
-            "source": "2025AR 风险"
+            "pts": -3.2,
+            "evidence": "v2.2 T4 法域地缘重校准（5B=-7.5）：刚果（金）钴配额管制+退税沉淀，退出 PE 由 10.5x 折价至 8.5x，含息 IRR 降至 +8.73%",
+            "source": "v2.2 报告"
           },
           {
-            "pts": -0.8,
-            "evidence": "9M26 少数股东损益占比达 13.26%(36.72 亿)，鸿商信用担保户持股 16.96 亿股",
-            "source": "2026Q3 PDF"
+            "pts": -1.2,
+            "evidence": "与金诚信共享刚果（金）集群，合仓硬上限 ≤10%",
+            "source": "v2.2 报告"
           }
         ]
       }

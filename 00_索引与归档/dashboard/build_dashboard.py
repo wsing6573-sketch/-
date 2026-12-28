@@ -235,7 +235,7 @@ def compute_bubble_leaderboard(stocks: List[Dict[str, Any]], sectors: List[Dict[
         return max(lo, min(hi, v))
 
     sec_name_map = {s["id"]: s["name"] for s in sectors}
-    CORE_8_IDS = {"zijin", "gfsec", "picc_pc", "siwei", "yunlv", "jchx", "weichai", "actions"}
+    CORE_8_IDS = {s["id"] for s in stocks if s.get("core_8")}
     LOW_CORR_SECTORS = {"pharma", "machinery", "semi_equip", "aiot", "analog"}
     POOL_MAP = {
         "resources": "硬资产周期池",
@@ -570,7 +570,7 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
     if core8:
         total_budget = sum(int(x.get("core_budget_pct") or 0) for x in core8)
         res_budget = sum(int(x.get("core_budget_pct") or 0) for x in core8 if x.get("sector_id") == "resources")
-        lines.append(f"## 零、⭐ 核心 8 席实战作战区（置顶必盯 · 目标总仓 `{total_budget}%` / 现金缓冲 `{100 - total_budget}%` / 资源合计 `{res_budget}% ≤ 33.3%`）")
+        lines.append(f"## 零、⭐ 核心 {len(core8)} 席实战作战区（纯 A 股口径 · 目标总仓 `{total_budget}%` / 现金缓冲 `{100 - total_budget}%` / 资源合计 `{res_budget}% ≤ 33.3%`）")
         lines.append("")
         lines.append("| 梯队 | 标的（点进研报） | 目标仓位 | 现价（基准） | 距建仓价 | 离底部 | 未来空间 / 隐含年化 | PDF | 状态 |")
         lines.append("| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |")
@@ -607,7 +607,7 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
             lines.append(f"> 当前无非核心 `PDF 3/3` 且行情新鲜标的领先核心末位达到 `+{bubble['hurdle_pts']} 分` 替换阈值。")
         lines.append("")
         lines.append("### 1. 已穿透活水池 `Top 10`（`PDF 3/3` 正式在桌席位）")
-        lines.append("| 席位 | 标的 | 所属池 | **总分** | 防守/赔率(60) | 前瞻(40) | 赔率(28) | 前瞻卡 | 时机闸门（独立） | 核心8席 |")
+        lines.append("| 席位 | 标的 | 所属池 | **总分** | 防守/赔率(60) | 前瞻(40) | 赔率(28) | 前瞻卡 | 时机闸门（独立） | 核心席 |")
         lines.append("| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |")
         for i, row in enumerate(bubble.get("verified_top10", []), 1):
             c8 = "⭐" if row["in_core_8"] else "新挑战"
@@ -746,7 +746,7 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
     with open(MASTER_CSV_PATH, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
         w.writerow([
-            "核心8席", "目标仓位%", "标的", "代码", "板块", "细分赛道", "币种", "现价", "基准日", "MA20", "MA20偏离%",
+            "核心席", "目标仓位%", "标的", "代码", "板块", "细分赛道", "币种", "现价", "基准日", "MA20", "MA20偏离%",
             "底部锚价", "底部锚口径", "离底部%", "主建仓价", "距建仓价%", "中性目标价", "目标期限",
             "未来空间%", "盈亏比", "隐含年化/赔率摘要", "复合灯号", "状态说明", "角色定位", "研究版本", "本地PDF完备"
         ])

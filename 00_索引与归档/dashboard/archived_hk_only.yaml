@@ -1,0 +1,83 @@
+note: 纯港股标的归档（2026-12-28 按指令“目前只放 A 股，不放港股”从主看板移出；原始研报与模型数据完整保留）
+archived_date: '2026-12-28'
+stocks:
+- id: picc_pc
+  name: 中国财险
+  core_8: true
+  core_tier: 第一梯队 · 右侧底仓
+  core_budget_pct: 12
+  sector_id: nonbank
+  sub_sector: 财险绝对龙头（独立承保周期）
+  paradigm: nonbank
+  preferred_market: H
+  listings:
+  - market: H
+    code: 02328.HK
+    currency: HKD
+    price: 16.69
+    ma20: 16.87
+    price_date: '2026-12-25'
+    price_source: Wind实测
+  model_json: null
+  canonical_report: 04_非银金融/final/02328_中国财险_深度研究与客观定价_20261227.md
+  report_synced_date: '2026-12-28'
+  assumptions_as_of: '2026-12-27'
+  key_assumptions: 2031E 中性 COR 96.3%/ROE 12.5% × 1.15x PB = HK$25.66 + 累计股息 HK$4.14；税后
+    12% IRR 安全上限 HK$17.49
+  valuation_anchor:
+    floor_price: 13.86
+    floor_note: 保守情景12%上限/底
+    buy_price_primary: 16.5
+    buy_price_secondary: 16.25
+    buy_label: 现价已低于税后 12% IRR 上限（HK$17.49）；左侧 ¥16.25–16.50 或右侧站稳 MA20 HK$16.87
+    valuation_met: true
+    valuation_note: 已低于税后 12% IRR 上限且稳守 MA60（HK$16.44），仅差 +1.1% 重返 MA20 转绿灯
+    t5_target_date: '2031-12-31'
+    target_horizon: 2031E
+    scenarios:
+      bear:
+        target_price: 20.43
+        label: 大灾偏多（2031E含息IRR +7.64%）
+      base:
+        target_price: 25.66
+        label: 稳态COR 96.3%（2031E+息4.14）
+      bull:
+        target_price: 30.5
+        label: AI减损优化COR+估值上移
+    irr_override_pct: 12.8
+    nonbank_metrics:
+      real_pb_or_pev: H 股 PB ~1.0x（2031E 锚 1.15x）
+      stress_div_yield_pct: 4.8
+      spread_vs_cn10y_pct: 3.29
+      target_12m_anchor: 2031E HK$25.66 + 累息 HK$4.14（税后 IRR >12%）
+      ah_routing: 纯 H 股（02328.HK）
+      solvency_or_cb_note: 独立于股债双杀的承保防御王牌
+  gate:
+    macro_gate_open: true
+    macro_gate_note: 现价 HK$16.69 贴近 MA20（HK$16.87，-1.07% 防抖带内），已达标税后 12% IRR
+    event_warning: 关注季度大灾赔付率（COR）波动
+  portfolio_role: T1 财险防御压舱核心
+  portfolio_conflict: null
+  is_t4_blacklist: false
+  research_stage: L2_初版深度定价
+  research_version: v1.0
+  next_review_date: 2027-03 下旬（年报 COR 与分红）
+  thesis: 独立于权益/债市波动的承保复利机器，现价已低于税后 12% IRR 上限，稳守 MA60 且紧贴 MA20。
+  risk_redline: 自然灾害致全年 COR 恶化破 98.5% 或有效跌破 HK$16.62 防抖线。
+  watchpoints:
+  - 跟踪放量站稳 MA20（HK$16.87）确认转绿灯
+  - 2027-03 年报核验 COR 维持 ≤96.5% 与分红率 ≥42%
+  forward_edge:
+    audit_status: DRAFT
+    leading_indicator_score: 11
+    leading_indicator_trend: 企稳 ↑
+    leading_indicator_note: 综合成本率（COR）保持行业领先，新能源车险定价系数持续优化
+    catalyst_score: 11
+    catalyst_note: 2027-03 年报 COR 兑现（≤96.5%）与分红率提升至 ≥42%
+    variant_view_score: 7
+    variant_view_note: 市场常担忧极端天气扰动承保利润，低估了规模效应与 H 股稳健复利股息价值
+    flh_bets:
+    - due_date: '2027-03-31'
+      statement: 2026 年报综合成本率（COR）≤96.5% 且分红率 ≥42%
+      prob_pct: 72
+      outcome: null

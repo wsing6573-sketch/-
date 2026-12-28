@@ -1,5 +1,5 @@
 # 行业与个股研究 · 全库唯一权威注册表（Canonical Registry v2.1）
-# 说明：单一事实源，覆盖全库 43 家已深度研究/定价标的（含 T4 排雷样本）。
+# 说明：单一事实源，覆盖全库 44 家已深度研究/定价标的（含 T4 排雷样本）。
 # build_dashboard.py 自动编译输出：
 #   1) 根目录 全库个股横比总表.md（极简横向对比总表）
 #   2) 00_索引与归档/全库个股横比总表.csv（Excel / Numbers 自由排序版）
@@ -7,7 +7,7 @@
 
 schema_version: "2.1"
 workspace_root: "/Users/xing/Projects/行业与个股研究"
-pilot_note: "v2.1 全库横比版（覆盖 8 大板块 43 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）"
+pilot_note: "v2.1 全库横比版（覆盖 8 大板块 44 家已深度研究与定价标的，一处数据源同步生成横比总表 MD/CSV 与网页看板）"
 
 macro_anchors:
   as_of: "2026-12-18"
@@ -69,7 +69,7 @@ sectors:
     name: "高端装备与机械"
     cycle_stage: "现金牛低估 · 概念溢价已出清"
     cycle_tone: "positive"
-    summary: "潍柴动力（AIDC大缸径柴发+4.8%高息）与思维列控（轨交维保底盘+高分红）均紧贴 12% 全回报击球带。"
+    summary: "潍柴动力/思维列控稳居击球带；新入库时代电气 H（03898.HK）破净 0.87x PB、新兴业务负估值、2031E 税后 IRR +21.4%，直冲待验真挑战榜前列。"
   - id: "shipping"
     name: "交通运输与航运"
     cycle_stage: "干散货景气偏高 · 等周期回落"
@@ -2112,6 +2112,54 @@ stocks:
       - "2027-04 年报核验常规分红率能否从 35.96% 恢复至 50%–65%"
       - "盯防蓝信科技收入与毛利率维持稳态（商誉缓冲 +2.08 亿元）"
       - "跟踪国铁集团 LKJ-15S 与 5G-R 换代招标兑现"
+
+  - id: "shidai"
+    name: "时代电气"
+    sector_id: "machinery"
+    sub_sector: "轨交牵引+功率半导体IDM"
+    paradigm: "growth"
+    preferred_market: "H"
+    listings:
+      - { market: "H", code: "03898.HK", currency: "HKD", price: 32.76, ma20: null, price_date: "2026-12-28", price_source: "Wind实测" }
+      - { market: "A", code: "688187.SH", currency: "CNY", price: 52.70, ma20: 48.09, price_date: "2026-12-28", price_source: "Wind实测" }
+    model_json: "05_高端装备与机械/models/shidai_valuation_results.json"
+    canonical_report: "05_高端装备与机械/final/688187_时代电气_深度研究与客观定价_20261228.md"
+    report_synced_date: "2026-12-28"
+    assumptions_as_of: "2026-12-28"
+    key_assumptions: "总股本 13.3070 亿股（回购注销后）；严口径液态净现金 19.03 亿（暂不计疑似 80 亿大额存单）；H 股折价 -46.84%，2031E 中性 ¥65.38（HK$76.46，扣 20% 税后 IRR +21.40%）"
+    valuation_anchor:
+      floor_price: 26.19
+      floor_note: "港股极端9x纯轨交底盘"
+      buy_price_primary: 48.12
+      buy_price_secondary: 42.40
+      buy_label: "H股 12% 税后买价 HK$48.12（15% 线 HK$42.40）；A股观望上限 ¥42.16"
+      valuation_met: true
+      valuation_note: "H股破净 0.873x PB、股息率 4.81%，纯轨交底盘 HK$35.73 已覆盖现价（新兴业务倒贴 -33.8 亿）；A/H 永不收敛按 10x 退出仍 +12.64%/年"
+      t5_target_date: "2031-12-31"
+      target_horizon: "2031E"
+      scenarios:
+        bear: { target_price: 38.67, label: "零增长 11x 退出（H税后 IRR +6.45%）" }
+        base: { target_price: 76.46, label: "2031E 中性 15x（H税后 IRR +21.40%）" }
+        bull: { target_price: 117.06, label: "功率半导体放量 18x（H税后 IRR +31.90%）" }
+      irr_override_pct: 21.40
+      power_law_irr_pct: null
+      odds_ratio: null
+      chip_floor: "A股 12.5x 纯轨交底盘 HK$35.73；港股极端 9.0x 底 HK$26.19；央企零质押零解禁"
+    gate:
+      macro_gate_open: true
+      macro_gate_note: "H 股近 20 日反弹 +22.0%（年内仍 -8.81%），显著低于 15% 税后买价线 HK$42.40"
+      event_warning: "待补 PDF 附注穿透：核查 9M26 经营现金流转负（-2.1 亿）及 128.8 亿其他非流/1Y非流中大额存单比例"
+    portfolio_role: "T1 超级挑战者（H股高赔率 · 待PDF升级v2.0）"
+    portfolio_conflict: null
+    is_t4_blacklist: false
+    research_stage: "L2_初版深度定价"
+    research_version: "v1.0"
+    next_review_date: "2027-04（2026年报 OCF 回款与大额存单附注）"
+    thesis: "A/H 严重撕裂（H 股折价 -46.84%）：0.87x PB 白送 77.86% 中车时代半导体+电驱+深海机器人，扣 20% 港股通税后 5 年 IRR 高达 +21.40%。"
+    risk_redline: "2026 年报 OCF 仍显著低于 30 亿、其他非流动资产大额存单占比不足 40%、时代半导体净利率跌破 10% 或取消回购与分红。"
+    watchpoints:
+      - "优先补齐 2025AR/2026H1/2026Q3 官方 PDF 穿透 128.8 亿疑似大额存单与 165 亿应收账龄"
+      - "盯防 2026 年报 Q4 旺季经营现金流（OCF）能否如期大幅转正"
 
   # ==============================================================================
   # 8. 交通运输与航运（1 家）

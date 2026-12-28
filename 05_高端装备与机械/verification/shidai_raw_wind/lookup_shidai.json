@@ -1,0 +1,35 @@
+{
+  "keyword": "时代电气",
+  "list": [
+    {
+      "category": "股票",
+      "name": "时代电气",
+      "windCode": "688187.SH"
+    },
+    {
+      "category": "股票",
+      "name": "时代电气",
+      "windCode": "3898.HK"
+    },
+    {
+      "category": "股票",
+      "name": "时代电气-ADR",
+      "windCode": "ZHUZY.OO"
+    },
+    {
+      "category": "指数",
+      "name": "万得时代电气客户指数",
+      "windCode": "SC8669389.WI"
+    },
+    {
+      "category": "指数",
+      "name": "万得时代电气供应商指数",
+      "windCode": "SC866140.WI"
+    },
+    {
+      "category": "债券",
+      "name": "11株时代CP01",
+      "windCode": "1181278.IB"
+    }
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "meta": {
+    "ticker_a": "688187.SH",
+    "ticker_h": "3898.HK",
+    "as_of": "2026-12-28",
+    "version": "v1.0",
+    "shares_total_bn": 13.30703412,
+    "shares_a_bn": 8.68907512,
+    "shares_h_bn": 4.617959,
+    "fx_hkdcny": 0.8551,
+    "fx_usdcny": 6.7017,
+    "fx_eurcny": 7.1628,
+    "price_a_cny": 52.7,
+    "price_h_hkd": 32.76,
+    "price_h_cny": 28.0131,
+    "price_a_close_1225": 51.21,
+    "price_h_hkd_close_1225": 31.6,
+    "mcap_a_part_bn": 457.91,
+    "mcap_h_part_bn": 129.36,
+    "mcap_combined_ah_bn": 587.28,
+    "mcap_all_a_equiv_bn": 701.28,
+    "mcap_all_h_equiv_bn": 372.77,
+    "ah_premium_pct": 88.13,
+    "h_discount_pct": 46.84,
+    "rev_ttm_bn": 306.9,
+    "np_ttm_bn": 41.81,
+    "nongaap_ttm_bn": 40.07,
+    "strict_net_cash_9m26_bn": 19.03,
+    "total_debt_9m26_bn": 13.3
+  },
+  "deconceptualized_floor": {
+    "conservative_9.0x_H_anchor": {
+      "rail_steady_np": 31.0,
+      "pe_multiple": 9.0,
+      "floor_total_bn": 298.03,
+      "floor_per_share_cny": 22.4,
+      "floor_per_share_hkd": 26.19,
+      "implied_emerging_at_all_A_bn": 403.25,
+      "implied_emerging_at_combined_AH_bn": 289.25,
+      "implied_emerging_at_all_H_bn": 74.74
+    },
+    "base_12.5x_A_anchor": {
+      "rail_steady_np": 31.0,
+      "pe_multiple": 12.5,
+      "floor_total_bn": 406.53,
+      "floor_per_share_cny": 30.55,
+      "floor_per_share_hkd": 35.73,
+      "implied_emerging_at_all_A_bn": 294.75,
+      "implied_emerging_at_combined_AH_bn": 180.75,
+      "implied_emerging_at_all_H_bn": -33.76
+    },
+    "peer_13.5x": {
+      "rail_steady_np": 31.0,
+      "pe_multiple": 13.5,
+      "floor_total_bn": 437.53,
+      "floor_per_share_cny": 32.88,
+      "floor_per_share_hkd": 38.45,
+      "implied_emerging_at_all_A_bn": 263.75,
+      "implied_emerging_at_combined_AH_bn": 149.75,
+      "implied_emerging_at_all_H_bn": -64.76
+    }
+  },
+  "sotp_2027e": {
+    "bear": {
+      "rail_val_bn": 335.5,
+      "semi_attrib_np_27e_bn": 7.4,
+      "semi_attrib_val_bn": 103.55,
+      "semi_minority_val_bn": 29.45,
+      "nev_val_bn": 25.2,
+      "ocean_val_bn": 19.8,
+      "ind_ren_val_bn": 9.0,
+      "strict_net_cash_bn": 19.03,
+      "total_val_bn": 512.09,
+      "per_share_cny": 38.48,
+      "per_share_hkd": 45.0,
+      "upside_vs_A_pct": -26.98,
+      "upside_vs_H_pct": 37.37,
+      "memo_with_80bn_cd_per_share_cny": 44.49,
+      "memo_with_80bn_cd_per_share_hkd": 52.03
+    },
+    "base": {
+      "rail_val_bn": 442.0,
+      "semi_attrib_np_27e_bn": 8.95,
+      "semi_attrib_val_bn": 161.17,
+      "semi_minority_val_bn": 45.83,
+      "nev_val_bn": 42.0,
+      "ocean_val_bn": 35.0,
+      "ind_ren_val_bn": 15.2,
+      "strict_net_cash_bn": 19.03,
+      "total_val_bn": 714.4,
+      "per_share_cny": 53.69,
+      "per_share_hkd": 62.78,
+      "upside_vs_A_pct": 1.87,
+      "upside_vs_H_pct": 91.65,
+      "memo_with_80bn_cd_per_share_cny": 59.7,
+      "memo_with_80bn_cd_per_share_hkd": 69.81
+    },
+    "bull": {
+      "rail_val_bn": 529.25,
+      "semi_attrib_np_27e_bn": 10.9,
+      "semi_attrib_val_bn": 239.81,
+      "semi_minority_val_bn": 68.19,
+      "nev_val_bn": 62.4,
+      "ocean_val_bn": 51.0,
+      "ind_ren_val_bn": 24.0,
+      "strict_net_cash_bn": 19.03,
+      "total_val_bn": 925.49,
+      "per_share_cny": 69.55,
+      "per_share_hkd": 81.33,
+      "upside_vs_A_pct": 31.97,
+      "upside_vs_H_pct": 148.27,
+      "memo_with_80bn_cd_per_share_cny": 75.56,
+      "memo_with_80bn_cd_per_share_hkd": 88.36
+    }
+  },
+  "dcf_fcff_10y": {
+    "bear": {
+      "pv_fcff_bn": 213.13,
+      "pv_tv_bn": 223.35,
+      "ev_bn": 436.48,
+      "strict_net_cash_bn": 19.03,
+      "minority_mv_deducted_bn": 35.09,
+      "equity_val_bn": 420.43,
+      "per_share_cny": 31.59,
+      "per_share_hkd": 36.95,
+      "upside_vs_A_pct": -40.05,
+      "upside_vs_H_pct": 12.78,
+      "schedule": [
+        {
+          "year": 2026,
+          "rev": 304.2,
+          "ebit": 44.1,
+          "da": 19.5,
+          "capex": 31.9,
+          "fcff": 21.0,
+          "pv": 19.2
+        },
+        {
+          "year": 2027,
+          "rev": 316.4,
+          "ebit": 44.3,
+          "da": 21.5,
+          "capex": 31.6,
+          "fcff": 24.8,
+          "pv": 20.7
+        },
+        {
+          "year": 2028,
+          "rev": 327.5,
+          "ebit": 45.2,
+          "da": 22.9,
+          "capex": 26.2,
+          "fcff": 32.7,
+          "pv": 24.9
+        },
+        {
+          "year": 2029,
+          "rev": 337.3,
+          "ebit": 46.5,
+          "da": 22.9,
+          "capex": 23.6,
+          "fcff": 36.8,
+          "pv": 25.6
+        },
+        {
+          "year": 2030,
+          "rev": 347.4,
+          "ebit": 46.9,
+          "da": 22.6,
+          "capex": 22.6,
+          "fcff": 37.7,
+          "pv": 24.0
+        },
+        {
+          "year": 2031,
+          "rev": 356.1,
+          "ebit": 48.1,
+          "da": 22.1,
+          "capex": 21.4,
+          "fcff": 39.8,
+          "pv": 23.1
+        },
+        {
+          "year": 2032,
+          "rev": 365.0,
+          "ebit": 48.2,
+          "da": 21.2,
+          "capex": 20.1,
+          "fcff": 40.2,
+          "pv": 21.3
+        },
+        {
+          "year": 2033,
+          "rev": 372.3,
+          "ebit": 48.4,
+          "da": 20.5,
+          "capex": 19.4,
+          "fcff": 40.8,
+          "pv": 19.8
+        },
+        {
+          "year": 2034,
+          "rev": 379.8,
+          "ebit": 49.4,
+          "da": 19.7,
+          "capex": 19.0,
+          "fcff": 41.3,
+          "pv": 18.2
+        },
+        {
+          "year": 2035,
+          "rev": 387.4,
+          "ebit": 49.6,
+          "da": 19.4,
+          "capex": 19.4,
+          "fcff": 40.7,
+          "pv": 16.4
+        }
+      ]
+    },
+    "base": {
+      "pv_fcff_bn": 322.85,
+      "pv_tv_bn": 523.61,
+      "ev_bn": 846.46,
+      "strict_net_cash_bn": 19.03,
+      "minority_mv_deducted_bn": 45.83,
+      "equity_val_bn": 819.66,
+      "per_share_cny": 61.6,
+      "per_share_hkd": 72.03,
+      "upside_vs_A_pct": 16.88,
+      "upside_vs_H_pct": 119.88,
+      "schedule": [
+        {
+          "year": 2026,
+          "rev": 312.9,
+          "ebit": 48.5,
+          "da": 19.4,
+          "capex": 31.3,
+          "fcff": 24.6,
+          "pv": 22.7
+        },
+        {
+          "year": 2027,
+          "rev": 337.9,
+          "ebit": 53.4,
+          "da": 21.6,
+          "capex": 32.1,
+          "fcff": 30.5,
+          "pv": 25.9
+        },
+        {
+          "year": 2028,
+          "rev": 363.2,
+          "ebit": 58.8,
+          "da": 23.6,
+          "capex": 27.2,
+          "fcff": 42.0,
+          "pv": 32.9
+        },
+        {
+          "year": 2029,
+          "rev": 388.7,
+          "ebit": 64.1,
+          "da": 24.9,
+          "capex": 25.3,
+          "fcff": 49.8,
+          "pv": 35.9
+        },
+        {
+          "year": 2030,
+          "rev": 413.9,
+          "ebit": 69.5,
+          "da": 25.7,
+          "capex": 24.8,
+          "fcff": 55.8,
+          "pv": 37.1
+        },
+        {
+          "year": 2031,
+          "rev": 438.8,
+          "ebit": 73.7,
+          "da": 25.4,
+          "capex": 24.1,
+          "fcff": 60.0,
+          "pv": 36.8
+        },
+        {
+          "year": 2032,
+          "rev": 462.9,
+          "ebit": 76.4,
+          "da": 25.5,
+          "capex": 24.1,
+          "fcff": 62.5,
+          "pv": 35.3
+        },
+        {
+          "year": 2033,
+          "rev": 483.7,
+          "ebit": 78.4,
+          "da": 25.2,
+          "capex": 24.2,
+          "fcff": 64.6,
+          "pv": 33.6
+        },
+        {
+          "year": 2034,
+          "rev": 503.1,
+          "ebit": 80.5,
+          "da": 25.2,
+          "capex": 24.1,
+          "fcff": 66.8,
+          "pv": 32.0
+        },
+        {
+          "year": 2035,
+          "rev": 520.7,
+          "ebit": 82.3,
+          "da": 25.0,
+          "capex": 23.4,
+          "fcff": 69.3,
+          "pv": 30.6
+        }
+      ]
+    },
+    "bull": {
+      "pv_fcff_bn": 409.89,
+      "pv_tv_bn": 859.71,
+      "ev_bn": 1269.61,
+      "strict_net_cash_bn": 19.03,
+      "minority_mv_deducted_bn": 68.19,
+      "equity_val_bn": 1220.45,
+      "per_share_cny": 91.71,
+      "per_share_hkd": 107.26,
+      "upside_vs_A_pct": 74.03,
+      "upside_vs_H_pct": 227.4,
+      "schedule": [
+        {
+          "year": 2026,
+          "rev": 315.7,
+          "ebit": 50.5,
+          "da": 18.9,
+          "capex": 30.0,
+          "fcff": 28.2,
+          "pv": 26.1
+        },
+        {
+          "year": 2027,
+          "rev": 350.5,
+          "ebit": 58.9,
+          "da": 21.4,
+          "capex": 29.8,
+          "fcff": 37.1,
+          "pv": 31.8
+        },
+        {
+          "year": 2028,
+          "rev": 387.3,
+          "ebit": 67.8,
+          "da": 23.2,
+          "capex": 27.1,
+          "fcff": 49.1,
+          "pv": 39.0
+        },
+        {
+          "year": 2029,
+          "rev": 424.0,
+          "ebit": 76.3,
+          "da": 24.6,
+          "capex": 25.4,
+          "fcff": 59.7,
+          "pv": 43.9
+        },
+        {
+          "year": 2030,
+          "rev": 462.2,
+          "ebit": 84.6,
+          "da": 25.9,
+          "capex": 25.4,
+          "fcff": 68.0,
+          "pv": 46.3
+        },
+        {
+          "year": 2031,
+          "rev": 499.2,
+          "ebit": 91.4,
+          "da": 27.0,
+          "capex": 26.0,
+          "fcff": 74.7,
+          "pv": 47.1
+        },
+        {
+          "year": 2032,
+          "rev": 534.1,
+          "ebit": 96.1,
+          "da": 27.2,
+          "capex": 26.7,
+          "fcff": 78.9,
+          "pv": 46.0
+        },
+        {
+          "year": 2033,
+          "rev": 566.2,
+          "ebit": 99.6,
+          "da": 27.7,
+          "capex": 27.2,
+          "fcff": 82.5,
+          "pv": 44.6
+        },
+        {
+          "year": 2034,
+          "rev": 594.5,
+          "ebit": 102.8,
+          "da": 27.9,
+          "capex": 26.8,
+          "fcff": 86.6,
+          "pv": 43.3
+        },
+        {
+          "year": 2035,
+          "rev": 618.3,
+          "ebit": 105.1,
+          "da": 27.8,
+          "capex": 26.0,
+          "fcff": 90.1,
+          "pv": 41.7
+        }
+      ]
+    },
+    "sensitivity_base_cny": {
+      "WACC=7.5%": {
+        "g=1.5%": 66.31,
+        "g=2.0%": 70.43,
+        "g=2.5%": 75.36,
+        "g=3.0%": 81.4
+      },
+      "WACC=8.0%": {
+        "g=1.5%": 60.56,
+        "g=2.0%": 63.9,
+        "g=2.5%": 67.85,
+        "g=3.0%": 72.59
+      },
+      "WACC=8.5%": {
+        "g=1.5%": 55.65,
+        "g=2.0%": 58.39,
+        "g=2.5%": 61.6,
+        "g=3.0%": 65.38
+      },
+      "WACC=9.0%": {
+        "g=1.5%": 51.39,
+        "g=2.0%": 53.68,
+        "g=2.5%": 56.31,
+        "g=3.0%": 59.39
+      },
+      "WACC=9.5%": {
+        "g=1.5%": 47.68,
+        "g=2.0%": 49.6,
+        "g=2.5%": 51.79,
+        "g=3.0%": 54.32
+      }
+    }
+  },
+  "t5_2031e_irr": {
+    "conservative": {
+      "rev_2031_bn": 330.0,
+      "nongaap_np_2031_bn": 40.0,
+      "exit_pe": 11.0,
+      "term_mcap_bn": 440.0,
+      "term_ps_cny": 33.07,
+      "term_ps_hkd": 38.67,
+      "cum_5y_div_cny": 5.73,
+      "irr_a_ex_div_pct": -8.9,
+      "irr_a_total_pct": -6.27,
+      "irr_h_ex_div_pct": 3.37,
+      "irr_h_pretax_pct": 7.22,
+      "irr_h_after20pct_tax_pct": 6.45,
+      "buy_cap_12pct_a_cny": 22.9,
+      "buy_cap_15pct_a_cny": 20.29,
+      "buy_cap_12pct_ex_div_cny": 18.76,
+      "buy_cap_15pct_ex_div_cny": 16.44,
+      "buy_cap_12pct_h_net_hkd": 25.81,
+      "buy_cap_15pct_h_net_hkd": 22.82
+    },
+    "neutral": {
+      "rev_2031_bn": 425.0,
+      "nongaap_np_2031_bn": 58.0,
+      "exit_pe": 15.0,
+      "term_mcap_bn": 870.0,
+      "term_ps_cny": 65.38,
+      "term_ps_hkd": 76.46,
+      "cum_5y_div_cny": 7.14,
+      "irr_a_ex_div_pct": 4.41,
+      "irr_a_total_pct": 6.88,
+      "irr_h_ex_div_pct": 18.47,
+      "irr_h_pretax_pct": 22.13,
+      "irr_h_after20pct_tax_pct": 21.4,
+      "buy_cap_12pct_a_cny": 42.16,
+      "buy_cap_15pct_a_cny": 37.19,
+      "buy_cap_12pct_ex_div_cny": 37.1,
+      "buy_cap_15pct_ex_div_cny": 32.5,
+      "buy_cap_12pct_h_net_hkd": 48.12,
+      "buy_cap_15pct_h_net_hkd": 42.4
+    },
+    "optimistic": {
+      "rev_2031_bn": 510.0,
+      "nongaap_np_2031_bn": 74.0,
+      "exit_pe": 18.0,
+      "term_mcap_bn": 1332.0,
+      "term_ps_cny": 100.1,
+      "term_ps_hkd": 117.06,
+      "cum_5y_div_cny": 8.38,
+      "irr_a_ex_div_pct": 13.69,
+      "irr_a_total_pct": 16.11,
+      "irr_h_ex_div_pct": 29.01,
+      "irr_h_pretax_pct": 32.63,
+      "irr_h_after20pct_tax_pct": 31.9,
+      "buy_cap_12pct_a_cny": 62.67,
+      "buy_cap_15pct_a_cny": 55.19,
+      "buy_cap_12pct_ex_div_cny": 56.8,
+      "buy_cap_15pct_ex_div_cny": 49.77,
+      "buy_cap_12pct_h_net_hkd": 71.91,
+      "buy_cap_15pct_h_net_hkd": 63.27
+    }
+  },
+  "rubric": {
+    "benchmark_note": "v1.0 未完成官方 PDF 附注 4 黄金页穿透审计，验真完备度严格封顶 5/10，总分严禁超过已验真 v2.0 标杆（华峰 81 分、思维列控 GREEN）",
+    "items": [
+      {
+        "dim": "护城河与行业地位",
+        "max": 20,
+        "a_score": 17,
+        "h_score": 17,
+        "note": "城轨牵引14年市占第一(60.9%)+功率半导体IDM; 但NEV电驱与新能源竞争烈"
+      },
+      {
+        "dim": "盈利质量与毛利率韧性",
+        "max": 20,
+        "a_score": 13,
+        "h_score": 13,
+        "note": "扣非纯度97%轨交GM 41.3%, 但新兴GM 28.2%→21.2%下滑且ROE仅9.8%"
+      },
+      {
+        "dim": "现金流与资产负债健康",
+        "max": 20,
+        "a_score": 12,
+        "h_score": 12,
+        "note": "9M26 OCF -2.1亿/FCF持续为负(重CapEx), AR 165亿/存货105亿, 128.8亿其他非流待核"
+      },
+      {
+        "dim": "治理与股东回报",
+        "max": 15,
+        "a_score": 12,
+        "h_score": 12,
+        "note": "央企零质押零限售+回购注销+37%分红+特别股息; 半导体22.14%少数股东权益摊薄"
+      },
+      {
+        "dim": "估值赔率与安全边际",
+        "max": 15,
+        "a_score": 8,
+        "h_score": 14,
+        "note": "A股52.70贴合中性SOTP(IRR<9%); H股32.76港元0.87x PB/新兴业务负估值"
+      },
+      {
+        "dim": "验真完备度(PDF穿透)",
+        "max": 10,
+        "a_score": 5,
+        "h_score": 5,
+        "note": "v1.0仅Wind结构化+公开披露, 尚未穿透PDF附注4黄金页"
+      }
+    ],
+    "total_a": 67,
+    "signal_a": "YELLOW",
+    "total_h": 73,
+    "signal_h": "YELLOW+ (高赔率候选, 待PDF升级v2.0)"
+  }
+}

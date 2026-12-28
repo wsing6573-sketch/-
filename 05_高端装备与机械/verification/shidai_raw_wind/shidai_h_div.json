@@ -1,0 +1,87 @@
+{
+  "data": {
+    "data": [
+      {
+        "columns": [
+          {
+            "name": "Wind代码",
+            "type": "string"
+          },
+          {
+            "name": "证券简称",
+            "type": "string"
+          },
+          {
+            "name": "2026年中报每股股利_税前",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2026年中报每股股利_税后",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2026年三季报每股股利_税前",
+            "type": "number",
+            "unit": "元"
+          },
+          {
+            "name": "2026年三季报每股股利_税后",
+            "type": "number",
+            "unit": "元"
+          }
+        ],
+        "rows": [
+          [
+            "688187.SH",
+            "时代电气",
+            0.46,
+            0.46,
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "columns": [
+          {
+            "name": "证券简称",
+            "type": "string"
+          },
+          {
+            "name": "2026年上半年内地股票累计分红金额",
+            "type": "number",
+            "unit": "万人民币元"
+          }
+        ],
+        "rows": [
+          [
+            "时代电气",
+            61212.357
+          ]
+        ]
+      },
+      {
+        "columns": [
+          {
+            "name": "证券简称",
+            "type": "string"
+          },
+          {
+            "name": "2026年上半年内地股票累计分红金额",
+            "type": "number",
+            "unit": "万人民币元"
+          }
+        ],
+        "rows": [
+          [
+            "时代电气",
+            87826.4252
+          ]
+        ]
+      }
+    ]
+  },
+  "error": null
+}

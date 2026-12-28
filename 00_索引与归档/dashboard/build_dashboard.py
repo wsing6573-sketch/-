@@ -193,8 +193,10 @@ def light_emoji(code: str) -> str:
 
 def compute_bubble_leaderboard(stocks: List[Dict[str, Any]], sectors: List[Dict[str, Any]]) -> Dict[str, Any]:
     """
-    动态活水池冒泡评分引擎（0–100 分）：
-    - 赔率与折价 35 分 + 向下安全垫与盈亏比 20 分 + 验真硬度 20 分 + 趋势与时效 15 分 + 组合稀缺性 10 分
+    动态活水池「攻守双引擎」冒泡评分引擎（0–100 分，防守 55 + 前瞻进攻 45）：
+    - 防守底盘 (55)：赔率与折价 20 + 向下安全垫与盈亏比 15 + 验真硬度(PDF 3/3 门禁) 20
+    - 前瞻进攻 (45)：领先指标二阶导 15 + 催化清晰度与时间窗 15 + 预期差(Variant View) 10 + 组合稀缺性 5
+    - MA20 趋势从总分中解绑，作为独立“时机闸门”展示（区分好标的 vs 好买点）
     - 防纸老虎门禁：未过 PDF 3/3 的标的不得直接冒泡挤走 L3 已穿透持仓，先入“待验真挑战席”
     - 换仓滞回阈值：挑战者总分领先末位核心席位 >= 6.0 分才触发正式替换建议
     """
@@ -205,62 +207,73 @@ def compute_bubble_leaderboard(stocks: List[Dict[str, Any]], sectors: List[Dict[
     CORE_8_IDS = {"zijin", "gfsec", "picc_pc", "siwei", "yunlv", "jchx", "weichai", "actions"}
     LOW_CORR_SECTORS = {"pharma", "machinery", "semi_equip", "aiot", "analog"}
     HURDLE_PTS = 6.0
+    today = dt.date.today()
+
+    flh_upcoming: List[Dict[str, Any]] = []
+    brier_items: List[float] = []
 
     for s in stocks:
         c = s["computed"]
         if s.get("is_t4_blacklist"):
             c["bubble"] = {
                 "total_score": 0.0,
+                "defense_score": 0.0,
+                "forward_score": 0.0,
                 "odds_score": 0.0,
                 "floor_score": 0.0,
                 "audit_score": 0.0,
-                "trend_score": 0.0,
+                "leading_score": 0.0,
+                "catalyst_score": 0.0,
+                "variant_score": 0.0,
                 "diversify_score": 0.0,
+                "has_forward_card": False,
+                "timing_gate": "T4 禁买",
                 "pdf_gate_pass": False,
                 "bubble_rank": 999,
                 "bubble_tier": "T4_ISOLATED",
             }
             continue
 
-        # 1. 赔率与折价 (0-35)
+        # === 防守底盘 (55 分) ===
+        # 1. 赔率与折价 (0-20)
         gap = c.get("buy_gap_pct")
         if gap is None:
-            odds = 8.0
+            odds = 4.5
         elif gap <= -5.0:
-            odds = 35.0
+            odds = 20.0
         elif gap <= 0.0:
-            odds = 30.0 + (-gap / 5.0) * 5.0
+            odds = 17.0 + (-gap / 5.0) * 3.0
         elif gap <= 10.0:
-            odds = 22.0 + ((10.0 - gap) / 10.0) * 8.0
+            odds = 12.5 + ((10.0 - gap) / 10.0) * 4.5
         elif gap <= 25.0:
-            odds = 12.0 + ((25.0 - gap) / 15.0) * 10.0
+            odds = 7.0 + ((25.0 - gap) / 15.0) * 5.5
         elif gap <= 50.0:
-            odds = 4.0 + ((50.0 - gap) / 25.0) * 8.0
+            odds = 2.0 + ((50.0 - gap) / 25.0) * 5.0
         else:
-            odds = _clamp(4.0 - (gap - 50.0) / 25.0 * 4.0, 0.0, 4.0)
+            odds = _clamp(2.0 - (gap - 50.0) / 25.0 * 2.0, 0.0, 2.0)
 
-        # 2. 向下安全垫与盈亏比 (0-20)
+        # 2. 向下安全垫与盈亏比 (0-15)
         dd = c.get("downside_to_floor_pct")
         if dd is None:
-            dd_pts = 3.0
+            dd_pts = 2.0
         else:
             dd_abs = abs(dd)
             if dd_abs <= 5.0:
-                dd_pts = 10.0
+                dd_pts = 7.5
             elif dd_abs >= 45.0:
                 dd_pts = 0.0
             else:
-                dd_pts = (45.0 - dd_abs) / 40.0 * 10.0
+                dd_pts = (45.0 - dd_abs) / 40.0 * 7.5
 
         rr = c.get("reward_risk_ratio")
         if rr is None:
-            rr_pts = 3.0
+            rr_pts = 2.0
         elif rr >= 10.0:
-            rr_pts = 10.0
+            rr_pts = 7.5
         elif rr <= 0.5:
             rr_pts = 0.0
         else:
-            rr_pts = _clamp(rr / 10.0 * 10.0, 0.0, 10.0)
+            rr_pts = _clamp(rr / 10.0 * 7.5, 0.0, 7.5)
         floor_sc = round(dd_pts + rr_pts, 1)
 
         # 3. 验真硬度 (0-20)
@@ -281,52 +294,80 @@ def compute_bubble_leaderboard(stocks: List[Dict[str, Any]], sectors: List[Dict[
             audit_sc = 2.0
         pdf_gate_pass = pdf_cnt >= 3
 
-        # 4. 趋势与时效 (0-15)
-        ma_dev = c.get("ma20_dev_pct")
-        if ma_dev is None:
-            ma_pts = 3.0
-        elif ma_dev >= 0.0:
-            ma_pts = 10.0
-        elif ma_dev >= -5.0:
-            ma_pts = 7.0
-        elif ma_dev >= -10.0:
-            ma_pts = 4.0
-        else:
-            ma_pts = 1.0
+        defense_sc = round(odds + floor_sc + audit_sc, 1)
 
-        lag = c.get("price_date_lag_days") or 0
-        if lag <= 3:
-            fresh_pts = 5.0
-        elif lag <= 7:
-            fresh_pts = 3.0
+        # === 前瞻进攻 (45 分) ===
+        fe = s.get("forward_edge") or {}
+        has_fe = bool(fe)
+        if has_fe:
+            leading_sc = float(_clamp(float(fe.get("leading_indicator_score", 6.0)), 0.0, 15.0))
+            catalyst_sc = float(_clamp(float(fe.get("catalyst_score", 6.0)), 0.0, 15.0))
+            variant_sc = float(_clamp(float(fe.get("variant_view_score", 4.0)), 0.0, 10.0))
+            for bet in fe.get("flh_bets") or []:
+                outcome = bet.get("outcome")
+                prob = float(bet.get("prob_pct", 50)) / 100.0
+                if outcome in (0, 1):
+                    brier_items.append((prob - float(outcome)) ** 2)
+                else:
+                    due_str = str(bet.get("due_date") or "")
+                    days_left = None
+                    try:
+                        days_left = (dt.date.fromisoformat(due_str) - today).days
+                    except Exception:
+                        pass
+                    flh_upcoming.append({
+                        "name": s["name"],
+                        "code": c["primary_code"],
+                        "due_date": due_str,
+                        "days_left": days_left,
+                        "statement": bet.get("statement", ""),
+                        "prob_pct": bet.get("prob_pct", 50),
+                    })
         else:
-            fresh_pts = 1.0
-        trend_sc = round(ma_pts + fresh_pts, 1)
+            # 未填前瞻卡的标的给保守中性基准（不编造），激励逐只补齐
+            leading_sc, catalyst_sc, variant_sc = 6.0, 6.0, 4.0
 
-        # 5. 组合稀缺性 (0-10)
         sec_id = s.get("sector_id", "")
         if sec_id in LOW_CORR_SECTORS:
-            div_sc = 9.0
-        elif sec_id == "nonbank":
-            div_sc = 6.0
-        else:
             div_sc = 5.0
+        elif sec_id == "nonbank":
+            div_sc = 3.0
+        else:
+            div_sc = 2.5
 
-        total = round(odds + floor_sc + audit_sc + trend_sc + div_sc, 1)
+        forward_sc = round(leading_sc + catalyst_sc + variant_sc + div_sc, 1)
+
+        # 独立时机闸门（不计入总分，解耦“好标的”与“好买点”）
+        ma_dev = c.get("ma20_dev_pct")
+        if ma_dev is None:
+            timing_gate = "待补MA20"
+        elif ma_dev >= 0.0:
+            timing_gate = f"站上MA20 ({ma_dev:+.1f}%)"
+        elif ma_dev >= -5.0:
+            timing_gate = f"贴近MA20 ({ma_dev:+.1f}%)"
+        else:
+            timing_gate = f"破MA20 ({ma_dev:+.1f}%)"
+
+        total = round(defense_sc + forward_sc, 1)
         tier = "VERIFIED_POOL" if pdf_gate_pass else "CHALLENGER_NEED_PDF"
         c["bubble"] = {
             "total_score": total,
+            "defense_score": defense_sc,
+            "forward_score": forward_sc,
             "odds_score": round(odds, 1),
             "floor_score": floor_sc,
             "audit_score": audit_sc,
-            "trend_score": trend_sc,
+            "leading_score": round(leading_sc, 1),
+            "catalyst_score": round(catalyst_sc, 1),
+            "variant_score": round(variant_sc, 1),
             "diversify_score": div_sc,
+            "has_forward_card": has_fe,
+            "timing_gate": timing_gate,
             "pdf_gate_pass": pdf_gate_pass,
             "bubble_rank": 0,
             "bubble_tier": tier,
         }
 
-    # Global rank among non-T4
     ranked = sorted(
         [s for s in stocks if not s.get("is_t4_blacklist")],
         key=lambda x: (-x["computed"]["bubble"]["total_score"], x["computed"]["buy_gap_pct"] if x["computed"]["buy_gap_pct"] is not None else 999.0),
@@ -337,7 +378,6 @@ def compute_bubble_leaderboard(stocks: List[Dict[str, Any]], sectors: List[Dict[
     verified_top = [s for s in ranked if s["computed"]["bubble"]["pdf_gate_pass"]][:10]
     pending_pdf_top = [s for s in ranked if not s["computed"]["bubble"]["pdf_gate_pass"]][:6]
 
-    # Swap check: any verified NON-core stock beating the lowest verified Core-8 stock by >= HURDLE_PTS
     core_verified = sorted(
         [s for s in ranked if s["id"] in CORE_8_IDS and s["computed"]["bubble"]["pdf_gate_pass"]],
         key=lambda x: x["computed"]["bubble"]["total_score"],
@@ -360,6 +400,9 @@ def compute_bubble_leaderboard(stocks: List[Dict[str, Any]], sectors: List[Dict[
                         "delta": delta,
                     })
 
+    flh_upcoming.sort(key=lambda x: (x["days_left"] if x["days_left"] is not None else 9999, x["due_date"]))
+    brier_score = round(sum(brier_items) / len(brier_items), 4) if brier_items else None
+
     def _pack(s: Dict[str, Any]) -> Dict[str, Any]:
         b = s["computed"]["bubble"]
         return {
@@ -372,17 +415,28 @@ def compute_bubble_leaderboard(stocks: List[Dict[str, Any]], sectors: List[Dict[
             "pdf_count": (s["computed"].get("filings") or {}).get("present_count", 0),
             "version": s.get("research_version", ""),
             "total_score": b["total_score"],
+            "defense_score": b["defense_score"],
+            "forward_score": b["forward_score"],
             "odds_score": b["odds_score"],
             "floor_score": b["floor_score"],
             "audit_score": b["audit_score"],
-            "trend_score": b["trend_score"],
+            "leading_score": b["leading_score"],
+            "catalyst_score": b["catalyst_score"],
+            "variant_score": b["variant_score"],
             "diversify_score": b["diversify_score"],
+            "has_forward_card": b["has_forward_card"],
+            "timing_gate": b["timing_gate"],
             "buy_gap_pct": s["computed"]["buy_gap_pct"],
             "light": s["computed"]["light"]["code"],
         }
 
     return {
+        "mode": "defense_55_forward_45",
         "hurdle_pts": HURDLE_PTS,
+        "forward_cards_filled": sum(1 for s in stocks if not s.get("is_t4_blacklist") and s["computed"]["bubble"]["has_forward_card"]),
+        "brier_score": brier_score,
+        "brier_settled_count": len(brier_items),
+        "flh_upcoming": flh_upcoming,
         "verified_top10": [_pack(s) for s in verified_top],
         "challengers_need_pdf": [_pack(s) for s in pending_pdf_top],
         "swap_signals": swap_signals,
@@ -452,41 +506,54 @@ def write_master_comparison_outputs(snapshot: Dict[str, Any]) -> None:
             )
         lines.append("")
 
-    # Dynamic Bubble Leaderboard (活水池冒泡榜)
+    # Dynamic Bubble Leaderboard (活水池攻守双引擎冒泡榜)
     bubble = snapshot.get("bubble_leaderboard")
     if bubble:
-        lines.append("## 零之二、活水池冒泡排行榜（防纸老虎门禁 `PDF 3/3` + 换仓滞回阈值 `≥ 6 分`）")
+        brier_txt = f"`{bubble['brier_score']:.4f}`（已结算 {bubble['brier_settled_count']} 条）" if bubble.get("brier_score") is not None else "待到期结算（试点 10 家已挂钩 FLH）"
+        lines.append(f"## 零之二、活水池「攻守双引擎」冒泡排行榜（防守 55 + 前瞻 45｜`PDF 3/3` 门禁｜阈值 `≥ {bubble['hurdle_pts']} 分`）")
         lines.append("")
+        lines.append(f"> **前瞻卡覆盖**：`{bubble.get('forward_cards_filled', 0)}` 家已填（其余给保守中性 `16/40` 待补卡） ｜ **Brier 校准分**：{brier_txt}")
         if bubble.get("swap_signals"):
             for sw in bubble["swap_signals"]:
                 lines.append(
                     f"> **🔥 触发冒泡替换建议**：`{sw['in_name']}` (`{sw['in_code']}`，**{sw['in_score']} 分**) "
-                    f"领先核心末位 `{sw['out_name']}` (`{sw['out_code']}`，{sw['out_score']} 分) **`+{sw['delta']} 分`**（≥ {bubble['hurdle_pts']} 分阈值）"
+                    f"领先核心末位 `{sw['out_name']}` (`{sw['out_code']}`，{sw['out_score']} 分) **`+{sw['delta']} 分`**"
                 )
-            lines.append("")
         else:
-            lines.append(f"> 当前无非核心 `PDF 3/3` 标的领先核心末位达到 `+{bubble['hurdle_pts']} 分` 替换阈值，继续观察蓄势。")
-            lines.append("")
+            lines.append(f"> 当前无非核心 `PDF 3/3` 标的领先核心末位达到 `+{bubble['hurdle_pts']} 分` 替换阈值。")
+        lines.append("")
         lines.append("### 1. 已穿透活水池 `Top 10`（`PDF 3/3` 正式在桌席位）")
-        lines.append("| 席位 | 标的 | 板块 | **冒泡总分** | 赔率(35) | 安全垫(20) | 验真(20) | 趋势时效(15) | 稀缺(10) | 距建仓价 | 核心8席 |")
-        lines.append("| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |")
+        lines.append("| 席位 | 标的 | **总分** | 防守(55) | 前瞻(45) | 领先/催化/预期差 | 前瞻卡 | 时机闸门（独立） | 核心8席 |")
+        lines.append("| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |")
         for i, row in enumerate(bubble.get("verified_top10", []), 1):
             c8 = "⭐" if row["in_core_8"] else "新挑战"
+            fc = "✓" if row.get("has_forward_card") else "待补"
             lines.append(
-                f"| {i} | **{row['name']}** (`{row['code']}`) | {row['sector']} | **`{row['total_score']:.1f}`** | "
-                f"{row['odds_score']:.1f} | {row['floor_score']:.1f} | {row['audit_score']:.1f} | "
-                f"{row['trend_score']:.1f} | {row['diversify_score']:.1f} | `{fmt_num(row['buy_gap_pct'], suffix='%', signed=True)}` | {c8} |"
+                f"| {i} | **{row['name']}** (`{row['code']}`) | **`{row['total_score']:.1f}`** | "
+                f"{row['defense_score']:.1f} | {row['forward_score']:.1f} | "
+                f"`{row['leading_score']:.0f}/{row['catalyst_score']:.0f}/{row['variant_score']:.0f}` | {fc} | "
+                f"{row.get('timing_gate', '—')} | {c8} |"
             )
         lines.append("")
         lines.append("### 2. 待验真挑战席（高分但缺 `PDF 3/3`，补齐后方可正式冒泡上桌）")
-        lines.append("| 全库排名 | 标的 | 板块 | **冒泡总分** | PDF | 验真得分 | 距建仓价 | 状态 |")
-        lines.append("| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |")
+        lines.append("| 全库排名 | 标的 | **总分** | 防守(55) | 前瞻(45) | PDF | 距建仓价 | 时机闸门 |")
+        lines.append("| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |")
         for row in bubble.get("challengers_need_pdf", []):
             lines.append(
-                f"| #{row['rank']} | **{row['name']}** (`{row['code']}`) | {row['sector']} | **`{row['total_score']:.1f}`** | "
-                f"`{row['pdf_count']}/3` | {row['audit_score']:.1f}/20 | `{fmt_num(row['buy_gap_pct'], suffix='%', signed=True)}` | 待补PDF解锁 |"
+                f"| #{row['rank']} | **{row['name']}** (`{row['code']}`) | **`{row['total_score']:.1f}`** | "
+                f"{row['defense_score']:.1f} | {row['forward_score']:.1f} | `{row['pdf_count']}/3` | "
+                f"`{fmt_num(row['buy_gap_pct'], suffix='%', signed=True)}` | {row.get('timing_gate', '—')} |"
             )
         lines.append("")
+        flh_list = bubble.get("flh_upcoming", [])
+        if flh_list:
+            lines.append("### 3. 未来前瞻假设（FLH）到期复盘清单（Brier 校准闭环）")
+            lines.append("| 到期日 | 剩余天数 | 标的 | 可证伪前瞻假设 | 事前概率 |")
+            lines.append("| :---: | :---: | :--- | :--- | :---: |")
+            for b in flh_list[:14]:
+                dl = f"{b['days_left']}天" if b.get("days_left") is not None else "—"
+                lines.append(f"| `{b['due_date']}` | {dl} | **{b['name']}** (`{b['code']}`) | {b['statement']} | `{b['prob_pct']}%` |")
+            lines.append("")
 
     # Quick Top 6 Leaderboards
     lines.append("## 一、30 秒速览榜（跨行业直比）")

@@ -396,6 +396,17 @@ stocks:
     risk_redline: "半导体射频电源导入受阻、光伏坏账减值扩大或真空泵并表低于预期。"
     watchpoints:
       - "跟踪晨晖股权整合与开物真空泵出货/毛利率"
+    forward_edge:
+      leading_indicator_score: 11
+      leading_indicator_trend: "加速 ↑"
+      leading_indicator_note: "射频电源国产替代导入加速，开物真空泵并表爬坡"
+      catalyst_score: 10
+      catalyst_note: "2027-04 年报及 2027H1 开物真空泵放量与毛利率兑现"
+      variant_view_score: 8
+      variant_view_note: "市场仍按光伏周期电源给估值，低估了半导体电源+真空双平台复利属性"
+      flh_bets:
+        - { due_date: "2027-04-30", statement: "2026 年报半导体业务收入占比同比持续提升且综合毛利率企稳", prob_pct: 65, outcome: null }
+        - { due_date: "2027-08-31", statement: "2027H1 开物真空泵形成规模化营收且无新增大额光伏坏账减值", prob_pct: 60, outcome: null }
 
   - id: "huafeng"
     name: "华峰测控"
@@ -719,6 +730,17 @@ stocks:
     watchpoints:
       - "跟踪第二代存内计算 SoC 客户导入与毛利率企稳"
       - "观察是否回踩 ¥38.5–41.5 第1枪狙击位"
+    forward_edge:
+      leading_indicator_score: 13
+      leading_indicator_trend: "加速 ↑↑"
+      leading_indicator_note: "第二代存内计算芯片（CIM）端侧 AI 音频客户导入加速，毛利率维持高位"
+      catalyst_score: 12
+      catalyst_note: "2027-01-06 CES 开幕新品催化 + 2027H1 AI 眼镜/耳机大客户量产"
+      variant_view_score: 8
+      variant_view_note: "市场误将其当普通低端蓝牙音频芯片，低估了低功耗端侧算力渗透率二阶导"
+      flh_bets:
+        - { due_date: "2027-01-31", statement: "CES 2027 期间出现搭载端侧 AI 低功耗音频芯片的头部终端新品发布", prob_pct: 65, outcome: null }
+        - { due_date: "2027-04-30", statement: "2026 年报营收与毛利率维持同比扩张且经营现金流保持健康", prob_pct: 70, outcome: null }
 
   - id: "amlogic"
     name: "晶晨股份"
@@ -1142,6 +1164,16 @@ stocks:
     watchpoints:
       - "跟踪云南枯水期水电供给与氧化铝价格回落节奏"
       - "盯紧放量收复 MA20（¥20.35）右侧确认"
+    forward_edge:
+      leading_indicator_score: 10
+      leading_indicator_trend: "企稳 ↑"
+      leading_indicator_note: "国内电解铝产能天花板硬约束，氧化铝成本回落驱动单吨利润修复"
+      catalyst_score: 10
+      catalyst_note: "2027-04 年报高分红兑现 + 丰水期云南水电成本下行"
+      variant_view_score: 7
+      variant_view_note: "市场担忧枯水期减产与周期波动，低估了产能硬顶下的高自由现金流与高息属性"
+      flh_bets:
+        - { due_date: "2027-04-30", statement: "2026 年报分红率与现金流维持高位，全年无大规模非计划减产", prob_pct: 70, outcome: null }
 
   - id: "zijin"
     name: "紫金矿业"
@@ -1197,6 +1229,16 @@ stocks:
     watchpoints:
       - "2027-01-27 FOMC 与 DXY 是否跌破 MA20（104.97）"
       - "跟踪卡莫阿-卡库拉 2027 年 50–54 万吨复产指引"
+    forward_edge:
+      leading_indicator_score: 12
+      leading_indicator_trend: "加速 ↑"
+      leading_indicator_note: "铜金产量中枢持续上移，LME 铜现期结构偏紧与全球矿山 CapEx 不足"
+      catalyst_score: 12
+      catalyst_note: "2027-01-27 美联储 FOMC 议息窗口 + 卡莫阿-卡库拉复产指引验证"
+      variant_view_score: 7
+      variant_view_note: "PB 仅 5 年 18.6% 低分位，市场对高美元利率过度折价了长久期铜金储量重估"
+      flh_bets:
+        - { due_date: "2027-03-31", statement: "卡莫阿-卡库拉维持 2027 年 50–54 万吨铜产量指引且无重大扰动", prob_pct: 65, outcome: null }
 
   - id: "jchx"
     name: "金诚信"
@@ -1253,6 +1295,17 @@ stocks:
     watchpoints:
       - "2027-01-31 Terra 出清与放量站稳 MA20（¥47.13）转绿灯"
       - "跟踪 Lubambe 技改完工与 2027 产铜量兑现"
+    forward_edge:
+      leading_indicator_score: 13
+      leading_indicator_trend: "加速 ↑↑"
+      leading_indicator_note: "矿服出海长单压舱，自有铜矿 Lubambe 技改完工带来量增二阶导拐点"
+      catalyst_score: 13
+      catalyst_note: "2027-01-31 Terra 减持出清窗口 + 2027 铜矿放量爬坡"
+      variant_view_score: 9
+      variant_view_note: "市场仍按传统矿山工程股低估值定价，未充分计入矿服转矿主带来的盈利跃迁"
+      flh_bets:
+        - { due_date: "2027-01-31", statement: "Terra 相关减持压力阶段性出清且股价未有效跌破 ¥42.80 铁底", prob_pct: 70, outcome: null }
+        - { due_date: "2027-04-30", statement: "2026 年报自有铜矿销量与利润贡献同比显著提升", prob_pct: 75, outcome: null }
 
   - id: "cmoc"
     name: "洛阳钼业"
@@ -1662,6 +1715,16 @@ stocks:
     risk_redline: "连续 2 日破 MA20 防抖线（H HK$14.86）。"
     watchpoints:
       - "2027-03 年报核验稳态分红率 ≥35% 与公募资管贡献"
+    forward_edge:
+      leading_indicator_score: 10
+      leading_indicator_trend: "企稳 ↑"
+      leading_indicator_note: "全市场日均成交额（ADT）与易方达/广发基金资管规模维持高韧性"
+      catalyst_score: 10
+      catalyst_note: "2027-03 年报分红率验证（≥35%）+ 资本市场活跃度催化"
+      variant_view_score: 7
+      variant_view_note: "市场按强贝塔通道券商定价，低估了双公募资管平台带来的低波动盈利与 H 股折价"
+      flh_bets:
+        - { due_date: "2027-03-31", statement: "2026 年报稳态现金分红率维持 ≥35% 且资管板块利润贡献稳健", prob_pct: 70, outcome: null }
 
   - id: "picc_pc"
     name: "中国财险"
@@ -1716,6 +1779,16 @@ stocks:
     watchpoints:
       - "跟踪放量站稳 MA20（HK$16.87）确认转绿灯"
       - "2027-03 年报核验 COR 维持 ≤96.5% 与分红率 ≥42%"
+    forward_edge:
+      leading_indicator_score: 11
+      leading_indicator_trend: "企稳 ↑"
+      leading_indicator_note: "综合成本率（COR）保持行业领先，新能源车险定价系数持续优化"
+      catalyst_score: 11
+      catalyst_note: "2027-03 年报 COR 兑现（≤96.5%）与分红率提升至 ≥42%"
+      variant_view_score: 7
+      variant_view_note: "市场常担忧极端天气扰动承保利润，低估了规模效应与 H 股稳健复利股息价值"
+      flh_bets:
+        - { due_date: "2027-03-31", statement: "2026 年报综合成本率（COR）≤96.5% 且分红率 ≥42%", prob_pct: 72, outcome: null }
 
   - id: "pingan"
     name: "中国平安"
@@ -2061,6 +2134,16 @@ stocks:
     watchpoints:
       - "2026 年报核验 Q4 经营现金流回笼与 AIDC 大缸径柴发盈利兑现"
       - "盯紧放量收复 MA20（¥19.04）右侧确认或回踩 ¥16.8 重仓区"
+    forward_edge:
+      leading_indicator_score: 12
+      leading_indicator_trend: "加速 ↑"
+      leading_indicator_note: "全球 AIDC 数据中心备用电源紧缺带动大缸径高速柴发订单放量"
+      catalyst_score: 12
+      catalyst_note: "2027-03 年报 Q4 现金流回笼 + AIDC 大缸径柴发收入占比提升"
+      variant_view_score: 8
+      variant_view_note: "市场仍按国内重卡周期股定价，几乎白送了全球 AI 数据中心高端柴发期权"
+      flh_bets:
+        - { due_date: "2027-03-31", statement: "2026 年报 Q4 经营现金流明显改善且大缸径发动机毛利同比扩张", prob_pct: 68, outcome: null }
 
   - id: "siwei"
     name: "思维列控"
@@ -2112,6 +2195,16 @@ stocks:
       - "2027-04 年报核验常规分红率能否从 35.96% 恢复至 50%–65%"
       - "盯防蓝信科技收入与毛利率维持稳态（商誉缓冲 +2.08 亿元）"
       - "跟踪国铁集团 LKJ-15S 与 5G-R 换代招标兑现"
+    forward_edge:
+      leading_indicator_score: 10
+      leading_indicator_trend: "企稳 ↑"
+      leading_indicator_note: "国铁集团高级修与列控系统存量维保刚性托底，关注 LKJ-15S 换代招标启动"
+      catalyst_score: 11
+      catalyst_note: "2027-04 年报分红率回归窗口 + 2027 年国铁换代招标公告"
+      variant_view_score: 6
+      variant_view_note: "市场忽视其零有息负债+研发全费用化+44%净利率子公司的极端现金牛质量"
+      flh_bets:
+        - { due_date: "2027-04-30", statement: "2026 年报常规分红率从 35.96% 恢复至 ≥50% 且蓝信科技无二次商誉减值", prob_pct: 65, outcome: null }
 
   - id: "shidai"
     name: "时代电气"
@@ -2160,6 +2253,17 @@ stocks:
     watchpoints:
       - "优先补齐 2025AR/2026H1/2026Q3 官方 PDF 穿透 128.8 亿疑似大额存单与 165 亿应收账龄"
       - "盯防 2026 年报 Q4 旺季经营现金流（OCF）能否如期大幅转正"
+    forward_edge:
+      leading_indicator_score: 11
+      leading_indicator_trend: "分化企稳 ↑"
+      leading_indicator_note: "动车组高级修推动轨交毛利率创 41.3% 新高，时代半导体 9M26 增速提至 +16.4%"
+      catalyst_score: 12
+      catalyst_note: "2027-04 年报核验 Q4 OCF 大幅转正 + 确认 128.8 亿疑似大额存单真伪"
+      variant_view_score: 10
+      variant_view_note: "极端 A/H 撕裂（H 股折价 -46.84%）：0.87x PB 白送并倒贴 -33.8 亿给你 77.86% 功率半导体 IDM"
+      flh_bets:
+        - { due_date: "2027-04-30", statement: "2026 年报全年经营现金流（OCF）恢复至 ≥30 亿元", prob_pct: 70, outcome: null }
+        - { due_date: "2027-04-30", statement: "其他非流动资产+1Y非流中银行大额存单核实占比 ≥40%", prob_pct: 75, outcome: null }
 
   # ==============================================================================
   # 8. 交通运输与航运（1 家）
